@@ -1,6 +1,6 @@
 # LLM Confidence Calibration
 
-Ledger rows: 9469  |  Directional calls: 6546
+Ledger rows: 9516  |  Directional calls: 6576
 
 Diagnostic instrumentation only. No recalibration applied. Buckets are unreliable until directional calls are plentiful (target >= 200).
 
