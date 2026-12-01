@@ -1,14 +1,14 @@
 {
   "anchor_id": "long_run_growth",
-  "asof": "2026-11-30",
-  "built_at": "2026-11-30T03:57:37.324428+00:00",
+  "asof": "2026-12-01",
+  "built_at": "2026-12-01T11:32:49.391949+00:00",
   "clamp": {
     "ceiling": 0.05,
     "floor": 0.0,
     "max_share_of_nominal_trend": 0.85
   },
   "components": {
-    "inflation_expectation": 0.0223,
+    "inflation_expectation": 0.0222,
     "real_potential": 0.0226
   },
   "degraded": false,
@@ -19,39 +19,39 @@
   "downstream_prior_in_use": 0.025,
   "forward_leg": {
     "method": "real_potential = exp(slope) - 1 of the log-linear fit over the stored quarters dated in the window (the trailing leg in `components` is the slope itself); raw_trend_g = max_share_of_nominal_trend x (real_potential + the trailing inflation-expectation leg); terminal_g_step = clamp, then round_to. The projection is the latest stored vintage, not point-in-time. Not used by terminal_g_suggestion.",
-    "raw_trend_g": 0.035192,
+    "raw_trend_g": 0.035175,
     "real_potential": 0.019149,
     "series": "GDPPOT",
     "status": "published_beside_not_used",
     "terminal_g_step": 0.035,
     "window": {
-      "end": "2036-11-01",
+      "end": "2036-12-01",
       "first_observation": "2027-01-01",
       "last_observation": "2036-10-01",
       "n_observations": 40,
-      "start": "2026-11-01"
+      "start": "2026-12-01"
     }
   },
-  "inflation_expectation_spot": 0.0214,
+  "inflation_expectation_spot": 0.0213,
   "leg_ages": {
     "inflation_expectation": {
-      "age_days": 31,
-      "observed": "2026-10-30",
+      "age_days": 1,
+      "observed": "2026-11-30",
       "series": "T5YIFR"
     },
     "real_potential": {
-      "age_days": 60,
+      "age_days": 61,
       "observed": "2026-10-01",
       "series": "GDPPOT"
     }
   },
   "nominal_gdp_trend": 0.0448,
-  "oldest_leg_age_days": 60,
+  "oldest_leg_age_days": 61,
   "provenance": {
     "degradation_reasons": [],
     "input_dates": {
       "GDPPOT": "2026-10-01",
-      "T5YIFR": "2026-10-31"
+      "T5YIFR": "2026-11-30"
     },
     "notes": [
       "A uniform perpetual growth rate across issuers is deliberate: no company outgrows its economy forever. This anchor replaces an unsourced constant with a sourced, versioned and revisable one.",
@@ -64,7 +64,7 @@
     },
     "scoring_mode": "point_in_time"
   },
-  "raw_trend_g": 0.038103,
+  "raw_trend_g": 0.038086,
   "regime_adjustment": null,
   "regime_applied": null,
   "regime_sensitivity": {},
@@ -79,7 +79,7 @@
     "current_rung": 0.0375,
     "gap_bp": 6,
     "last_change_date": "2024-06-01",
-    "last_evaluated_month": "2026-11",
+    "last_evaluated_month": "2026-12",
     "method_version": 1,
     "months_confirmed": 0,
     "rule": "candidate"
