@@ -1,11 +1,11 @@
 {
   "schema": "mri.dashboard_data_health.v1",
-  "generated_at": "2026-12-01T11:33:19.131769+00:00",
-  "reading_date": "2026-11-01",
+  "generated_at": "2026-12-02T18:21:13.448359+00:00",
+  "reading_date": "2026-12-01",
   "input_groups": [
     {
       "group": "commodity",
-      "oldest_input_date": "2026-09-01",
+      "oldest_input_date": "2026-10-01",
       "oldest_input_age_days": 61,
       "input_count": 1,
       "carried_forward_count": 0,
@@ -14,7 +14,7 @@
         {
           "feature_id": "oil_wti_yoy_z",
           "series_id": "MCOILWTICO",
-          "observation_date": "2026-09-01",
+          "observation_date": "2026-10-01",
           "age_days": 61,
           "used": true,
           "reason": "ok",
@@ -25,8 +25,8 @@
     },
     {
       "group": "credit_liquidity",
-      "oldest_input_date": "2026-10-23",
-      "oldest_input_age_days": 9,
+      "oldest_input_date": "2026-11-20",
+      "oldest_input_age_days": 11,
       "input_count": 2,
       "carried_forward_count": 0,
       "not_used_count": 0,
@@ -34,8 +34,8 @@
         {
           "feature_id": "baa_spread_level_z",
           "series_id": "BAA10Y",
-          "observation_date": "2026-10-29",
-          "age_days": 3,
+          "observation_date": "2026-11-27",
+          "age_days": 4,
           "used": true,
           "reason": "ok",
           "extended_by_fallback": false,
@@ -44,8 +44,8 @@
         {
           "feature_id": "nfci_level_z",
           "series_id": "NFCI",
-          "observation_date": "2026-10-23",
-          "age_days": 9,
+          "observation_date": "2026-11-20",
+          "age_days": 11,
           "used": true,
           "reason": "ok",
           "extended_by_fallback": false,
@@ -55,7 +55,7 @@
     },
     {
       "group": "dollar",
-      "oldest_input_date": "2026-09-01",
+      "oldest_input_date": "2026-10-01",
       "oldest_input_age_days": 61,
       "input_count": 1,
       "carried_forward_count": 0,
@@ -64,18 +64,18 @@
         {
           "feature_id": "usd_narrow_yoy_z",
           "series_id": "NNUSBIS",
-          "observation_date": "2026-09-01",
+          "observation_date": "2026-10-01",
           "age_days": 61,
           "used": true,
-          "reason": "extended_by_fallback",
-          "extended_by_fallback": true,
-          "fallback_months": 2
+          "reason": "ok",
+          "extended_by_fallback": false,
+          "fallback_months": null
         }
       ]
     },
     {
       "group": "growth_momentum",
-      "oldest_input_date": "2026-09-01",
+      "oldest_input_date": "2026-10-01",
       "oldest_input_age_days": 61,
       "input_count": 4,
       "carried_forward_count": 0,
@@ -84,7 +84,7 @@
         {
           "feature_id": "industrial_production_yoy_z",
           "series_id": "INDPRO",
-          "observation_date": "2026-09-01",
+          "observation_date": "2026-10-01",
           "age_days": 61,
           "used": true,
           "reason": "ok",
@@ -94,8 +94,8 @@
         {
           "feature_id": "initial_claims_level_z",
           "series_id": "ICSA",
-          "observation_date": "2026-10-24",
-          "age_days": 8,
+          "observation_date": "2026-11-21",
+          "age_days": 10,
           "used": true,
           "reason": "ok",
           "extended_by_fallback": false,
@@ -104,7 +104,7 @@
         {
           "feature_id": "payrolls_yoy_z",
           "series_id": "PAYEMS",
-          "observation_date": "2026-09-01",
+          "observation_date": "2026-10-01",
           "age_days": 61,
           "used": true,
           "reason": "ok",
@@ -114,7 +114,7 @@
         {
           "feature_id": "unemployment_6m_change_z",
           "series_id": "UNRATE",
-          "observation_date": "2026-09-01",
+          "observation_date": "2026-10-01",
           "age_days": 61,
           "used": true,
           "reason": "ok",
@@ -125,7 +125,7 @@
     },
     {
       "group": "housing_activity",
-      "oldest_input_date": "2026-09-01",
+      "oldest_input_date": "2026-10-01",
       "oldest_input_age_days": 61,
       "input_count": 1,
       "carried_forward_count": 0,
@@ -134,7 +134,7 @@
         {
           "feature_id": "housing_starts_yoy_z",
           "series_id": "HOUST",
-          "observation_date": "2026-09-01",
+          "observation_date": "2026-10-01",
           "age_days": 61,
           "used": true,
           "reason": "ok",
@@ -146,25 +146,25 @@
     {
       "group": "inflation_pressure",
       "oldest_input_date": "2026-09-01",
-      "oldest_input_age_days": 61,
+      "oldest_input_age_days": 91,
       "input_count": 2,
-      "carried_forward_count": 0,
+      "carried_forward_count": 1,
       "not_used_count": 0,
       "inputs": [
         {
           "feature_id": "headline_cpi_yoy_z",
           "series_id": "CPIAUCSL",
           "observation_date": "2026-09-01",
-          "age_days": 61,
+          "age_days": 91,
           "used": true,
-          "reason": "ok",
+          "reason": "carried_forward",
           "extended_by_fallback": false,
           "fallback_months": null
         },
         {
           "feature_id": "pce_price_yoy_z",
           "series_id": "PCEPI",
-          "observation_date": "2026-09-01",
+          "observation_date": "2026-10-01",
           "age_days": 61,
           "used": true,
           "reason": "ok",
@@ -175,7 +175,7 @@
     },
     {
       "group": "monetary_liquidity",
-      "oldest_input_date": "2026-09-01",
+      "oldest_input_date": "2026-10-01",
       "oldest_input_age_days": 61,
       "input_count": 1,
       "carried_forward_count": 0,
@@ -184,7 +184,7 @@
         {
           "feature_id": "m2_money_supply_yoy_z",
           "series_id": "M2SL",
-          "observation_date": "2026-09-01",
+          "observation_date": "2026-10-01",
           "age_days": 61,
           "used": true,
           "reason": "ok",
@@ -195,7 +195,7 @@
     },
     {
       "group": "policy_stance",
-      "oldest_input_date": "2026-09-01",
+      "oldest_input_date": "2026-10-01",
       "oldest_input_age_days": 61,
       "input_count": 2,
       "carried_forward_count": 0,
@@ -204,7 +204,7 @@
         {
           "feature_id": "fed_funds_6m_change_z",
           "series_id": "FEDFUNDS",
-          "observation_date": "2026-09-01",
+          "observation_date": "2026-10-01",
           "age_days": 61,
           "used": true,
           "reason": "ok",
@@ -214,7 +214,7 @@
         {
           "feature_id": "fed_funds_level_z",
           "series_id": "FEDFUNDS",
-          "observation_date": "2026-09-01",
+          "observation_date": "2026-10-01",
           "age_days": 61,
           "used": true,
           "reason": "ok",
@@ -225,8 +225,8 @@
     },
     {
       "group": "real_rates",
-      "oldest_input_date": "2026-10-29",
-      "oldest_input_age_days": 3,
+      "oldest_input_date": "2026-11-27",
+      "oldest_input_age_days": 4,
       "input_count": 2,
       "carried_forward_count": 0,
       "not_used_count": 0,
@@ -234,8 +234,8 @@
         {
           "feature_id": "real_rate_10y_6m_change_z",
           "series_id": "DFII10",
-          "observation_date": "2026-10-29",
-          "age_days": 3,
+          "observation_date": "2026-11-27",
+          "age_days": 4,
           "used": true,
           "reason": "ok",
           "extended_by_fallback": false,
@@ -244,8 +244,8 @@
         {
           "feature_id": "real_rate_10y_level_z",
           "series_id": "DFII10",
-          "observation_date": "2026-10-29",
-          "age_days": 3,
+          "observation_date": "2026-11-27",
+          "age_days": 4,
           "used": true,
           "reason": "ok",
           "extended_by_fallback": false,
@@ -255,8 +255,8 @@
     },
     {
       "group": "yield_curve",
-      "oldest_input_date": "2026-10-30",
-      "oldest_input_age_days": 2,
+      "oldest_input_date": "2026-11-30",
+      "oldest_input_age_days": 1,
       "input_count": 1,
       "carried_forward_count": 0,
       "not_used_count": 0,
@@ -264,8 +264,8 @@
         {
           "feature_id": "yield_curve_10y2y_level_z",
           "series_id": "T10Y2Y",
-          "observation_date": "2026-10-30",
-          "age_days": 2,
+          "observation_date": "2026-11-30",
+          "age_days": 1,
           "used": true,
           "reason": "ok",
           "extended_by_fallback": false,
@@ -275,11 +275,19 @@
     }
   ],
   "input_groups_reason": null,
-  "carried_forward": [],
+  "carried_forward": [
+    {
+      "group": "inflation_pressure",
+      "feature_id": "headline_cpi_yoy_z",
+      "series_id": "CPIAUCSL",
+      "observation_date": "2026-09-01",
+      "age_days": 91
+    }
+  ],
   "daily": {
-    "run_date": "2026-12-01",
+    "run_date": "2026-12-02",
     "status": "success_with_warnings",
-    "warning_count": 13,
+    "warning_count": 11,
     "warnings": [
       {
         "warning": "stale_source:PAYEMS",
@@ -291,14 +299,6 @@
       },
       {
         "warning": "stale_source:CPIAUCSL",
-        "count": 1
-      },
-      {
-        "warning": "stale_source:FEDFUNDS",
-        "count": 1
-      },
-      {
-        "warning": "stale_source:THREEFYTP10",
         "count": 1
       },
       {
@@ -338,14 +338,14 @@
     "non_fatal_failures": [],
     "feature_freshness": {
       "gap_days": 0,
-      "max_feature_date": "2026-11-30",
-      "max_raw_observation_date": "2026-11-30",
+      "max_feature_date": "2026-12-01",
+      "max_raw_observation_date": "2026-12-01",
       "stale": false
     }
   },
   "sector_prices": {
-    "last_price_date": "2026-11-30",
-    "age_days": 1,
+    "last_price_date": "2026-12-02",
+    "age_days": 0,
     "fresh": true,
     "fresh_within_days": 5,
     "market_observed": true,

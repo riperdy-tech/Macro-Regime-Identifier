@@ -1,34 +1,34 @@
 {
   "schema": "mri.risk_state.v1",
-  "asof": "2026-11-30",
-  "built_at": "2026-12-01T11:33:07Z",
+  "asof": "2026-12-02",
+  "built_at": "2026-12-02T18:20:47Z",
   "status": "shadow",
   "changes": "one paper-only book of the screener follows the month decision (half its positions in cash when the dial says half); no real-money book, order or size reads it",
   "consumers": [
     "screener paper book equal_dial"
   ],
   "dial": {
-    "state": "half",
+    "state": "full",
     "rule": "price_200d",
-    "since": "2026-11-18"
+    "since": "2026-12-01"
   },
   "month_decision": {
-    "month": "2026-11",
-    "dial": "full",
-    "decided_on": "2026-10-30",
-    "spy_close": 755.719970703125,
-    "spy_mean_200": 728.8540991210938
+    "month": "2026-12",
+    "dial": "half",
+    "decided_on": "2026-11-30",
+    "spy_close": 732.9199829101562,
+    "spy_mean_200": 733.600749206543
   },
   "price_rule": {
-    "spy_close": 732.9199829101562,
-    "mean_200": 733.600749206543,
-    "below": true,
+    "spy_close": 740.9000244140625,
+    "mean_200": 734.1774993896485,
+    "below": false,
     "closes_used": 200
   },
   "macro_reading": {
-    "month": "2026-11",
-    "recession_plus_stagflation": 0.24699401606978025,
-    "top_third_threshold": 0.4499254004796118,
+    "month": "2026-12",
+    "recession_plus_stagflation": 0.26335389046755775,
+    "top_third_threshold": 0.45009509971350875,
     "in_top_third": false,
     "role": "context, watched; not in the dial (PREREG_risk_dial_v1: MIXED)"
   },
@@ -42,8 +42,8 @@
     "n_months": 320
   },
   "inputs": {
-    "spy_last_date": "2026-11-30",
-    "regime_month": "2026-11"
+    "spy_last_date": "2026-12-02",
+    "regime_month": "2026-12"
   },
   "degraded": false,
   "reasons": []

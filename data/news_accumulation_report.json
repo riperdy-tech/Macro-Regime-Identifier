@@ -1,12 +1,6 @@
 {
-  "classification_success_rate": 0.9926703645007924,
+  "classification_success_rate": 0.992783304076458,
   "combined_rank_change_history": [
-    {
-      "diagnostic_date": "2026-11-22",
-      "max_rank_change": 0,
-      "news_item_count": 1889,
-      "thin_news_warning": true
-    },
     {
       "diagnostic_date": "2026-11-23",
       "max_rank_change": 0,
@@ -52,13 +46,19 @@
     {
       "diagnostic_date": "2026-11-30",
       "max_rank_change": 0,
-      "news_item_count": 1783,
+      "news_item_count": 1786,
       "thin_news_warning": true
     },
     {
       "diagnostic_date": "2026-12-01",
       "max_rank_change": 0,
-      "news_item_count": 1735,
+      "news_item_count": 1766,
+      "thin_news_warning": true
+    },
+    {
+      "diagnostic_date": "2026-12-02",
+      "max_rank_change": 0,
+      "news_item_count": 1720,
       "thin_news_warning": true
     }
   ],
@@ -240,10 +240,11 @@
     "2026-11-27": 82,
     "2026-11-28": 57,
     "2026-11-29": 42,
-    "2026-11-30": 63,
-    "2026-12-01": 58
+    "2026-11-30": 66,
+    "2026-12-01": 85,
+    "2026-12-02": 77
   },
-  "date_end": "2026-12-01T11:16:43",
+  "date_end": "2026-12-02T18:00:09",
   "date_start": "2026-05-01T09:00:00",
   "disclaimer": "This is a diagnostic history report for news classification coverage and combined overlay behavior. It is not investment advice, market action guidance, execution guidance, or instructions for changing holdings.",
   "history_thresholds": {
@@ -253,20 +254,20 @@
     "validation_candidate": "60+ run dates with stable source coverage"
   },
   "latest_run": {
-    "classified_items": 5011,
-    "created_at": "2026-12-01T11:32:55.172463",
-    "date_max": "2026-12-01T11:16:43",
+    "classified_items": 5090,
+    "created_at": "2026-12-02T18:20:28.078040",
+    "date_max": "2026-12-02T18:00:09",
     "date_min": "2026-05-01T09:00:00",
     "duplicate_items": 0,
     "failed_items": 37,
-    "new_unique_items": 14202,
+    "new_unique_items": 14311,
     "quality_status": "ok",
-    "raw_item_count": 14202,
-    "run_date": "2026-12-01T00:00:00",
-    "run_id": "20261201T113255Z-4bbb2d92",
+    "raw_item_count": 14311,
+    "run_date": "2026-12-02T00:00:00",
+    "run_id": "20261202T182028Z-734fad06",
     "source_count": 479,
     "source_group_count": 13,
-    "success_rate": 0.9926703645007924,
+    "success_rate": 0.992783304076458,
     "warning_json": "[]"
   },
   "readiness_label": "validation_candidate",
@@ -274,7 +275,7 @@
   "source_group_count": 13,
   "top_recurring_macro_themes": [
     {
-      "count": 158,
+      "count": 159,
       "id": "monetary_tightening"
     },
     {
@@ -282,11 +283,11 @@
       "id": "commodity_pressure"
     },
     {
-      "count": 130,
+      "count": 131,
       "id": "geopolitical_risk"
     },
     {
-      "count": 130,
+      "count": 131,
       "id": "inflation_pressure"
     },
     {
@@ -296,19 +297,19 @@
   ],
   "top_recurring_sector_headwinds": [
     {
-      "count": 211,
+      "count": 212,
       "id": "real_estate"
     },
     {
-      "count": 128,
+      "count": 129,
       "id": "consumer_discretionary"
     },
     {
-      "count": 94,
+      "count": 95,
       "id": "consumer_staples"
     },
     {
-      "count": 68,
+      "count": 69,
       "id": "communication_services"
     },
     {
@@ -318,28 +319,28 @@
   ],
   "top_recurring_sector_tailwinds": [
     {
-      "count": 203,
+      "count": 204,
       "id": "energy"
     },
     {
-      "count": 99,
+      "count": 98,
       "id": "information_technology"
     },
     {
-      "count": 95,
+      "count": 96,
       "id": "health_care"
     },
     {
-      "count": 73,
+      "count": 74,
       "id": "materials"
     },
     {
-      "count": 72,
+      "count": 73,
       "id": "utilities"
     }
   ],
-  "total_accumulated_news_items": 14202,
-  "total_classified_items": 5011,
+  "total_accumulated_news_items": 14311,
+  "total_classified_items": 5090,
   "valid": true,
   "validation_note": "Do not treat the news overlay as empirically validated until enough balanced real-news history exists."
 }
