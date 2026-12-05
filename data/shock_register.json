@@ -1,6 +1,6 @@
 {
-  "asof": "2026-12-03",
-  "built_at": "2026-12-04T11:31:13.234623+00:00",
+  "asof": "2026-12-04",
+  "built_at": "2026-12-05T04:07:44.365663+00:00",
   "cadence": "daily",
   "composition_id": null,
   "deprecations": [],
@@ -36,19 +36,19 @@
   "shocks": [
     {
       "active": true,
-      "age_days": 13,
+      "age_days": 14,
       "direction": "none",
       "episode_direction": "up",
-      "intensity": 0.6126666666666666,
+      "intensity": 0.6153333333333334,
       "lag_trading_days": 1,
       "max_lag_trading_days": 2,
       "measure": "month-end / latest level",
       "narrative": {
-        "classifier_confidence": 0.6393036211699165,
+        "classifier_confidence": 0.6424864864864864,
         "direction_agreement": null,
-        "item_count": 340,
+        "item_count": 349,
         "source_run_id": null,
-        "summary": "OCC outlines regulatory priorities around AI, chartering, and community banks, emphasizing tailored risk and allowing new entrants. The read-through is mostly regulatory and sector-specific for financials, while broader financial-stability implications are ambiguous.",
+        "summary": "Israeli strike on an MSF clinic in Gaza killed two staff, highlighting ongoing Israel-Hamas conflict and humanitarian/health-facility risks; macro relevance is primarily geopolitical rather than sector-wide.",
         "theme_ids": [
           "financial_stability_risk",
           "geopolitical_risk"
@@ -66,7 +66,7 @@
       "severity": 0,
       "shock_id": "volatility_shock",
       "stale_input": false,
-      "state": "active",
+      "state": "decaying",
       "thresholds": {
         "up": {
           "severity_1": {
@@ -83,8 +83,8 @@
           }
         }
       },
-      "value": 18.38,
-      "value_date": "2026-12-02",
+      "value": 18.46,
+      "value_date": "2026-12-03",
       "value_source": "fred",
       "values_revised": false
     },
@@ -93,14 +93,14 @@
       "age_days": null,
       "direction": "none",
       "episode_direction": null,
-      "intensity": -0.08000000000000007,
+      "intensity": -0.1200000000000001,
       "lag_trading_days": 1,
       "max_lag_trading_days": 3,
       "measure": "63-trading-day change, bp",
       "narrative": {
-        "classifier_confidence": 0.5297826086956521,
+        "classifier_confidence": 0.5204444444444446,
         "direction_agreement": null,
-        "item_count": 46,
+        "item_count": 45,
         "source_run_id": null,
         "summary": "Article covers FHA mortgage insurance rules and industry proposals to reduce premiums or allow cancellation; HUD reports the insurance fund remains well capitalized. The event points to potential targeted relief in housing credit conditions, but policy changes remain uncertain.",
         "theme_ids": [
@@ -137,8 +137,8 @@
           }
         }
       },
-      "value": -4.0000000000000036,
-      "value_date": "2026-12-02",
+      "value": -6.000000000000005,
+      "value_date": "2026-12-03",
       "value_source": "fred",
       "values_revised": false
     },
@@ -147,16 +147,16 @@
       "age_days": null,
       "direction": "none",
       "episode_direction": null,
-      "intensity": 0.6266666666666669,
+      "intensity": 0.6800000000000003,
       "lag_trading_days": 1,
       "max_lag_trading_days": 3,
       "measure": "63-trading-day change, bp, signed",
       "narrative": {
-        "classifier_confidence": 0.6494642857142857,
+        "classifier_confidence": 0.6532835820895524,
         "direction_agreement": null,
-        "item_count": 53,
+        "item_count": 63,
         "source_run_id": null,
-        "summary": "Fed speech on monetary policy and inflation targeting amid frequent, complex shocks; limited direct policy signal, so macro relevance is moderate but directional confidence is low.",
+        "summary": "AI equity weakness and Fed hawkish guidance keep mortgage rates elevated, while inflation, geopolitical tension, and tariffs complicate the path to lower yields.",
         "theme_ids": [
           "monetary_tightening",
           "monetary_easing",
@@ -239,8 +239,8 @@
           }
         }
       },
-      "value": 47.00000000000002,
-      "value_date": "2026-12-02",
+      "value": 51.00000000000002,
+      "value_date": "2026-12-03",
       "value_source": "fred",
       "values_revised": false
     },
@@ -249,14 +249,14 @@
       "age_days": null,
       "direction": "none",
       "episode_direction": null,
-      "intensity": 0.29691530238813724,
+      "intensity": 0.35331961417690133,
       "lag_trading_days": 0,
       "max_lag_trading_days": 3,
       "measure": "63-trading-day log change, %, signed",
       "narrative": {
-        "classifier_confidence": 0.6375965665236052,
+        "classifier_confidence": 0.6380416666666666,
         "direction_agreement": null,
-        "item_count": 167,
+        "item_count": 172,
         "source_run_id": null,
         "summary": "Renewed policy push for year-round E15 ethanol sales pits corn growers against small refiners, with modest implications for corn/ethanol demand and potential fuel-cost pass-through.",
         "theme_ids": [
@@ -307,8 +307,8 @@
           }
         }
       },
-      "value": -8.907459071644118,
-      "value_date": "2026-12-03",
+      "value": -10.59958842530704,
+      "value_date": "2026-12-04",
       "value_source": "yahoo_cl_chained",
       "values_revised": false
     },
@@ -318,7 +318,7 @@
       "direction": "none",
       "episode_direction": null,
       "intensity": 0.9145517696017578,
-      "lag_trading_days": 4,
+      "lag_trading_days": 5,
       "max_lag_trading_days": 7,
       "measure": "63-trading-day log change, %, signed",
       "onset_date": null,
@@ -375,13 +375,13 @@
       "direction": "none",
       "episode_direction": null,
       "intensity": 0.23941068139963143,
-      "lag_trading_days": 4,
+      "lag_trading_days": 5,
       "max_lag_trading_days": 9,
       "measure": "4-week mean / trailing 52-week min - 1, %",
       "narrative": {
-        "classifier_confidence": 0.607608695652174,
+        "classifier_confidence": 0.640566037735849,
         "direction_agreement": null,
-        "item_count": 44,
+        "item_count": 50,
         "source_run_id": null,
         "summary": "Japan\u2019s aviation sector faces a medium-term pilot shortage as retirements rise and tourism demand increases, prompting airline training and recruitment efforts. This is primarily an industry labor-supply constraint rather than a broad macro shock.",
         "theme_ids": [
@@ -428,14 +428,14 @@
       "age_days": null,
       "direction": "none",
       "episode_direction": null,
-      "intensity": 0.4888888888888894,
+      "intensity": 0.5111111111111111,
       "lag_trading_days": 0,
       "max_lag_trading_days": 3,
       "measure": "63-trading-day change, bp, signed",
       "narrative": {
-        "classifier_confidence": 0.5798581560283688,
+        "classifier_confidence": 0.588904109589041,
         "direction_agreement": null,
-        "item_count": 133,
+        "item_count": 139,
         "source_run_id": null,
         "summary": "Article covers FHA mortgage insurance rules and industry proposals to reduce premiums or allow cancellation; HUD reports the insurance fund remains well capitalized. The event points to potential targeted relief in housing credit conditions, but policy changes remain uncertain.",
         "theme_ids": [
@@ -486,8 +486,8 @@
           }
         }
       },
-      "value": -22.00000000000002,
-      "value_date": "2026-12-03",
+      "value": -23.0,
+      "value_date": "2026-12-04",
       "value_source": "fred",
       "values_revised": false
     }
@@ -496,23 +496,23 @@
   "taxonomy_version": "89f5ea590d371f040bd58ea15c98d28a46bb85bdc7849c297acc17df4d6f5336",
   "unmeasured_narratives": [
     {
-      "classifier_confidence": 0.5775,
-      "item_count": 20,
+      "classifier_confidence": 0.5891304347826087,
+      "item_count": 23,
       "theme_id": "fiscal_drag"
     },
     {
-      "classifier_confidence": 0.506,
-      "item_count": 20,
+      "classifier_confidence": 0.5057142857142857,
+      "item_count": 21,
       "theme_id": "fiscal_expansion"
     },
     {
-      "classifier_confidence": 0.536923076923077,
-      "item_count": 65,
+      "classifier_confidence": 0.5378571428571429,
+      "item_count": 70,
       "theme_id": "growth_acceleration"
     },
     {
-      "classifier_confidence": 0.5426249999999999,
-      "item_count": 80,
+      "classifier_confidence": 0.5519540229885057,
+      "item_count": 87,
       "theme_id": "growth_slowdown"
     }
   ]
