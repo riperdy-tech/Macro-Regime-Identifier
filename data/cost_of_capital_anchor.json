@@ -1,7 +1,7 @@
 {
   "anchor_id": "cost_of_capital",
-  "asof": "2026-12-08",
-  "built_at": "2026-12-08T08:14:47.717389+00:00",
+  "asof": "2026-12-09",
+  "built_at": "2026-12-09T07:27:34.004451+00:00",
   "degraded": true,
   "equity_aggregate": null,
   "erp_basis": "unavailable",
@@ -23,7 +23,7 @@
   "loading_source": "beta_vs_SPY_5y",
   "market_implied_coe": null,
   "market_implied_erp": null,
-  "oldest_leg_age_days": 68,
+  "oldest_leg_age_days": 69,
   "provenance": {
     "degradation_reasons": [
       "inflation: CPIAUCSL yoy unavailable",
@@ -32,12 +32,12 @@
     ],
     "input_dates": {
       "CPIAUCSL": "2026-10-01",
-      "DFII10": "2026-12-04",
-      "DGS10": "2026-12-04",
+      "DFII10": "2026-12-07",
+      "DGS10": "2026-12-07",
       "PCEPI": "2026-10-01",
-      "T10YIE": "2026-12-07",
+      "T10YIE": "2026-12-08",
       "THREEFYTP10": "2026-11-27",
-      "sector_proxy_prices": "2026-12-04"
+      "sector_proxy_prices": "2026-12-07"
     },
     "notes": [
       "Cost of EQUITY, not WACC: the downstream cash flow (NI + D&A - capex) is levered and is compared against market cap, so a firm-level WACC would double-count the debt claim."
@@ -46,47 +46,47 @@
     "scoring_mode": "point_in_time"
   },
   "risk_free": {
-    "breakeven_10y": 0.0212,
+    "breakeven_10y": 0.0213,
     "nominal_10y": 0.0501,
-    "real_10y": 0.029,
+    "real_10y": 0.0289,
     "term_premium": 0.008733
   },
   "sector_loadings": {
     "banks": 0.976,
-    "biotech": 1.129,
-    "communication_services": 0.981,
-    "consumer_discretionary": 1.205,
+    "biotech": 1.128,
+    "communication_services": 0.979,
+    "consumer_discretionary": 1.206,
     "consumer_staples": 0.335,
     "energy": 0.527,
     "financials": 0.818,
     "health_care": 0.517,
     "homebuilders": 1.098,
-    "industrials": 0.864,
+    "industrials": 0.865,
     "information_technology": 1.408,
     "materials": 0.833,
-    "oil_gas_ep": 0.76,
-    "real_estate": 0.67,
-    "semiconductors": 1.805,
-    "software": 1.301,
-    "utilities": 0.422
+    "oil_gas_ep": 0.759,
+    "real_estate": 0.669,
+    "semiconductors": 1.806,
+    "software": 1.3,
+    "utilities": 0.423
   },
   "sector_loadings_adjusted": {
     "banks": 0.984,
     "biotech": 1.086,
-    "communication_services": 0.987,
-    "consumer_discretionary": 1.137,
+    "communication_services": 0.986,
+    "consumer_discretionary": 1.138,
     "consumer_staples": 0.554,
     "energy": 0.683,
     "financials": 0.878,
     "health_care": 0.676,
     "homebuilders": 1.066,
-    "industrials": 0.909,
+    "industrials": 0.91,
     "information_technology": 1.273,
     "materials": 0.888,
     "oil_gas_ep": 0.839,
-    "real_estate": 0.779,
-    "semiconductors": 1.539,
-    "software": 1.202,
+    "real_estate": 0.778,
+    "semiconductors": 1.54,
+    "software": 1.201,
     "utilities": 0.613
   },
   "source_files": [
