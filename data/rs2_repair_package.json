@@ -49,7 +49,6 @@
     }
   ],
   "degradation_reasons": [
-    "inflation: CPIAUCSL yoy unavailable",
     "erp: implied method configured but no equity aggregate is available at 'data/anchors/equity_aggregate.json'; MRI holds no equity data by design",
     "erp_history: no ERP history file at data/anchors/erp_history.csv",
     "gordon: cost of equity or growth unavailable; no justified multiple",
@@ -58,8 +57,8 @@
   ],
   "degraded": true,
   "generated_from": {
-    "asof": "2026-12-10",
-    "built_at": "2026-12-10T11:08:07.842888+00:00",
+    "asof": "2026-12-11",
+    "built_at": "2026-12-11T12:15:29.880932+00:00",
     "scoring_mode": "point_in_time"
   },
   "known_findings": [
@@ -73,25 +72,25 @@
   "values": {
     "level_cost_of_equity": null,
     "market_implied_erp": null,
-    "risk_free_10y": 0.0501,
+    "risk_free_10y": 0.0492,
     "sector_loadings": {
-      "banks": 0.977,
-      "biotech": 1.129,
+      "banks": 0.976,
+      "biotech": 1.13,
       "communication_services": 0.98,
-      "consumer_discretionary": 1.206,
-      "consumer_staples": 0.334,
-      "energy": 0.527,
+      "consumer_discretionary": 1.205,
+      "consumer_staples": 0.335,
+      "energy": 0.526,
       "financials": 0.818,
       "health_care": 0.517,
-      "homebuilders": 1.098,
+      "homebuilders": 1.097,
       "industrials": 0.865,
       "information_technology": 1.408,
       "materials": 0.833,
-      "oil_gas_ep": 0.759,
-      "real_estate": 0.669,
+      "oil_gas_ep": 0.757,
+      "real_estate": 0.671,
       "semiconductors": 1.806,
-      "software": 1.301,
-      "utilities": 0.422
+      "software": 1.302,
+      "utilities": 0.423
     },
     "terminal_g_delta": 0.0125,
     "terminal_g_prior_in_use": 0.025,

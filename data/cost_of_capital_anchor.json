@@ -1,7 +1,7 @@
 {
   "anchor_id": "cost_of_capital",
-  "asof": "2026-12-10",
-  "built_at": "2026-12-10T11:08:07.842888+00:00",
+  "asof": "2026-12-11",
+  "built_at": "2026-12-11T12:15:29.880932+00:00",
   "degraded": true,
   "equity_aggregate": null,
   "erp_basis": "unavailable",
@@ -12,7 +12,7 @@
   "implied_cost_of_equity": null,
   "implied_erp": null,
   "inflation": {
-    "cpi_yoy": null,
+    "cpi_yoy": 0.0373,
     "pce_yoy": 0.0384
   },
   "loading_adjustment": {
@@ -23,21 +23,20 @@
   "loading_source": "beta_vs_SPY_5y",
   "market_implied_coe": null,
   "market_implied_erp": null,
-  "oldest_leg_age_days": 70,
+  "oldest_leg_age_days": 71,
   "provenance": {
     "degradation_reasons": [
-      "inflation: CPIAUCSL yoy unavailable",
       "erp: implied method configured but no equity aggregate is available at 'data/anchors/equity_aggregate.json'; MRI holds no equity data by design",
       "erp_history: no ERP history file at data/anchors/erp_history.csv"
     ],
     "input_dates": {
-      "CPIAUCSL": "2026-10-01",
-      "DFII10": "2026-12-08",
-      "DGS10": "2026-12-08",
+      "CPIAUCSL": "2026-11-01",
+      "DFII10": "2026-12-09",
+      "DGS10": "2026-12-09",
       "PCEPI": "2026-10-01",
-      "T10YIE": "2026-12-09",
+      "T10YIE": "2026-12-10",
       "THREEFYTP10": "2026-12-04",
-      "sector_proxy_prices": "2026-12-08"
+      "sector_proxy_prices": "2026-12-09"
     },
     "notes": [
       "Cost of EQUITY, not WACC: the downstream cash flow (NI + D&A - capex) is levered and is compared against market cap, so a firm-level WACC would double-count the debt claim."
@@ -46,45 +45,45 @@
     "scoring_mode": "point_in_time"
   },
   "risk_free": {
-    "breakeven_10y": 0.0211,
-    "nominal_10y": 0.0501,
-    "real_10y": 0.0288,
+    "breakeven_10y": 0.0213,
+    "nominal_10y": 0.0492,
+    "real_10y": 0.0281,
     "term_premium": 0.009048
   },
   "sector_loadings": {
-    "banks": 0.977,
-    "biotech": 1.129,
+    "banks": 0.976,
+    "biotech": 1.13,
     "communication_services": 0.98,
-    "consumer_discretionary": 1.206,
-    "consumer_staples": 0.334,
-    "energy": 0.527,
+    "consumer_discretionary": 1.205,
+    "consumer_staples": 0.335,
+    "energy": 0.526,
     "financials": 0.818,
     "health_care": 0.517,
-    "homebuilders": 1.098,
+    "homebuilders": 1.097,
     "industrials": 0.865,
     "information_technology": 1.408,
     "materials": 0.833,
-    "oil_gas_ep": 0.759,
-    "real_estate": 0.669,
+    "oil_gas_ep": 0.757,
+    "real_estate": 0.671,
     "semiconductors": 1.806,
-    "software": 1.301,
-    "utilities": 0.422
+    "software": 1.302,
+    "utilities": 0.423
   },
   "sector_loadings_adjusted": {
-    "banks": 0.985,
-    "biotech": 1.086,
+    "banks": 0.984,
+    "biotech": 1.087,
     "communication_services": 0.987,
-    "consumer_discretionary": 1.138,
+    "consumer_discretionary": 1.137,
     "consumer_staples": 0.554,
-    "energy": 0.683,
+    "energy": 0.682,
     "financials": 0.878,
     "health_care": 0.676,
-    "homebuilders": 1.066,
+    "homebuilders": 1.065,
     "industrials": 0.91,
     "information_technology": 1.273,
     "materials": 0.888,
-    "oil_gas_ep": 0.839,
-    "real_estate": 0.778,
+    "oil_gas_ep": 0.837,
+    "real_estate": 0.78,
     "semiconductors": 1.54,
     "software": 1.202,
     "utilities": 0.613
