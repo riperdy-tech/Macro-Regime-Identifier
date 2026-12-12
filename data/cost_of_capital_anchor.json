@@ -1,7 +1,7 @@
 {
   "anchor_id": "cost_of_capital",
-  "asof": "2026-12-11",
-  "built_at": "2026-12-11T12:15:29.880932+00:00",
+  "asof": "2026-12-12",
+  "built_at": "2026-12-12T12:23:10.138983+00:00",
   "degraded": true,
   "equity_aggregate": null,
   "erp_basis": "unavailable",
@@ -23,7 +23,7 @@
   "loading_source": "beta_vs_SPY_5y",
   "market_implied_coe": null,
   "market_implied_erp": null,
-  "oldest_leg_age_days": 71,
+  "oldest_leg_age_days": 72,
   "provenance": {
     "degradation_reasons": [
       "erp: implied method configured but no equity aggregate is available at 'data/anchors/equity_aggregate.json'; MRI holds no equity data by design",
@@ -31,12 +31,12 @@
     ],
     "input_dates": {
       "CPIAUCSL": "2026-11-01",
-      "DFII10": "2026-12-09",
-      "DGS10": "2026-12-09",
+      "DFII10": "2026-12-10",
+      "DGS10": "2026-12-10",
       "PCEPI": "2026-10-01",
-      "T10YIE": "2026-12-10",
+      "T10YIE": "2026-12-11",
       "THREEFYTP10": "2026-12-04",
-      "sector_proxy_prices": "2026-12-09"
+      "sector_proxy_prices": "2026-12-10"
     },
     "notes": [
       "Cost of EQUITY, not WACC: the downstream cash flow (NI + D&A - capex) is levered and is compared against market cap, so a firm-level WACC would double-count the debt claim."
@@ -45,48 +45,48 @@
     "scoring_mode": "point_in_time"
   },
   "risk_free": {
-    "breakeven_10y": 0.0213,
-    "nominal_10y": 0.0492,
-    "real_10y": 0.0281,
+    "breakeven_10y": 0.0209,
+    "nominal_10y": 0.0493,
+    "real_10y": 0.028,
     "term_premium": 0.009048
   },
   "sector_loadings": {
-    "banks": 0.976,
-    "biotech": 1.13,
-    "communication_services": 0.98,
-    "consumer_discretionary": 1.205,
-    "consumer_staples": 0.335,
+    "banks": 0.975,
+    "biotech": 1.129,
+    "communication_services": 0.977,
+    "consumer_discretionary": 1.202,
+    "consumer_staples": 0.336,
     "energy": 0.526,
     "financials": 0.818,
-    "health_care": 0.517,
-    "homebuilders": 1.097,
-    "industrials": 0.865,
+    "health_care": 0.519,
+    "homebuilders": 1.098,
+    "industrials": 0.867,
     "information_technology": 1.408,
-    "materials": 0.833,
-    "oil_gas_ep": 0.757,
-    "real_estate": 0.671,
-    "semiconductors": 1.806,
-    "software": 1.302,
-    "utilities": 0.423
+    "materials": 0.836,
+    "oil_gas_ep": 0.756,
+    "real_estate": 0.67,
+    "semiconductors": 1.805,
+    "software": 1.301,
+    "utilities": 0.425
   },
   "sector_loadings_adjusted": {
-    "banks": 0.984,
-    "biotech": 1.087,
-    "communication_services": 0.987,
-    "consumer_discretionary": 1.137,
-    "consumer_staples": 0.554,
+    "banks": 0.983,
+    "biotech": 1.086,
+    "communication_services": 0.985,
+    "consumer_discretionary": 1.135,
+    "consumer_staples": 0.555,
     "energy": 0.682,
     "financials": 0.878,
-    "health_care": 0.676,
-    "homebuilders": 1.065,
-    "industrials": 0.91,
+    "health_care": 0.678,
+    "homebuilders": 1.066,
+    "industrials": 0.911,
     "information_technology": 1.273,
-    "materials": 0.888,
+    "materials": 0.89,
     "oil_gas_ep": 0.837,
-    "real_estate": 0.78,
-    "semiconductors": 1.54,
+    "real_estate": 0.779,
+    "semiconductors": 1.539,
     "software": 1.202,
-    "utilities": 0.613
+    "utilities": 0.615
   },
   "source_files": [
     "config/phase_b_sources.yaml",
