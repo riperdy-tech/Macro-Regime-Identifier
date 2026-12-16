@@ -1,6 +1,6 @@
 {
   "schema": "mri.dashboard_data_health.v1",
-  "generated_at": "2026-12-15T16:30:59.727583+00:00",
+  "generated_at": "2026-12-16T10:24:58.478834+00:00",
   "reading_date": "2026-12-01",
   "input_groups": [
     {
@@ -285,14 +285,10 @@
     }
   ],
   "daily": {
-    "run_date": "2026-12-15",
+    "run_date": "2026-12-16",
     "status": "success_with_warnings",
-    "warning_count": 7,
+    "warning_count": 6,
     "warnings": [
-      {
-        "warning": "stale_source:THREEFYTP10",
-        "count": 1
-      },
       {
         "warning": "stale_source:NNUSBIS",
         "count": 1
@@ -322,14 +318,14 @@
     "non_fatal_failures": [],
     "feature_freshness": {
       "gap_days": 0,
-      "max_feature_date": "2026-12-14",
-      "max_raw_observation_date": "2026-12-14",
+      "max_feature_date": "2026-12-15",
+      "max_raw_observation_date": "2026-12-15",
       "stale": false
     }
   },
   "sector_prices": {
-    "last_price_date": "2026-12-15",
-    "age_days": 0,
+    "last_price_date": "2026-12-14",
+    "age_days": 2,
     "fresh": true,
     "fresh_within_days": 5,
     "market_observed": true,

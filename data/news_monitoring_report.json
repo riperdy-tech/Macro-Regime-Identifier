@@ -8,21 +8,21 @@
         "truncation rate exceeds configured threshold"
       ]
     },
-    "failure_count": 40,
+    "failure_count": 41,
     "model": "deepseek-v4-flash",
     "provider": "deepseek",
     "quality_status": "warning",
-    "repair_rate": 9.31619154089808e-05,
+    "repair_rate": 9.260116677470137e-05,
     "repaired_count": 1,
-    "retry_count": 1481,
-    "retry_rate": 0.1379727967207006,
-    "run_at": "2026-12-15T16:30:29.325142",
-    "run_id": "20261215T163028Z-abe9951b",
-    "success_count": 10694,
-    "success_rate": 0.9962735233836407,
+    "retry_count": 1486,
+    "retry_rate": 0.13760533382720622,
+    "run_at": "2026-12-16T10:24:09.889807",
+    "run_id": "20261216T102409Z-139f22f1",
+    "success_count": 10758,
+    "success_rate": 0.9962033521622372,
     "top_failure_modes_json": [
       {
-        "count": 1486,
+        "count": 1491,
         "failure_mode": "1 validation error for NewsClassificationPayload"
       },
       {
@@ -42,7 +42,7 @@
         "failure_mode": "unknown news theme ids: ['uncertainty']"
       }
     ],
-    "total_items": 10734
+    "total_items": 10799
   },
   "disclaimer": "This is a diagnostic operating-quality report for news inputs, AI classifications, and the experimental combined overlay. It is not investment advice, market action guidance, execution guidance, or instructions for changing holdings.",
   "input_quality": {
@@ -65,8 +65,8 @@
     "profile": "live_rss",
     "quality_status": "warning",
     "raw_item_count": 0,
-    "run_at": "2026-12-15T16:30:28.872789",
-    "run_id": "20261215T163028Z-abe9951b",
+    "run_at": "2026-12-16T10:24:09.233434",
+    "run_id": "20261216T102409Z-139f22f1",
     "short_body_count": 0,
     "source_count": 0,
     "unique_item_count": 0,
@@ -89,7 +89,7 @@
       },
       {
         "combined_score": 0.9225549694263525,
-        "news_item_count": 72,
+        "news_item_count": 75,
         "rank": 3,
         "sector_id": "materials"
       },
@@ -106,7 +106,7 @@
         "sector_id": "semiconductors"
       }
     ],
-    "diagnostic_date": "2026-12-15T00:00:00",
+    "diagnostic_date": "2026-12-16T00:00:00",
     "macro_only_top_sectors_json": [
       {
         "rank": 1,
@@ -135,86 +135,86 @@
       }
     ],
     "max_rank_change": 0,
-    "news_item_count": 1623,
+    "news_item_count": 1634,
     "overlay_status": "ok",
-    "run_at": "2026-12-15T16:30:29.418779",
-    "run_id": "20261215T163028Z-abe9951b",
+    "run_at": "2026-12-16T10:24:10.024781",
+    "run_id": "20261216T102409Z-139f22f1",
     "sectors_changed_by_news_json": [],
     "thin_news_warning": true,
     "top_news_themes_json": [
       {
         "id": "inflation_pressure",
-        "item_count": 140,
-        "score": 7.5042528125639985
+        "item_count": 138,
+        "score": 7.509347138434696
       },
       {
         "id": "geopolitical_risk",
-        "item_count": 400,
-        "score": 6.474621730775316
+        "item_count": 401,
+        "score": 6.399206902593987
+      },
+      {
+        "id": "monetary_tightening",
+        "item_count": 85,
+        "score": 5.307772589654628
       },
       {
         "id": "financial_stability_risk",
         "item_count": 135,
-        "score": 5.412441696538605
+        "score": 4.911862431063941
       },
       {
-        "id": "monetary_tightening",
-        "item_count": 86,
-        "score": 5.409548433906471
-      },
-      {
-        "id": "growth_slowdown",
-        "item_count": 119,
-        "score": 4.427746695180217
+        "id": "growth_acceleration",
+        "item_count": 68,
+        "score": 4.16538116561188
       }
     ],
     "top_sector_headwinds_json": [
       {
         "id": "real_estate",
-        "item_count": 157,
-        "score": -8.443885674961043
+        "item_count": 156,
+        "score": -8.010168707914188
       },
       {
         "id": "consumer_discretionary",
-        "item_count": 170,
-        "score": -6.478227622290459
+        "item_count": 167,
+        "score": -6.394882027059489
       },
       {
         "id": "information_technology",
-        "item_count": 271,
-        "score": -3.0336547780335197
+        "item_count": 265,
+        "score": -2.585008532938214
       },
       {
         "id": "consumer_staples",
         "item_count": 52,
-        "score": -1.3624107472190314
+        "score": -1.6225840859435137
       }
     ],
     "top_sector_tailwinds_json": [
       {
         "id": "energy",
-        "item_count": 268,
-        "score": 5.931807334577693
+        "item_count": 273,
+        "score": 6.388841183988343
       },
       {
-        "id": "utilities",
-        "item_count": 143,
-        "score": 1.9345830022293777
+        "id": "industrials",
+        "item_count": 193,
+        "score": 1.6937886862093872
       },
       {
         "id": "health_care",
         "item_count": 38,
-        "score": 1.7767906917131953
+        "score": 1.357352838467708
       },
       {
-        "id": "industrials",
-        "item_count": 186,
-        "score": 1.4332881553938048
+        "id": "utilities",
+        "item_count": 146,
+        "score": 1.0485673493410843
       },
       {
         "id": "materials",
-        "item_count": 72,
-        "score": 0.3182306449712948
+        "item_count": 75,
+        "score": 0.40683340065497464
       }
     ]
   },
