@@ -1,5 +1,5 @@
 {
-  "built_at": "2026-12-16T10:13:39.418684+00:00",
+  "built_at": "2026-12-17T02:56:59.955177+00:00",
   "composition_id": "9891321cdb5d8eaf",
   "coverage": 1.0,
   "date": "2026-12-01",
@@ -8,9 +8,9 @@
     "macro_confidence is a v1 alias for peakedness * coverage; removed in schema 3. Use coverage and peakedness separately -- neither is a multiplier."
   ],
   "disclaimer": "This sector ranking is an experimental macro diagnostic. It is not investment advice and does not provide trading, allocation, portfolio sizing, or security selection guidance. Proxy tickers are reporting references only.",
-  "macro_confidence": 0.030354411995248798,
+  "macro_confidence": 0.03308880081822607,
   "parameter_vintage": "none:softmax_v1",
-  "peakedness": 0.030354411995248798,
+  "peakedness": 0.03308880081822607,
   "process_id": "MRI-07",
   "raw_macro_leader": "tightening",
   "reasons": [],
@@ -23,48 +23,48 @@
         {
           "component_id": "goldilocks",
           "component_type": "regime_prior",
-          "contribution": 0.02450172293689846,
-          "input_value": 0.2450172293689846,
+          "contribution": 0.02481902001407181,
+          "input_value": 0.2481902001407181,
           "reason": "ok",
           "weight_or_exposure": 0.1
         },
         {
           "component_id": "reflation",
           "component_type": "regime_prior",
-          "contribution": 0.08066540554750437,
-          "input_value": 0.23047258727858394,
+          "contribution": 0.08171002177613218,
+          "input_value": 0.2334572050746634,
           "reason": "ok",
           "weight_or_exposure": 0.35
         },
         {
           "component_id": "stagflation",
           "component_type": "regime_prior",
-          "contribution": 0.008371606595497766,
-          "input_value": 0.16743213190995532,
+          "contribution": 0.008149026477369729,
+          "input_value": 0.1629805295473946,
           "reason": "ok",
           "weight_or_exposure": 0.05
         },
         {
           "component_id": "recession",
           "component_type": "regime_prior",
-          "contribution": -0.019798303243586467,
-          "input_value": 0.09899151621793233,
+          "contribution": -0.01920759638695229,
+          "input_value": 0.09603798193476144,
           "reason": "ok",
           "weight_or_exposure": -0.2
         },
         {
           "component_id": "tightening",
           "component_type": "regime_prior",
-          "contribution": -0.012904326761227193,
-          "input_value": 0.25808653522454383,
+          "contribution": -0.012966704165123131,
+          "input_value": 0.2593340833024626,
           "reason": "ok",
           "weight_or_exposure": -0.05
         },
         {
           "component_id": "growth_momentum",
           "component_type": "dimension_exposure",
-          "contribution": 0.17866396495222542,
-          "input_value": 0.3248435726404098,
+          "contribution": 0.20049329049200204,
+          "input_value": 0.3645332554400037,
           "reason": "ok",
           "weight_or_exposure": 0.55
         },
@@ -87,8 +87,8 @@
         {
           "component_id": "credit_liquidity",
           "component_type": "dimension_exposure",
-          "contribution": -0.14336725056738486,
-          "input_value": 0.5734690022695395,
+          "contribution": -0.14342061496646535,
+          "input_value": 0.5736824598658614,
           "reason": "ok",
           "weight_or_exposure": -0.25
         },
@@ -109,24 +109,24 @@
           "weight_or_exposure": 0.3
         }
       ],
-      "confidence_adjusted_score": 0.48656784059748803,
+      "confidence_adjusted_score": 0.5100114643785956,
       "exposure_source": "hand_set_v1",
       "label": "Materials",
-      "macro_confidence": 0.030354411995248798,
+      "macro_confidence": 0.03308880081822607,
       "macro_raw_dominant_regime": "tightening",
       "macro_reported_regime": "goldilocks",
       "parent_sector_id": null,
       "proxy_ticker": "XLB",
       "rank": 1,
-      "raw_sector_score": 0.48656784059748803,
+      "raw_sector_score": 0.5100114643785956,
       "sector_id": "materials",
-      "tilt_score": 0.48656784059748803,
+      "tilt_score": 0.5100114643785956,
       "top_opposing_components": [
         {
           "component_id": "credit_liquidity",
           "component_type": "dimension_exposure",
-          "contribution": -0.14336725056738486,
-          "input_value": 0.5734690022695395,
+          "contribution": -0.14342061496646535,
+          "input_value": 0.5736824598658614,
           "reason": "ok",
           "weight_or_exposure": -0.25
         },
@@ -141,16 +141,16 @@
         {
           "component_id": "recession",
           "component_type": "regime_prior",
-          "contribution": -0.019798303243586467,
-          "input_value": 0.09899151621793233,
+          "contribution": -0.01920759638695229,
+          "input_value": 0.09603798193476144,
           "reason": "ok",
           "weight_or_exposure": -0.2
         },
         {
           "component_id": "tightening",
           "component_type": "regime_prior",
-          "contribution": -0.012904326761227193,
-          "input_value": 0.25808653522454383,
+          "contribution": -0.012966704165123131,
+          "input_value": 0.2593340833024626,
           "reason": "ok",
           "weight_or_exposure": -0.05
         }
@@ -159,8 +159,8 @@
         {
           "component_id": "growth_momentum",
           "component_type": "dimension_exposure",
-          "contribution": 0.17866396495222542,
-          "input_value": 0.3248435726404098,
+          "contribution": 0.20049329049200204,
+          "input_value": 0.3645332554400037,
           "reason": "ok",
           "weight_or_exposure": 0.55
         },
@@ -191,8 +191,8 @@
         {
           "component_id": "reflation",
           "component_type": "regime_prior",
-          "contribution": 0.08066540554750437,
-          "input_value": 0.23047258727858394,
+          "contribution": 0.08171002177613218,
+          "input_value": 0.2334572050746634,
           "reason": "ok",
           "weight_or_exposure": 0.35
         }
@@ -203,48 +203,48 @@
         {
           "component_id": "goldilocks",
           "component_type": "regime_prior",
-          "contribution": -0.01225086146844923,
-          "input_value": 0.2450172293689846,
+          "contribution": -0.012409510007035905,
+          "input_value": 0.2481902001407181,
           "reason": "ok",
           "weight_or_exposure": -0.05
         },
         {
           "component_id": "reflation",
           "component_type": "regime_prior",
-          "contribution": 0.06914177618357518,
-          "input_value": 0.23047258727858394,
+          "contribution": 0.07003716152239901,
+          "input_value": 0.2334572050746634,
           "reason": "ok",
           "weight_or_exposure": 0.3
         },
         {
           "component_id": "stagflation",
           "component_type": "regime_prior",
-          "contribution": 0.058601246168484354,
-          "input_value": 0.16743213190995532,
+          "contribution": 0.0570431853415881,
+          "input_value": 0.1629805295473946,
           "reason": "ok",
           "weight_or_exposure": 0.35
         },
         {
           "component_id": "recession",
           "component_type": "regime_prior",
-          "contribution": -0.014848727432689848,
-          "input_value": 0.09899151621793233,
+          "contribution": -0.014405697290214216,
+          "input_value": 0.09603798193476144,
           "reason": "ok",
           "weight_or_exposure": -0.15
         },
         {
           "component_id": "tightening",
           "component_type": "regime_prior",
-          "contribution": 0.025808653522454386,
-          "input_value": 0.25808653522454383,
+          "contribution": 0.025933408330246262,
+          "input_value": 0.2593340833024626,
           "reason": "ok",
           "weight_or_exposure": 0.1
         },
         {
           "component_id": "growth_momentum",
           "component_type": "dimension_exposure",
-          "contribution": 0.09745307179212294,
-          "input_value": 0.3248435726404098,
+          "contribution": 0.1093599766320011,
+          "input_value": 0.3645332554400037,
           "reason": "ok",
           "weight_or_exposure": 0.3
         },
@@ -267,8 +267,8 @@
         {
           "component_id": "credit_liquidity",
           "component_type": "dimension_exposure",
-          "contribution": -0.1146938004539079,
-          "input_value": 0.5734690022695395,
+          "contribution": -0.11473649197317229,
+          "input_value": 0.5736824598658614,
           "reason": "ok",
           "weight_or_exposure": -0.2
         },
@@ -281,24 +281,24 @@
           "weight_or_exposure": 0.1
         }
       ],
-      "confidence_adjusted_score": 0.4043757171153457,
+      "confidence_adjusted_score": 0.41598639135956794,
       "exposure_source": "hand_set_v1",
       "label": "Energy",
-      "macro_confidence": 0.030354411995248798,
+      "macro_confidence": 0.03308880081822607,
       "macro_raw_dominant_regime": "tightening",
       "macro_reported_regime": "goldilocks",
       "parent_sector_id": null,
       "proxy_ticker": "XLE",
       "rank": 2,
-      "raw_sector_score": 0.4043757171153457,
+      "raw_sector_score": 0.41598639135956794,
       "sector_id": "energy",
-      "tilt_score": 0.4043757171153457,
+      "tilt_score": 0.41598639135956794,
       "top_opposing_components": [
         {
           "component_id": "credit_liquidity",
           "component_type": "dimension_exposure",
-          "contribution": -0.1146938004539079,
-          "input_value": 0.5734690022695395,
+          "contribution": -0.11473649197317229,
+          "input_value": 0.5736824598658614,
           "reason": "ok",
           "weight_or_exposure": -0.2
         },
@@ -313,16 +313,16 @@
         {
           "component_id": "recession",
           "component_type": "regime_prior",
-          "contribution": -0.014848727432689848,
-          "input_value": 0.09899151621793233,
+          "contribution": -0.014405697290214216,
+          "input_value": 0.09603798193476144,
           "reason": "ok",
           "weight_or_exposure": -0.15
         },
         {
           "component_id": "goldilocks",
           "component_type": "regime_prior",
-          "contribution": -0.01225086146844923,
-          "input_value": 0.2450172293689846,
+          "contribution": -0.012409510007035905,
+          "input_value": 0.2481902001407181,
           "reason": "ok",
           "weight_or_exposure": -0.05
         }
@@ -339,24 +339,24 @@
         {
           "component_id": "growth_momentum",
           "component_type": "dimension_exposure",
-          "contribution": 0.09745307179212294,
-          "input_value": 0.3248435726404098,
+          "contribution": 0.1093599766320011,
+          "input_value": 0.3645332554400037,
           "reason": "ok",
           "weight_or_exposure": 0.3
         },
         {
           "component_id": "reflation",
           "component_type": "regime_prior",
-          "contribution": 0.06914177618357518,
-          "input_value": 0.23047258727858394,
+          "contribution": 0.07003716152239901,
+          "input_value": 0.2334572050746634,
           "reason": "ok",
           "weight_or_exposure": 0.3
         },
         {
           "component_id": "stagflation",
           "component_type": "regime_prior",
-          "contribution": 0.058601246168484354,
-          "input_value": 0.16743213190995532,
+          "contribution": 0.0570431853415881,
+          "input_value": 0.1629805295473946,
           "reason": "ok",
           "weight_or_exposure": 0.35
         },
@@ -375,48 +375,48 @@
         {
           "component_id": "goldilocks",
           "component_type": "regime_prior",
-          "contribution": 0.01225086146844923,
-          "input_value": 0.2450172293689846,
+          "contribution": 0.012409510007035905,
+          "input_value": 0.2481902001407181,
           "reason": "ok",
           "weight_or_exposure": 0.05
         },
         {
           "component_id": "reflation",
           "component_type": "regime_prior",
-          "contribution": -0.011523629363929198,
-          "input_value": 0.23047258727858394,
+          "contribution": -0.01167286025373317,
+          "input_value": 0.2334572050746634,
           "reason": "ok",
           "weight_or_exposure": -0.05
         },
         {
           "component_id": "stagflation",
           "component_type": "regime_prior",
-          "contribution": -0.04185803297748883,
-          "input_value": 0.16743213190995532,
+          "contribution": -0.04074513238684865,
+          "input_value": 0.1629805295473946,
           "reason": "ok",
           "weight_or_exposure": -0.25
         },
         {
           "component_id": "recession",
           "component_type": "regime_prior",
-          "contribution": -0.02474787905448308,
-          "input_value": 0.09899151621793233,
+          "contribution": -0.02400949548369036,
+          "input_value": 0.09603798193476144,
           "reason": "ok",
           "weight_or_exposure": -0.25
         },
         {
           "component_id": "tightening",
           "component_type": "regime_prior",
-          "contribution": -0.10323461408981754,
-          "input_value": 0.25808653522454383,
+          "contribution": -0.10373363332098505,
+          "input_value": 0.2593340833024626,
           "reason": "ok",
           "weight_or_exposure": -0.4
         },
         {
           "component_id": "growth_momentum",
           "component_type": "dimension_exposure",
-          "contribution": 0.03248435726404098,
-          "input_value": 0.3248435726404098,
+          "contribution": 0.036453325544000374,
+          "input_value": 0.3645332554400037,
           "reason": "ok",
           "weight_or_exposure": 0.1
         },
@@ -439,8 +439,8 @@
         {
           "component_id": "credit_liquidity",
           "component_type": "dimension_exposure",
-          "contribution": -0.3154079512482467,
-          "input_value": 0.5734690022695395,
+          "contribution": -0.3155253529262238,
+          "input_value": 0.5736824598658614,
           "reason": "ok",
           "weight_or_exposure": -0.55
         },
@@ -469,32 +469,32 @@
           "weight_or_exposure": 0.2
         }
       ],
-      "confidence_adjusted_score": 0.2907792807622159,
+      "confidence_adjusted_score": 0.2959925299432464,
       "exposure_source": "hand_set_v1",
       "label": "Real Estate",
-      "macro_confidence": 0.030354411995248798,
+      "macro_confidence": 0.03308880081822607,
       "macro_raw_dominant_regime": "tightening",
       "macro_reported_regime": "goldilocks",
       "parent_sector_id": null,
       "proxy_ticker": "XLRE",
       "rank": 3,
-      "raw_sector_score": 0.2907792807622159,
+      "raw_sector_score": 0.2959925299432464,
       "sector_id": "real_estate",
-      "tilt_score": 0.2907792807622159,
+      "tilt_score": 0.2959925299432464,
       "top_opposing_components": [
         {
           "component_id": "credit_liquidity",
           "component_type": "dimension_exposure",
-          "contribution": -0.3154079512482467,
-          "input_value": 0.5734690022695395,
+          "contribution": -0.3155253529262238,
+          "input_value": 0.5736824598658614,
           "reason": "ok",
           "weight_or_exposure": -0.55
         },
         {
           "component_id": "tightening",
           "component_type": "regime_prior",
-          "contribution": -0.10323461408981754,
-          "input_value": 0.25808653522454383,
+          "contribution": -0.10373363332098505,
+          "input_value": 0.2593340833024626,
           "reason": "ok",
           "weight_or_exposure": -0.4
         },
@@ -509,16 +509,16 @@
         {
           "component_id": "stagflation",
           "component_type": "regime_prior",
-          "contribution": -0.04185803297748883,
-          "input_value": 0.16743213190995532,
+          "contribution": -0.04074513238684865,
+          "input_value": 0.1629805295473946,
           "reason": "ok",
           "weight_or_exposure": -0.25
         },
         {
           "component_id": "recession",
           "component_type": "regime_prior",
-          "contribution": -0.02474787905448308,
-          "input_value": 0.09899151621793233,
+          "contribution": -0.02400949548369036,
+          "input_value": 0.09603798193476144,
           "reason": "ok",
           "weight_or_exposure": -0.25
         }
@@ -559,8 +559,8 @@
         {
           "component_id": "growth_momentum",
           "component_type": "dimension_exposure",
-          "contribution": 0.03248435726404098,
-          "input_value": 0.3248435726404098,
+          "contribution": 0.036453325544000374,
+          "input_value": 0.3645332554400037,
           "reason": "ok",
           "weight_or_exposure": 0.1
         }
@@ -571,48 +571,48 @@
         {
           "component_id": "goldilocks",
           "component_type": "regime_prior",
-          "contribution": 0.07350516881069538,
-          "input_value": 0.2450172293689846,
+          "contribution": 0.07445706004221543,
+          "input_value": 0.2481902001407181,
           "reason": "ok",
           "weight_or_exposure": 0.3
         },
         {
           "component_id": "reflation",
           "component_type": "regime_prior",
-          "contribution": 0.011523629363929198,
-          "input_value": 0.23047258727858394,
+          "contribution": 0.01167286025373317,
+          "input_value": 0.2334572050746634,
           "reason": "ok",
           "weight_or_exposure": 0.05
         },
         {
           "component_id": "stagflation",
           "component_type": "regime_prior",
-          "contribution": -0.050229639572986595,
-          "input_value": 0.16743213190995532,
+          "contribution": -0.04889415886421838,
+          "input_value": 0.1629805295473946,
           "reason": "ok",
           "weight_or_exposure": -0.3
         },
         {
           "component_id": "recession",
           "component_type": "regime_prior",
-          "contribution": -0.019798303243586467,
-          "input_value": 0.09899151621793233,
+          "contribution": -0.01920759638695229,
+          "input_value": 0.09603798193476144,
           "reason": "ok",
           "weight_or_exposure": -0.2
         },
         {
           "component_id": "tightening",
           "component_type": "regime_prior",
-          "contribution": -0.06452163380613596,
-          "input_value": 0.25808653522454383,
+          "contribution": -0.06483352082561565,
+          "input_value": 0.2593340833024626,
           "reason": "ok",
           "weight_or_exposure": -0.25
         },
         {
           "component_id": "growth_momentum",
           "component_type": "dimension_exposure",
-          "contribution": 0.19490614358424588,
-          "input_value": 0.3248435726404098,
+          "contribution": 0.2187199532640022,
+          "input_value": 0.3645332554400037,
           "reason": "ok",
           "weight_or_exposure": 0.6
         },
@@ -635,8 +635,8 @@
         {
           "component_id": "credit_liquidity",
           "component_type": "dimension_exposure",
-          "contribution": -0.17204070068086183,
-          "input_value": 0.5734690022695395,
+          "contribution": -0.17210473795975842,
+          "input_value": 0.5736824598658614,
           "reason": "ok",
           "weight_or_exposure": -0.3
         },
@@ -649,24 +649,24 @@
           "weight_or_exposure": -0.2
         }
       ],
-      "confidence_adjusted_score": 0.23085726567926013,
+      "confidence_adjusted_score": 0.25732246074736664,
       "exposure_source": "hand_set_v1",
       "label": "Information Technology",
-      "macro_confidence": 0.030354411995248798,
+      "macro_confidence": 0.03308880081822607,
       "macro_raw_dominant_regime": "tightening",
       "macro_reported_regime": "goldilocks",
       "parent_sector_id": null,
       "proxy_ticker": "XLK",
       "rank": 4,
-      "raw_sector_score": 0.23085726567926013,
+      "raw_sector_score": 0.25732246074736664,
       "sector_id": "information_technology",
-      "tilt_score": 0.23085726567926013,
+      "tilt_score": 0.25732246074736664,
       "top_opposing_components": [
         {
           "component_id": "credit_liquidity",
           "component_type": "dimension_exposure",
-          "contribution": -0.17204070068086183,
-          "input_value": 0.5734690022695395,
+          "contribution": -0.17210473795975842,
+          "input_value": 0.5736824598658614,
           "reason": "ok",
           "weight_or_exposure": -0.3
         },
@@ -681,24 +681,24 @@
         {
           "component_id": "tightening",
           "component_type": "regime_prior",
-          "contribution": -0.06452163380613596,
-          "input_value": 0.25808653522454383,
+          "contribution": -0.06483352082561565,
+          "input_value": 0.2593340833024626,
           "reason": "ok",
           "weight_or_exposure": -0.25
         },
         {
           "component_id": "stagflation",
           "component_type": "regime_prior",
-          "contribution": -0.050229639572986595,
-          "input_value": 0.16743213190995532,
+          "contribution": -0.04889415886421838,
+          "input_value": 0.1629805295473946,
           "reason": "ok",
           "weight_or_exposure": -0.3
         },
         {
           "component_id": "recession",
           "component_type": "regime_prior",
-          "contribution": -0.019798303243586467,
-          "input_value": 0.09899151621793233,
+          "contribution": -0.01920759638695229,
+          "input_value": 0.09603798193476144,
           "reason": "ok",
           "weight_or_exposure": -0.2
         }
@@ -715,16 +715,16 @@
         {
           "component_id": "growth_momentum",
           "component_type": "dimension_exposure",
-          "contribution": 0.19490614358424588,
-          "input_value": 0.3248435726404098,
+          "contribution": 0.2187199532640022,
+          "input_value": 0.3645332554400037,
           "reason": "ok",
           "weight_or_exposure": 0.6
         },
         {
           "component_id": "goldilocks",
           "component_type": "regime_prior",
-          "contribution": 0.07350516881069538,
-          "input_value": 0.2450172293689846,
+          "contribution": 0.07445706004221543,
+          "input_value": 0.2481902001407181,
           "reason": "ok",
           "weight_or_exposure": 0.3
         },
@@ -739,8 +739,8 @@
         {
           "component_id": "reflation",
           "component_type": "regime_prior",
-          "contribution": 0.011523629363929198,
-          "input_value": 0.23047258727858394,
+          "contribution": 0.01167286025373317,
+          "input_value": 0.2334572050746634,
           "reason": "ok",
           "weight_or_exposure": 0.05
         }
@@ -751,48 +751,48 @@
         {
           "component_id": "goldilocks",
           "component_type": "regime_prior",
-          "contribution": 0.04900344587379692,
-          "input_value": 0.2450172293689846,
+          "contribution": 0.04963804002814362,
+          "input_value": 0.2481902001407181,
           "reason": "ok",
           "weight_or_exposure": 0.2
         },
         {
           "component_id": "reflation",
           "component_type": "regime_prior",
-          "contribution": 0.08066540554750437,
-          "input_value": 0.23047258727858394,
+          "contribution": 0.08171002177613218,
+          "input_value": 0.2334572050746634,
           "reason": "ok",
           "weight_or_exposure": 0.35
         },
         {
           "component_id": "stagflation",
           "component_type": "regime_prior",
-          "contribution": -0.025114819786493298,
-          "input_value": 0.16743213190995532,
+          "contribution": -0.02444707943210919,
+          "input_value": 0.1629805295473946,
           "reason": "ok",
           "weight_or_exposure": -0.15
         },
         {
           "component_id": "recession",
           "component_type": "regime_prior",
-          "contribution": -0.02474787905448308,
-          "input_value": 0.09899151621793233,
+          "contribution": -0.02400949548369036,
+          "input_value": 0.09603798193476144,
           "reason": "ok",
           "weight_or_exposure": -0.25
         },
         {
           "component_id": "tightening",
           "component_type": "regime_prior",
-          "contribution": -0.025808653522454386,
-          "input_value": 0.25808653522454383,
+          "contribution": -0.025933408330246262,
+          "input_value": 0.2593340833024626,
           "reason": "ok",
           "weight_or_exposure": -0.1
         },
         {
           "component_id": "growth_momentum",
           "component_type": "dimension_exposure",
-          "contribution": 0.2111483222162664,
-          "input_value": 0.3248435726404098,
+          "contribution": 0.23694661603600242,
+          "input_value": 0.3645332554400037,
           "reason": "ok",
           "weight_or_exposure": 0.65
         },
@@ -815,8 +815,8 @@
         {
           "component_id": "credit_liquidity",
           "component_type": "dimension_exposure",
-          "contribution": -0.17204070068086183,
-          "input_value": 0.5734690022695395,
+          "contribution": -0.17210473795975842,
+          "input_value": 0.5736824598658614,
           "reason": "ok",
           "weight_or_exposure": -0.3
         },
@@ -829,24 +829,24 @@
           "weight_or_exposure": 0.25
         }
       ],
-      "confidence_adjusted_score": 0.1953302932667092,
+      "confidence_adjusted_score": 0.22402512930790808,
       "exposure_source": "hand_set_v1",
       "label": "Industrials",
-      "macro_confidence": 0.030354411995248798,
+      "macro_confidence": 0.03308880081822607,
       "macro_raw_dominant_regime": "tightening",
       "macro_reported_regime": "goldilocks",
       "parent_sector_id": null,
       "proxy_ticker": "XLI",
       "rank": 5,
-      "raw_sector_score": 0.1953302932667092,
+      "raw_sector_score": 0.22402512930790808,
       "sector_id": "industrials",
-      "tilt_score": 0.1953302932667092,
+      "tilt_score": 0.22402512930790808,
       "top_opposing_components": [
         {
           "component_id": "credit_liquidity",
           "component_type": "dimension_exposure",
-          "contribution": -0.17204070068086183,
-          "input_value": 0.5734690022695395,
+          "contribution": -0.17210473795975842,
+          "input_value": 0.5736824598658614,
           "reason": "ok",
           "weight_or_exposure": -0.3
         },
@@ -861,24 +861,24 @@
         {
           "component_id": "tightening",
           "component_type": "regime_prior",
-          "contribution": -0.025808653522454386,
-          "input_value": 0.25808653522454383,
+          "contribution": -0.025933408330246262,
+          "input_value": 0.2593340833024626,
           "reason": "ok",
           "weight_or_exposure": -0.1
         },
         {
           "component_id": "stagflation",
           "component_type": "regime_prior",
-          "contribution": -0.025114819786493298,
-          "input_value": 0.16743213190995532,
+          "contribution": -0.02444707943210919,
+          "input_value": 0.1629805295473946,
           "reason": "ok",
           "weight_or_exposure": -0.15
         },
         {
           "component_id": "recession",
           "component_type": "regime_prior",
-          "contribution": -0.02474787905448308,
-          "input_value": 0.09899151621793233,
+          "contribution": -0.02400949548369036,
+          "input_value": 0.09603798193476144,
           "reason": "ok",
           "weight_or_exposure": -0.25
         }
@@ -887,8 +887,8 @@
         {
           "component_id": "growth_momentum",
           "component_type": "dimension_exposure",
-          "contribution": 0.2111483222162664,
-          "input_value": 0.3248435726404098,
+          "contribution": 0.23694661603600242,
+          "input_value": 0.3645332554400037,
           "reason": "ok",
           "weight_or_exposure": 0.65
         },
@@ -903,16 +903,16 @@
         {
           "component_id": "reflation",
           "component_type": "regime_prior",
-          "contribution": 0.08066540554750437,
-          "input_value": 0.23047258727858394,
+          "contribution": 0.08171002177613218,
+          "input_value": 0.2334572050746634,
           "reason": "ok",
           "weight_or_exposure": 0.35
         },
         {
           "component_id": "goldilocks",
           "component_type": "regime_prior",
-          "contribution": 0.04900344587379692,
-          "input_value": 0.2450172293689846,
+          "contribution": 0.04963804002814362,
+          "input_value": 0.2481902001407181,
           "reason": "ok",
           "weight_or_exposure": 0.2
         },
@@ -931,228 +931,48 @@
         {
           "component_id": "goldilocks",
           "component_type": "regime_prior",
-          "contribution": 0.03675258440534769,
-          "input_value": 0.2450172293689846,
-          "reason": "ok",
-          "weight_or_exposure": 0.15
-        },
-        {
-          "component_id": "reflation",
-          "component_type": "regime_prior",
-          "contribution": 0.011523629363929198,
-          "input_value": 0.23047258727858394,
-          "reason": "ok",
-          "weight_or_exposure": 0.05
-        },
-        {
-          "component_id": "stagflation",
-          "component_type": "regime_prior",
-          "contribution": -0.025114819786493298,
-          "input_value": 0.16743213190995532,
-          "reason": "ok",
-          "weight_or_exposure": -0.15
-        },
-        {
-          "component_id": "recession",
-          "component_type": "regime_prior",
-          "contribution": -0.009899151621793233,
-          "input_value": 0.09899151621793233,
-          "reason": "ok",
-          "weight_or_exposure": -0.1
-        },
-        {
-          "component_id": "tightening",
-          "component_type": "regime_prior",
-          "contribution": -0.03871298028368157,
-          "input_value": 0.25808653522454383,
-          "reason": "ok",
-          "weight_or_exposure": -0.15
-        },
-        {
-          "component_id": "growth_momentum",
-          "component_type": "dimension_exposure",
-          "contribution": 0.11369525042414343,
-          "input_value": 0.3248435726404098,
-          "reason": "ok",
-          "weight_or_exposure": 0.35
-        },
-        {
-          "component_id": "inflation_pressure",
-          "component_type": "dimension_exposure",
-          "contribution": -0.07705281507102493,
-          "input_value": 0.38526407535512464,
-          "reason": "ok",
-          "weight_or_exposure": -0.2
-        },
-        {
-          "component_id": "policy_stance",
-          "component_type": "dimension_exposure",
-          "contribution": 0.16490865842143593,
-          "input_value": -0.47116759548981696,
-          "reason": "ok",
-          "weight_or_exposure": -0.35
-        },
-        {
-          "component_id": "credit_liquidity",
-          "component_type": "dimension_exposure",
-          "contribution": -0.1146938004539079,
-          "input_value": 0.5734690022695395,
-          "reason": "ok",
-          "weight_or_exposure": -0.2
-        },
-        {
-          "component_id": "yield_curve",
-          "component_type": "dimension_exposure",
-          "contribution": 0.02163725349381304,
-          "input_value": -0.2163725349381304,
-          "reason": "ok",
-          "weight_or_exposure": -0.1
-        }
-      ],
-      "confidence_adjusted_score": 0.08304380889176836,
-      "exposure_source": "hand_set_v1",
-      "label": "Communication Services",
-      "macro_confidence": 0.030354411995248798,
-      "macro_raw_dominant_regime": "tightening",
-      "macro_reported_regime": "goldilocks",
-      "parent_sector_id": null,
-      "proxy_ticker": "XLC",
-      "rank": 6,
-      "raw_sector_score": 0.08304380889176836,
-      "sector_id": "communication_services",
-      "tilt_score": 0.08304380889176836,
-      "top_opposing_components": [
-        {
-          "component_id": "credit_liquidity",
-          "component_type": "dimension_exposure",
-          "contribution": -0.1146938004539079,
-          "input_value": 0.5734690022695395,
-          "reason": "ok",
-          "weight_or_exposure": -0.2
-        },
-        {
-          "component_id": "inflation_pressure",
-          "component_type": "dimension_exposure",
-          "contribution": -0.07705281507102493,
-          "input_value": 0.38526407535512464,
-          "reason": "ok",
-          "weight_or_exposure": -0.2
-        },
-        {
-          "component_id": "tightening",
-          "component_type": "regime_prior",
-          "contribution": -0.03871298028368157,
-          "input_value": 0.25808653522454383,
-          "reason": "ok",
-          "weight_or_exposure": -0.15
-        },
-        {
-          "component_id": "stagflation",
-          "component_type": "regime_prior",
-          "contribution": -0.025114819786493298,
-          "input_value": 0.16743213190995532,
-          "reason": "ok",
-          "weight_or_exposure": -0.15
-        },
-        {
-          "component_id": "recession",
-          "component_type": "regime_prior",
-          "contribution": -0.009899151621793233,
-          "input_value": 0.09899151621793233,
-          "reason": "ok",
-          "weight_or_exposure": -0.1
-        }
-      ],
-      "top_supporting_components": [
-        {
-          "component_id": "policy_stance",
-          "component_type": "dimension_exposure",
-          "contribution": 0.16490865842143593,
-          "input_value": -0.47116759548981696,
-          "reason": "ok",
-          "weight_or_exposure": -0.35
-        },
-        {
-          "component_id": "growth_momentum",
-          "component_type": "dimension_exposure",
-          "contribution": 0.11369525042414343,
-          "input_value": 0.3248435726404098,
-          "reason": "ok",
-          "weight_or_exposure": 0.35
-        },
-        {
-          "component_id": "goldilocks",
-          "component_type": "regime_prior",
-          "contribution": 0.03675258440534769,
-          "input_value": 0.2450172293689846,
-          "reason": "ok",
-          "weight_or_exposure": 0.15
-        },
-        {
-          "component_id": "yield_curve",
-          "component_type": "dimension_exposure",
-          "contribution": 0.02163725349381304,
-          "input_value": -0.2163725349381304,
-          "reason": "ok",
-          "weight_or_exposure": -0.1
-        },
-        {
-          "component_id": "reflation",
-          "component_type": "regime_prior",
-          "contribution": 0.011523629363929198,
-          "input_value": 0.23047258727858394,
-          "reason": "ok",
-          "weight_or_exposure": 0.05
-        }
-      ]
-    },
-    {
-      "components": [
-        {
-          "component_id": "goldilocks",
-          "component_type": "regime_prior",
-          "contribution": 0.06125430734224615,
-          "input_value": 0.2450172293689846,
+          "contribution": 0.062047550035179526,
+          "input_value": 0.2481902001407181,
           "reason": "ok",
           "weight_or_exposure": 0.25
         },
         {
           "component_id": "reflation",
           "component_type": "regime_prior",
-          "contribution": 0.03457088809178759,
-          "input_value": 0.23047258727858394,
+          "contribution": 0.03501858076119951,
+          "input_value": 0.2334572050746634,
           "reason": "ok",
           "weight_or_exposure": 0.15
         },
         {
           "component_id": "stagflation",
           "component_type": "regime_prior",
-          "contribution": -0.050229639572986595,
-          "input_value": 0.16743213190995532,
+          "contribution": -0.04889415886421838,
+          "input_value": 0.1629805295473946,
           "reason": "ok",
           "weight_or_exposure": -0.3
         },
         {
           "component_id": "recession",
           "component_type": "regime_prior",
-          "contribution": -0.034647030676276315,
-          "input_value": 0.09899151621793233,
+          "contribution": -0.033613293677166506,
+          "input_value": 0.09603798193476144,
           "reason": "ok",
           "weight_or_exposure": -0.35
         },
         {
           "component_id": "tightening",
           "component_type": "regime_prior",
-          "contribution": -0.05161730704490877,
-          "input_value": 0.25808653522454383,
+          "contribution": -0.051866816660492525,
+          "input_value": 0.2593340833024626,
           "reason": "ok",
           "weight_or_exposure": -0.2
         },
         {
           "component_id": "growth_momentum",
           "component_type": "dimension_exposure",
-          "contribution": 0.22739050084828685,
-          "input_value": 0.3248435726404098,
+          "contribution": 0.25517327880800256,
+          "input_value": 0.3645332554400037,
           "reason": "ok",
           "weight_or_exposure": 0.7
         },
@@ -1175,8 +995,8 @@
         {
           "component_id": "credit_liquidity",
           "component_type": "dimension_exposure",
-          "contribution": -0.14336725056738486,
-          "input_value": 0.5734690022695395,
+          "contribution": -0.14342061496646535,
+          "input_value": 0.5736824598658614,
           "reason": "ok",
           "weight_or_exposure": -0.25
         },
@@ -1189,18 +1009,18 @@
           "weight_or_exposure": 0.1
         }
       ],
-      "confidence_adjusted_score": 0.07963700275531879,
+      "confidence_adjusted_score": 0.11072705977059355,
       "exposure_source": "hand_set_v1",
       "label": "Consumer Discretionary",
-      "macro_confidence": 0.030354411995248798,
+      "macro_confidence": 0.03308880081822607,
       "macro_raw_dominant_regime": "tightening",
       "macro_reported_regime": "goldilocks",
       "parent_sector_id": null,
       "proxy_ticker": "XLY",
-      "rank": 7,
-      "raw_sector_score": 0.07963700275531879,
+      "rank": 6,
+      "raw_sector_score": 0.11072705977059355,
       "sector_id": "consumer_discretionary",
-      "tilt_score": 0.07963700275531879,
+      "tilt_score": 0.11072705977059355,
       "top_opposing_components": [
         {
           "component_id": "inflation_pressure",
@@ -1213,32 +1033,32 @@
         {
           "component_id": "credit_liquidity",
           "component_type": "dimension_exposure",
-          "contribution": -0.14336725056738486,
-          "input_value": 0.5734690022695395,
+          "contribution": -0.14342061496646535,
+          "input_value": 0.5736824598658614,
           "reason": "ok",
           "weight_or_exposure": -0.25
         },
         {
           "component_id": "tightening",
           "component_type": "regime_prior",
-          "contribution": -0.05161730704490877,
-          "input_value": 0.25808653522454383,
+          "contribution": -0.051866816660492525,
+          "input_value": 0.2593340833024626,
           "reason": "ok",
           "weight_or_exposure": -0.2
         },
         {
           "component_id": "stagflation",
           "component_type": "regime_prior",
-          "contribution": -0.050229639572986595,
-          "input_value": 0.16743213190995532,
+          "contribution": -0.04889415886421838,
+          "input_value": 0.1629805295473946,
           "reason": "ok",
           "weight_or_exposure": -0.3
         },
         {
           "component_id": "recession",
           "component_type": "regime_prior",
-          "contribution": -0.034647030676276315,
-          "input_value": 0.09899151621793233,
+          "contribution": -0.033613293677166506,
+          "input_value": 0.09603798193476144,
           "reason": "ok",
           "weight_or_exposure": -0.35
         }
@@ -1247,8 +1067,8 @@
         {
           "component_id": "growth_momentum",
           "component_type": "dimension_exposure",
-          "contribution": 0.22739050084828685,
-          "input_value": 0.3248435726404098,
+          "contribution": 0.25517327880800256,
+          "input_value": 0.3645332554400037,
           "reason": "ok",
           "weight_or_exposure": 0.7
         },
@@ -1263,16 +1083,16 @@
         {
           "component_id": "goldilocks",
           "component_type": "regime_prior",
-          "contribution": 0.06125430734224615,
-          "input_value": 0.2450172293689846,
+          "contribution": 0.062047550035179526,
+          "input_value": 0.2481902001407181,
           "reason": "ok",
           "weight_or_exposure": 0.25
         },
         {
           "component_id": "reflation",
           "component_type": "regime_prior",
-          "contribution": 0.03457088809178759,
-          "input_value": 0.23047258727858394,
+          "contribution": 0.03501858076119951,
+          "input_value": 0.2334572050746634,
           "reason": "ok",
           "weight_or_exposure": 0.15
         }
@@ -1283,32 +1103,212 @@
         {
           "component_id": "goldilocks",
           "component_type": "regime_prior",
-          "contribution": -0.01225086146844923,
-          "input_value": 0.2450172293689846,
+          "contribution": 0.037228530021107716,
+          "input_value": 0.2481902001407181,
+          "reason": "ok",
+          "weight_or_exposure": 0.15
+        },
+        {
+          "component_id": "reflation",
+          "component_type": "regime_prior",
+          "contribution": 0.01167286025373317,
+          "input_value": 0.2334572050746634,
+          "reason": "ok",
+          "weight_or_exposure": 0.05
+        },
+        {
+          "component_id": "stagflation",
+          "component_type": "regime_prior",
+          "contribution": -0.02444707943210919,
+          "input_value": 0.1629805295473946,
+          "reason": "ok",
+          "weight_or_exposure": -0.15
+        },
+        {
+          "component_id": "recession",
+          "component_type": "regime_prior",
+          "contribution": -0.009603798193476145,
+          "input_value": 0.09603798193476144,
+          "reason": "ok",
+          "weight_or_exposure": -0.1
+        },
+        {
+          "component_id": "tightening",
+          "component_type": "regime_prior",
+          "contribution": -0.03890011249536939,
+          "input_value": 0.2593340833024626,
+          "reason": "ok",
+          "weight_or_exposure": -0.15
+        },
+        {
+          "component_id": "growth_momentum",
+          "component_type": "dimension_exposure",
+          "contribution": 0.12758663940400128,
+          "input_value": 0.3645332554400037,
+          "reason": "ok",
+          "weight_or_exposure": 0.35
+        },
+        {
+          "component_id": "inflation_pressure",
+          "component_type": "dimension_exposure",
+          "contribution": -0.07705281507102493,
+          "input_value": 0.38526407535512464,
+          "reason": "ok",
+          "weight_or_exposure": -0.2
+        },
+        {
+          "component_id": "policy_stance",
+          "component_type": "dimension_exposure",
+          "contribution": 0.16490865842143593,
+          "input_value": -0.47116759548981696,
+          "reason": "ok",
+          "weight_or_exposure": -0.35
+        },
+        {
+          "component_id": "credit_liquidity",
+          "component_type": "dimension_exposure",
+          "contribution": -0.11473649197317229,
+          "input_value": 0.5736824598658614,
+          "reason": "ok",
+          "weight_or_exposure": -0.2
+        },
+        {
+          "component_id": "yield_curve",
+          "component_type": "dimension_exposure",
+          "contribution": 0.02163725349381304,
+          "input_value": -0.2163725349381304,
+          "reason": "ok",
+          "weight_or_exposure": -0.1
+        }
+      ],
+      "confidence_adjusted_score": 0.09829364442893919,
+      "exposure_source": "hand_set_v1",
+      "label": "Communication Services",
+      "macro_confidence": 0.03308880081822607,
+      "macro_raw_dominant_regime": "tightening",
+      "macro_reported_regime": "goldilocks",
+      "parent_sector_id": null,
+      "proxy_ticker": "XLC",
+      "rank": 7,
+      "raw_sector_score": 0.09829364442893919,
+      "sector_id": "communication_services",
+      "tilt_score": 0.09829364442893919,
+      "top_opposing_components": [
+        {
+          "component_id": "credit_liquidity",
+          "component_type": "dimension_exposure",
+          "contribution": -0.11473649197317229,
+          "input_value": 0.5736824598658614,
+          "reason": "ok",
+          "weight_or_exposure": -0.2
+        },
+        {
+          "component_id": "inflation_pressure",
+          "component_type": "dimension_exposure",
+          "contribution": -0.07705281507102493,
+          "input_value": 0.38526407535512464,
+          "reason": "ok",
+          "weight_or_exposure": -0.2
+        },
+        {
+          "component_id": "tightening",
+          "component_type": "regime_prior",
+          "contribution": -0.03890011249536939,
+          "input_value": 0.2593340833024626,
+          "reason": "ok",
+          "weight_or_exposure": -0.15
+        },
+        {
+          "component_id": "stagflation",
+          "component_type": "regime_prior",
+          "contribution": -0.02444707943210919,
+          "input_value": 0.1629805295473946,
+          "reason": "ok",
+          "weight_or_exposure": -0.15
+        },
+        {
+          "component_id": "recession",
+          "component_type": "regime_prior",
+          "contribution": -0.009603798193476145,
+          "input_value": 0.09603798193476144,
+          "reason": "ok",
+          "weight_or_exposure": -0.1
+        }
+      ],
+      "top_supporting_components": [
+        {
+          "component_id": "policy_stance",
+          "component_type": "dimension_exposure",
+          "contribution": 0.16490865842143593,
+          "input_value": -0.47116759548981696,
+          "reason": "ok",
+          "weight_or_exposure": -0.35
+        },
+        {
+          "component_id": "growth_momentum",
+          "component_type": "dimension_exposure",
+          "contribution": 0.12758663940400128,
+          "input_value": 0.3645332554400037,
+          "reason": "ok",
+          "weight_or_exposure": 0.35
+        },
+        {
+          "component_id": "goldilocks",
+          "component_type": "regime_prior",
+          "contribution": 0.037228530021107716,
+          "input_value": 0.2481902001407181,
+          "reason": "ok",
+          "weight_or_exposure": 0.15
+        },
+        {
+          "component_id": "yield_curve",
+          "component_type": "dimension_exposure",
+          "contribution": 0.02163725349381304,
+          "input_value": -0.2163725349381304,
+          "reason": "ok",
+          "weight_or_exposure": -0.1
+        },
+        {
+          "component_id": "reflation",
+          "component_type": "regime_prior",
+          "contribution": 0.01167286025373317,
+          "input_value": 0.2334572050746634,
+          "reason": "ok",
+          "weight_or_exposure": 0.05
+        }
+      ]
+    },
+    {
+      "components": [
+        {
+          "component_id": "goldilocks",
+          "component_type": "regime_prior",
+          "contribution": -0.012409510007035905,
+          "input_value": 0.2481902001407181,
           "reason": "ok",
           "weight_or_exposure": -0.05
         },
         {
           "component_id": "reflation",
           "component_type": "regime_prior",
-          "contribution": -0.023047258727858396,
-          "input_value": 0.23047258727858394,
+          "contribution": -0.02334572050746634,
+          "input_value": 0.2334572050746634,
           "reason": "ok",
           "weight_or_exposure": -0.1
         },
         {
           "component_id": "stagflation",
           "component_type": "regime_prior",
-          "contribution": 0.033486426381991063,
-          "input_value": 0.16743213190995532,
+          "contribution": 0.032596105909478916,
+          "input_value": 0.1629805295473946,
           "reason": "ok",
           "weight_or_exposure": 0.2
         },
         {
           "component_id": "recession",
           "component_type": "regime_prior",
-          "contribution": 0.029697454865379697,
-          "input_value": 0.09899151621793233,
+          "contribution": 0.02881139458042843,
+          "input_value": 0.09603798193476144,
           "reason": "ok",
           "weight_or_exposure": 0.3
         },
@@ -1316,15 +1316,15 @@
           "component_id": "tightening",
           "component_type": "regime_prior",
           "contribution": 0.0,
-          "input_value": 0.25808653522454383,
+          "input_value": 0.2593340833024626,
           "reason": "ok",
           "weight_or_exposure": 0.0
         },
         {
           "component_id": "growth_momentum",
           "component_type": "dimension_exposure",
-          "contribution": -0.03248435726404098,
-          "input_value": 0.3248435726404098,
+          "contribution": -0.036453325544000374,
+          "input_value": 0.3645332554400037,
           "reason": "ok",
           "weight_or_exposure": -0.1
         },
@@ -1347,8 +1347,8 @@
         {
           "component_id": "credit_liquidity",
           "component_type": "dimension_exposure",
-          "contribution": -0.05734690022695395,
-          "input_value": 0.5734690022695395,
+          "contribution": -0.057368245986586144,
+          "input_value": 0.5736824598658614,
           "reason": "ok",
           "weight_or_exposure": -0.1
         },
@@ -1361,40 +1361,40 @@
           "weight_or_exposure": -0.1
         }
       ],
-      "confidence_adjusted_score": 0.011103692609597551,
+      "confidence_adjusted_score": 0.00487988749434793,
       "exposure_source": "hand_set_v1",
       "label": "Health Care",
-      "macro_confidence": 0.030354411995248798,
+      "macro_confidence": 0.03308880081822607,
       "macro_raw_dominant_regime": "tightening",
       "macro_reported_regime": "goldilocks",
       "parent_sector_id": null,
       "proxy_ticker": "XLV",
       "rank": 8,
-      "raw_sector_score": 0.011103692609597551,
+      "raw_sector_score": 0.00487988749434793,
       "sector_id": "health_care",
-      "tilt_score": 0.011103692609597551,
+      "tilt_score": 0.00487988749434793,
       "top_opposing_components": [
         {
           "component_id": "credit_liquidity",
           "component_type": "dimension_exposure",
-          "contribution": -0.05734690022695395,
-          "input_value": 0.5734690022695395,
+          "contribution": -0.057368245986586144,
+          "input_value": 0.5736824598658614,
           "reason": "ok",
           "weight_or_exposure": -0.1
         },
         {
           "component_id": "growth_momentum",
           "component_type": "dimension_exposure",
-          "contribution": -0.03248435726404098,
-          "input_value": 0.3248435726404098,
+          "contribution": -0.036453325544000374,
+          "input_value": 0.3645332554400037,
           "reason": "ok",
           "weight_or_exposure": -0.1
         },
         {
           "component_id": "reflation",
           "component_type": "regime_prior",
-          "contribution": -0.023047258727858396,
-          "input_value": 0.23047258727858394,
+          "contribution": -0.02334572050746634,
+          "input_value": 0.2334572050746634,
           "reason": "ok",
           "weight_or_exposure": -0.1
         },
@@ -1409,8 +1409,8 @@
         {
           "component_id": "goldilocks",
           "component_type": "regime_prior",
-          "contribution": -0.01225086146844923,
-          "input_value": 0.2450172293689846,
+          "contribution": -0.012409510007035905,
+          "input_value": 0.2481902001407181,
           "reason": "ok",
           "weight_or_exposure": -0.05
         }
@@ -1427,16 +1427,16 @@
         {
           "component_id": "stagflation",
           "component_type": "regime_prior",
-          "contribution": 0.033486426381991063,
-          "input_value": 0.16743213190995532,
+          "contribution": 0.032596105909478916,
+          "input_value": 0.1629805295473946,
           "reason": "ok",
           "weight_or_exposure": 0.2
         },
         {
           "component_id": "recession",
           "component_type": "regime_prior",
-          "contribution": 0.029697454865379697,
-          "input_value": 0.09899151621793233,
+          "contribution": 0.02881139458042843,
+          "input_value": 0.09603798193476144,
           "reason": "ok",
           "weight_or_exposure": 0.3
         },
@@ -1455,48 +1455,48 @@
         {
           "component_id": "goldilocks",
           "component_type": "regime_prior",
-          "contribution": -0.02450172293689846,
-          "input_value": 0.2450172293689846,
+          "contribution": -0.02481902001407181,
+          "input_value": 0.2481902001407181,
           "reason": "ok",
           "weight_or_exposure": -0.1
         },
         {
           "component_id": "reflation",
           "component_type": "regime_prior",
-          "contribution": -0.023047258727858396,
-          "input_value": 0.23047258727858394,
+          "contribution": -0.02334572050746634,
+          "input_value": 0.2334572050746634,
           "reason": "ok",
           "weight_or_exposure": -0.1
         },
         {
           "component_id": "stagflation",
           "component_type": "regime_prior",
-          "contribution": 0.04185803297748883,
-          "input_value": 0.16743213190995532,
+          "contribution": 0.04074513238684865,
+          "input_value": 0.1629805295473946,
           "reason": "ok",
           "weight_or_exposure": 0.25
         },
         {
           "component_id": "recession",
           "component_type": "regime_prior",
-          "contribution": 0.034647030676276315,
-          "input_value": 0.09899151621793233,
+          "contribution": 0.033613293677166506,
+          "input_value": 0.09603798193476144,
           "reason": "ok",
           "weight_or_exposure": 0.35
         },
         {
           "component_id": "tightening",
           "component_type": "regime_prior",
-          "contribution": 0.012904326761227193,
-          "input_value": 0.25808653522454383,
+          "contribution": 0.012966704165123131,
+          "input_value": 0.2593340833024626,
           "reason": "ok",
           "weight_or_exposure": 0.05
         },
         {
           "component_id": "growth_momentum",
           "component_type": "dimension_exposure",
-          "contribution": -0.08121089316010245,
-          "input_value": 0.3248435726404098,
+          "contribution": -0.09113331386000093,
+          "input_value": 0.3645332554400037,
           "reason": "ok",
           "weight_or_exposure": -0.25
         },
@@ -1519,8 +1519,8 @@
         {
           "component_id": "credit_liquidity",
           "component_type": "dimension_exposure",
-          "contribution": -0.05734690022695395,
-          "input_value": 0.5734690022695395,
+          "contribution": -0.057368245986586144,
+          "input_value": 0.5736824598658614,
           "reason": "ok",
           "weight_or_exposure": -0.1
         },
@@ -1533,48 +1533,48 @@
           "weight_or_exposure": -0.1
         }
       ],
-      "confidence_adjusted_score": 0.01058303594148629,
+      "confidence_adjusted_score": -0.0020607495606797255,
       "exposure_source": "hand_set_v1",
       "label": "Consumer Staples",
-      "macro_confidence": 0.030354411995248798,
+      "macro_confidence": 0.03308880081822607,
       "macro_raw_dominant_regime": "tightening",
       "macro_reported_regime": "goldilocks",
       "parent_sector_id": null,
       "proxy_ticker": "XLP",
       "rank": 9,
-      "raw_sector_score": 0.01058303594148629,
+      "raw_sector_score": -0.0020607495606797255,
       "sector_id": "consumer_staples",
-      "tilt_score": 0.01058303594148629,
+      "tilt_score": -0.0020607495606797255,
       "top_opposing_components": [
         {
           "component_id": "growth_momentum",
           "component_type": "dimension_exposure",
-          "contribution": -0.08121089316010245,
-          "input_value": 0.3248435726404098,
+          "contribution": -0.09113331386000093,
+          "input_value": 0.3645332554400037,
           "reason": "ok",
           "weight_or_exposure": -0.25
         },
         {
           "component_id": "credit_liquidity",
           "component_type": "dimension_exposure",
-          "contribution": -0.05734690022695395,
-          "input_value": 0.5734690022695395,
+          "contribution": -0.057368245986586144,
+          "input_value": 0.5736824598658614,
           "reason": "ok",
           "weight_or_exposure": -0.1
         },
         {
           "component_id": "goldilocks",
           "component_type": "regime_prior",
-          "contribution": -0.02450172293689846,
-          "input_value": 0.2450172293689846,
+          "contribution": -0.02481902001407181,
+          "input_value": 0.2481902001407181,
           "reason": "ok",
           "weight_or_exposure": -0.1
         },
         {
           "component_id": "reflation",
           "component_type": "regime_prior",
-          "contribution": -0.023047258727858396,
-          "input_value": 0.23047258727858394,
+          "contribution": -0.02334572050746634,
+          "input_value": 0.2334572050746634,
           "reason": "ok",
           "weight_or_exposure": -0.1
         }
@@ -1591,8 +1591,8 @@
         {
           "component_id": "stagflation",
           "component_type": "regime_prior",
-          "contribution": 0.04185803297748883,
-          "input_value": 0.16743213190995532,
+          "contribution": 0.04074513238684865,
+          "input_value": 0.1629805295473946,
           "reason": "ok",
           "weight_or_exposure": 0.25
         },
@@ -1607,8 +1607,8 @@
         {
           "component_id": "recession",
           "component_type": "regime_prior",
-          "contribution": 0.034647030676276315,
-          "input_value": 0.09899151621793233,
+          "contribution": 0.033613293677166506,
+          "input_value": 0.09603798193476144,
           "reason": "ok",
           "weight_or_exposure": 0.35
         },
@@ -1627,48 +1627,48 @@
         {
           "component_id": "goldilocks",
           "component_type": "regime_prior",
-          "contribution": -0.04900344587379692,
-          "input_value": 0.2450172293689846,
+          "contribution": -0.04963804002814362,
+          "input_value": 0.2481902001407181,
           "reason": "ok",
           "weight_or_exposure": -0.2
         },
         {
           "component_id": "reflation",
           "component_type": "regime_prior",
-          "contribution": -0.057618146819645985,
-          "input_value": 0.23047258727858394,
+          "contribution": -0.05836430126866585,
+          "input_value": 0.2334572050746634,
           "reason": "ok",
           "weight_or_exposure": -0.25
         },
         {
           "component_id": "stagflation",
           "component_type": "regime_prior",
-          "contribution": 0.016743213190995532,
-          "input_value": 0.16743213190995532,
+          "contribution": 0.016298052954739458,
+          "input_value": 0.1629805295473946,
           "reason": "ok",
           "weight_or_exposure": 0.1
         },
         {
           "component_id": "recession",
           "component_type": "regime_prior",
-          "contribution": 0.02474787905448308,
-          "input_value": 0.09899151621793233,
+          "contribution": 0.02400949548369036,
+          "input_value": 0.09603798193476144,
           "reason": "ok",
           "weight_or_exposure": 0.25
         },
         {
           "component_id": "tightening",
           "component_type": "regime_prior",
-          "contribution": -0.07742596056736314,
-          "input_value": 0.25808653522454383,
+          "contribution": -0.07780022499073878,
+          "input_value": 0.2593340833024626,
           "reason": "ok",
           "weight_or_exposure": -0.3
         },
         {
           "component_id": "growth_momentum",
           "component_type": "dimension_exposure",
-          "contribution": -0.09745307179212294,
-          "input_value": 0.3248435726404098,
+          "contribution": -0.1093599766320011,
+          "input_value": 0.3645332554400037,
           "reason": "ok",
           "weight_or_exposure": -0.3
         },
@@ -1691,8 +1691,8 @@
         {
           "component_id": "credit_liquidity",
           "component_type": "dimension_exposure",
-          "contribution": -0.1146938004539079,
-          "input_value": 0.5734690022695395,
+          "contribution": -0.11473649197317229,
+          "input_value": 0.5736824598658614,
           "reason": "ok",
           "weight_or_exposure": -0.2
         },
@@ -1705,40 +1705,40 @@
           "weight_or_exposure": -0.4
         }
       ],
-      "confidence_adjusted_score": -0.01538981751425919,
+      "confidence_adjusted_score": -0.030277970707192764,
       "exposure_source": "hand_set_v1",
       "label": "Utilities",
-      "macro_confidence": 0.030354411995248798,
+      "macro_confidence": 0.03308880081822607,
       "macro_raw_dominant_regime": "tightening",
       "macro_reported_regime": "goldilocks",
       "parent_sector_id": null,
       "proxy_ticker": "XLU",
       "rank": 10,
-      "raw_sector_score": -0.01538981751425919,
+      "raw_sector_score": -0.030277970707192764,
       "sector_id": "utilities",
-      "tilt_score": -0.01538981751425919,
+      "tilt_score": -0.030277970707192764,
       "top_opposing_components": [
         {
           "component_id": "credit_liquidity",
           "component_type": "dimension_exposure",
-          "contribution": -0.1146938004539079,
-          "input_value": 0.5734690022695395,
+          "contribution": -0.11473649197317229,
+          "input_value": 0.5736824598658614,
           "reason": "ok",
           "weight_or_exposure": -0.2
         },
         {
           "component_id": "growth_momentum",
           "component_type": "dimension_exposure",
-          "contribution": -0.09745307179212294,
-          "input_value": 0.3248435726404098,
+          "contribution": -0.1093599766320011,
+          "input_value": 0.3645332554400037,
           "reason": "ok",
           "weight_or_exposure": -0.3
         },
         {
           "component_id": "tightening",
           "component_type": "regime_prior",
-          "contribution": -0.07742596056736314,
-          "input_value": 0.25808653522454383,
+          "contribution": -0.07780022499073878,
+          "input_value": 0.2593340833024626,
           "reason": "ok",
           "weight_or_exposure": -0.3
         },
@@ -1753,8 +1753,8 @@
         {
           "component_id": "reflation",
           "component_type": "regime_prior",
-          "contribution": -0.057618146819645985,
-          "input_value": 0.23047258727858394,
+          "contribution": -0.05836430126866585,
+          "input_value": 0.2334572050746634,
           "reason": "ok",
           "weight_or_exposure": -0.25
         }
@@ -1779,16 +1779,16 @@
         {
           "component_id": "recession",
           "component_type": "regime_prior",
-          "contribution": 0.02474787905448308,
-          "input_value": 0.09899151621793233,
+          "contribution": 0.02400949548369036,
+          "input_value": 0.09603798193476144,
           "reason": "ok",
           "weight_or_exposure": 0.25
         },
         {
           "component_id": "stagflation",
           "component_type": "regime_prior",
-          "contribution": 0.016743213190995532,
-          "input_value": 0.16743213190995532,
+          "contribution": 0.016298052954739458,
+          "input_value": 0.1629805295473946,
           "reason": "ok",
           "weight_or_exposure": 0.1
         }
@@ -1799,48 +1799,48 @@
         {
           "component_id": "goldilocks",
           "component_type": "regime_prior",
-          "contribution": 0.02450172293689846,
-          "input_value": 0.2450172293689846,
+          "contribution": 0.02481902001407181,
+          "input_value": 0.2481902001407181,
           "reason": "ok",
           "weight_or_exposure": 0.1
         },
         {
           "component_id": "reflation",
           "component_type": "regime_prior",
-          "contribution": 0.04609451745571679,
-          "input_value": 0.23047258727858394,
+          "contribution": 0.04669144101493268,
+          "input_value": 0.2334572050746634,
           "reason": "ok",
           "weight_or_exposure": 0.2
         },
         {
           "component_id": "stagflation",
           "component_type": "regime_prior",
-          "contribution": -0.025114819786493298,
-          "input_value": 0.16743213190995532,
+          "contribution": -0.02444707943210919,
+          "input_value": 0.1629805295473946,
           "reason": "ok",
           "weight_or_exposure": -0.15
         },
         {
           "component_id": "recession",
           "component_type": "regime_prior",
-          "contribution": -0.02474787905448308,
-          "input_value": 0.09899151621793233,
+          "contribution": -0.02400949548369036,
+          "input_value": 0.09603798193476144,
           "reason": "ok",
           "weight_or_exposure": -0.25
         },
         {
           "component_id": "tightening",
           "component_type": "regime_prior",
-          "contribution": 0.03871298028368157,
-          "input_value": 0.25808653522454383,
+          "contribution": 0.03890011249536939,
+          "input_value": 0.2593340833024626,
           "reason": "ok",
           "weight_or_exposure": 0.15
         },
         {
           "component_id": "growth_momentum",
           "component_type": "dimension_exposure",
-          "contribution": 0.11369525042414343,
-          "input_value": 0.3248435726404098,
+          "contribution": 0.12758663940400128,
+          "input_value": 0.3645332554400037,
           "reason": "ok",
           "weight_or_exposure": 0.35
         },
@@ -1863,8 +1863,8 @@
         {
           "component_id": "credit_liquidity",
           "component_type": "dimension_exposure",
-          "contribution": -0.3154079512482467,
-          "input_value": 0.5734690022695395,
+          "contribution": -0.3155253529262238,
+          "input_value": 0.5736824598658614,
           "reason": "ok",
           "weight_or_exposure": -0.55
         },
@@ -1877,24 +1877,24 @@
           "weight_or_exposure": 0.6
         }
       ],
-      "confidence_adjusted_score": -0.327796811514112,
+      "confidence_adjusted_score": -0.3115153474389774,
       "exposure_source": "hand_set_v1",
       "label": "Financials",
-      "macro_confidence": 0.030354411995248798,
+      "macro_confidence": 0.03308880081822607,
       "macro_raw_dominant_regime": "tightening",
       "macro_reported_regime": "goldilocks",
       "parent_sector_id": null,
       "proxy_ticker": "XLF",
       "rank": 11,
-      "raw_sector_score": -0.327796811514112,
+      "raw_sector_score": -0.3115153474389774,
       "sector_id": "financials",
-      "tilt_score": -0.327796811514112,
+      "tilt_score": -0.3115153474389774,
       "top_opposing_components": [
         {
           "component_id": "credit_liquidity",
           "component_type": "dimension_exposure",
-          "contribution": -0.3154079512482467,
-          "input_value": 0.5734690022695395,
+          "contribution": -0.3155253529262238,
+          "input_value": 0.5736824598658614,
           "reason": "ok",
           "weight_or_exposure": -0.55
         },
@@ -1917,16 +1917,16 @@
         {
           "component_id": "stagflation",
           "component_type": "regime_prior",
-          "contribution": -0.025114819786493298,
-          "input_value": 0.16743213190995532,
+          "contribution": -0.02444707943210919,
+          "input_value": 0.1629805295473946,
           "reason": "ok",
           "weight_or_exposure": -0.15
         },
         {
           "component_id": "recession",
           "component_type": "regime_prior",
-          "contribution": -0.02474787905448308,
-          "input_value": 0.09899151621793233,
+          "contribution": -0.02400949548369036,
+          "input_value": 0.09603798193476144,
           "reason": "ok",
           "weight_or_exposure": -0.25
         }
@@ -1935,24 +1935,24 @@
         {
           "component_id": "growth_momentum",
           "component_type": "dimension_exposure",
-          "contribution": 0.11369525042414343,
-          "input_value": 0.3248435726404098,
+          "contribution": 0.12758663940400128,
+          "input_value": 0.3645332554400037,
           "reason": "ok",
           "weight_or_exposure": 0.35
         },
         {
           "component_id": "reflation",
           "component_type": "regime_prior",
-          "contribution": 0.04609451745571679,
-          "input_value": 0.23047258727858394,
+          "contribution": 0.04669144101493268,
+          "input_value": 0.2334572050746634,
           "reason": "ok",
           "weight_or_exposure": 0.2
         },
         {
           "component_id": "tightening",
           "component_type": "regime_prior",
-          "contribution": 0.03871298028368157,
-          "input_value": 0.25808653522454383,
+          "contribution": 0.03890011249536939,
+          "input_value": 0.2593340833024626,
           "reason": "ok",
           "weight_or_exposure": 0.15
         },
@@ -1967,15 +1967,15 @@
         {
           "component_id": "goldilocks",
           "component_type": "regime_prior",
-          "contribution": 0.02450172293689846,
-          "input_value": 0.2450172293689846,
+          "contribution": 0.02481902001407181,
+          "input_value": 0.2481902001407181,
           "reason": "ok",
           "weight_or_exposure": 0.1
         }
       ]
     }
   ],
-  "source_run_id": "2026-12-16T10:13:26.697975+00:00",
+  "source_run_id": "2026-12-17T02:56:51.793543+00:00",
   "status": "retired_no_skill",
   "status_note": "Hand-set exposures; tested 2026-11-20: no skill at 1 or 3 months under any sign (MRI_REVIEW_2026-11-20 section 7). Superseded by driver_exposures.json.",
   "subindustry_ranking": [
@@ -1984,48 +1984,48 @@
         {
           "component_id": "goldilocks",
           "component_type": "regime_prior",
-          "contribution": 0.07350516881069538,
-          "input_value": 0.2450172293689846,
+          "contribution": 0.07445706004221543,
+          "input_value": 0.2481902001407181,
           "reason": "ok",
           "weight_or_exposure": 0.3
         },
         {
           "component_id": "reflation",
           "component_type": "regime_prior",
-          "contribution": 0.023047258727858396,
-          "input_value": 0.23047258727858394,
+          "contribution": 0.02334572050746634,
+          "input_value": 0.2334572050746634,
           "reason": "ok",
           "weight_or_exposure": 0.1
         },
         {
           "component_id": "stagflation",
           "component_type": "regime_prior",
-          "contribution": -0.058601246168484354,
-          "input_value": 0.16743213190995532,
+          "contribution": -0.0570431853415881,
+          "input_value": 0.1629805295473946,
           "reason": "ok",
           "weight_or_exposure": -0.35
         },
         {
           "component_id": "recession",
           "component_type": "regime_prior",
-          "contribution": -0.029697454865379697,
-          "input_value": 0.09899151621793233,
+          "contribution": -0.02881139458042843,
+          "input_value": 0.09603798193476144,
           "reason": "ok",
           "weight_or_exposure": -0.3
         },
         {
           "component_id": "tightening",
           "component_type": "regime_prior",
-          "contribution": -0.11613894085104473,
-          "input_value": 0.25808653522454383,
+          "contribution": -0.11670033748610817,
+          "input_value": 0.2593340833024626,
           "reason": "ok",
           "weight_or_exposure": -0.45
         },
         {
           "component_id": "growth_momentum",
           "component_type": "dimension_exposure",
-          "contribution": 0.17866396495222542,
-          "input_value": 0.3248435726404098,
+          "contribution": 0.20049329049200204,
+          "input_value": 0.3645332554400037,
           "reason": "ok",
           "weight_or_exposure": 0.55
         },
@@ -2048,8 +2048,8 @@
         {
           "component_id": "credit_liquidity",
           "component_type": "dimension_exposure",
-          "contribution": -0.2580610510212928,
-          "input_value": 0.5734690022695395,
+          "contribution": -0.25815710693963767,
+          "input_value": 0.5736824598658614,
           "reason": "ok",
           "weight_or_exposure": -0.45
         },
@@ -2078,32 +2078,32 @@
           "weight_or_exposure": 0.25
         }
       ],
-      "confidence_adjusted_score": 0.7739287479551445,
+      "confidence_adjusted_score": 0.7987950950644884,
       "exposure_source": "hand_set_v1",
       "label": "Homebuilders",
-      "macro_confidence": 0.030354411995248798,
+      "macro_confidence": 0.03308880081822607,
       "macro_raw_dominant_regime": "tightening",
       "macro_reported_regime": "goldilocks",
       "parent_sector_id": "consumer_discretionary",
       "proxy_ticker": "XHB",
       "rank": 1,
-      "raw_sector_score": 0.7739287479551445,
+      "raw_sector_score": 0.7987950950644884,
       "sector_id": "homebuilders",
-      "tilt_score": 0.7739287479551445,
+      "tilt_score": 0.7987950950644884,
       "top_opposing_components": [
         {
           "component_id": "credit_liquidity",
           "component_type": "dimension_exposure",
-          "contribution": -0.2580610510212928,
-          "input_value": 0.5734690022695395,
+          "contribution": -0.25815710693963767,
+          "input_value": 0.5736824598658614,
           "reason": "ok",
           "weight_or_exposure": -0.45
         },
         {
           "component_id": "tightening",
           "component_type": "regime_prior",
-          "contribution": -0.11613894085104473,
-          "input_value": 0.25808653522454383,
+          "contribution": -0.11670033748610817,
+          "input_value": 0.2593340833024626,
           "reason": "ok",
           "weight_or_exposure": -0.45
         },
@@ -2118,16 +2118,16 @@
         {
           "component_id": "stagflation",
           "component_type": "regime_prior",
-          "contribution": -0.058601246168484354,
-          "input_value": 0.16743213190995532,
+          "contribution": -0.0570431853415881,
+          "input_value": 0.1629805295473946,
           "reason": "ok",
           "weight_or_exposure": -0.35
         },
         {
           "component_id": "recession",
           "component_type": "regime_prior",
-          "contribution": -0.029697454865379697,
-          "input_value": 0.09899151621793233,
+          "contribution": -0.02881139458042843,
+          "input_value": 0.09603798193476144,
           "reason": "ok",
           "weight_or_exposure": -0.3
         }
@@ -2150,20 +2150,20 @@
           "weight_or_exposure": -0.8
         },
         {
+          "component_id": "growth_momentum",
+          "component_type": "dimension_exposure",
+          "contribution": 0.20049329049200204,
+          "input_value": 0.3645332554400037,
+          "reason": "ok",
+          "weight_or_exposure": 0.55
+        },
+        {
           "component_id": "monetary_liquidity",
           "component_type": "dimension_exposure",
           "contribution": 0.19459193301440159,
           "input_value": 0.7783677320576063,
           "reason": "ok",
           "weight_or_exposure": 0.25
-        },
-        {
-          "component_id": "growth_momentum",
-          "component_type": "dimension_exposure",
-          "contribution": 0.17866396495222542,
-          "input_value": 0.3248435726404098,
-          "reason": "ok",
-          "weight_or_exposure": 0.55
         },
         {
           "component_id": "yield_curve",
@@ -2180,8 +2180,8 @@
         {
           "component_id": "goldilocks",
           "component_type": "regime_prior",
-          "contribution": 0.08575603027914461,
-          "input_value": 0.2450172293689846,
+          "contribution": 0.08686657004925133,
+          "input_value": 0.2481902001407181,
           "reason": "ok",
           "weight_or_exposure": 0.35
         },
@@ -2189,39 +2189,39 @@
           "component_id": "reflation",
           "component_type": "regime_prior",
           "contribution": 0.0,
-          "input_value": 0.23047258727858394,
+          "input_value": 0.2334572050746634,
           "reason": "ok",
           "weight_or_exposure": 0.0
         },
         {
           "component_id": "stagflation",
           "component_type": "regime_prior",
-          "contribution": -0.050229639572986595,
-          "input_value": 0.16743213190995532,
+          "contribution": -0.04889415886421838,
+          "input_value": 0.1629805295473946,
           "reason": "ok",
           "weight_or_exposure": -0.3
         },
         {
           "component_id": "recession",
           "component_type": "regime_prior",
-          "contribution": -0.014848727432689848,
-          "input_value": 0.09899151621793233,
+          "contribution": -0.014405697290214216,
+          "input_value": 0.09603798193476144,
           "reason": "ok",
           "weight_or_exposure": -0.15
         },
         {
           "component_id": "tightening",
           "component_type": "regime_prior",
-          "contribution": -0.09033028732859033,
-          "input_value": 0.25808653522454383,
+          "contribution": -0.0907669291558619,
+          "input_value": 0.2593340833024626,
           "reason": "ok",
           "weight_or_exposure": -0.35
         },
         {
           "component_id": "growth_momentum",
           "component_type": "dimension_exposure",
-          "contribution": 0.14617960768818442,
-          "input_value": 0.3248435726404098,
+          "contribution": 0.16403996494800166,
+          "input_value": 0.3645332554400037,
           "reason": "ok",
           "weight_or_exposure": 0.45
         },
@@ -2244,8 +2244,8 @@
         {
           "component_id": "credit_liquidity",
           "component_type": "dimension_exposure",
-          "contribution": -0.17204070068086183,
-          "input_value": 0.5734690022695395,
+          "contribution": -0.17210473795975842,
+          "input_value": 0.5736824598658614,
           "reason": "ok",
           "weight_or_exposure": -0.3
         },
@@ -2266,24 +2266,24 @@
           "weight_or_exposure": 0.35
         }
       ],
-      "confidence_adjusted_score": 0.522444807206874,
+      "confidence_adjusted_score": 0.5426935359818739,
       "exposure_source": "hand_set_v1",
       "label": "Software & SaaS",
-      "macro_confidence": 0.030354411995248798,
+      "macro_confidence": 0.03308880081822607,
       "macro_raw_dominant_regime": "tightening",
       "macro_reported_regime": "goldilocks",
       "parent_sector_id": "information_technology",
       "proxy_ticker": "IGV",
       "rank": 2,
-      "raw_sector_score": 0.522444807206874,
+      "raw_sector_score": 0.5426935359818739,
       "sector_id": "software",
-      "tilt_score": 0.522444807206874,
+      "tilt_score": 0.5426935359818739,
       "top_opposing_components": [
         {
           "component_id": "credit_liquidity",
           "component_type": "dimension_exposure",
-          "contribution": -0.17204070068086183,
-          "input_value": 0.5734690022695395,
+          "contribution": -0.17210473795975842,
+          "input_value": 0.5736824598658614,
           "reason": "ok",
           "weight_or_exposure": -0.3
         },
@@ -2298,24 +2298,24 @@
         {
           "component_id": "tightening",
           "component_type": "regime_prior",
-          "contribution": -0.09033028732859033,
-          "input_value": 0.25808653522454383,
+          "contribution": -0.0907669291558619,
+          "input_value": 0.2593340833024626,
           "reason": "ok",
           "weight_or_exposure": -0.35
         },
         {
           "component_id": "stagflation",
           "component_type": "regime_prior",
-          "contribution": -0.050229639572986595,
-          "input_value": 0.16743213190995532,
+          "contribution": -0.04889415886421838,
+          "input_value": 0.1629805295473946,
           "reason": "ok",
           "weight_or_exposure": -0.3
         },
         {
           "component_id": "recession",
           "component_type": "regime_prior",
-          "contribution": -0.014848727432689848,
-          "input_value": 0.09899151621793233,
+          "contribution": -0.014405697290214216,
+          "input_value": 0.09603798193476144,
           "reason": "ok",
           "weight_or_exposure": -0.15
         }
@@ -2340,16 +2340,16 @@
         {
           "component_id": "growth_momentum",
           "component_type": "dimension_exposure",
-          "contribution": 0.14617960768818442,
-          "input_value": 0.3248435726404098,
+          "contribution": 0.16403996494800166,
+          "input_value": 0.3645332554400037,
           "reason": "ok",
           "weight_or_exposure": 0.45
         },
         {
           "component_id": "goldilocks",
           "component_type": "regime_prior",
-          "contribution": 0.08575603027914461,
-          "input_value": 0.2450172293689846,
+          "contribution": 0.08686657004925133,
+          "input_value": 0.2481902001407181,
           "reason": "ok",
           "weight_or_exposure": 0.35
         },
@@ -2368,48 +2368,48 @@
         {
           "component_id": "goldilocks",
           "component_type": "regime_prior",
-          "contribution": -0.01225086146844923,
-          "input_value": 0.2450172293689846,
+          "contribution": -0.012409510007035905,
+          "input_value": 0.2481902001407181,
           "reason": "ok",
           "weight_or_exposure": -0.05
         },
         {
           "component_id": "reflation",
           "component_type": "regime_prior",
-          "contribution": 0.09218903491143358,
-          "input_value": 0.23047258727858394,
+          "contribution": 0.09338288202986536,
+          "input_value": 0.2334572050746634,
           "reason": "ok",
           "weight_or_exposure": 0.4
         },
         {
           "component_id": "stagflation",
           "component_type": "regime_prior",
-          "contribution": 0.07534445935947989,
-          "input_value": 0.16743213190995532,
+          "contribution": 0.07334123829632756,
+          "input_value": 0.1629805295473946,
           "reason": "ok",
           "weight_or_exposure": 0.45
         },
         {
           "component_id": "recession",
           "component_type": "regime_prior",
-          "contribution": -0.02474787905448308,
-          "input_value": 0.09899151621793233,
+          "contribution": -0.02400949548369036,
+          "input_value": 0.09603798193476144,
           "reason": "ok",
           "weight_or_exposure": -0.25
         },
         {
           "component_id": "tightening",
           "component_type": "regime_prior",
-          "contribution": 0.03871298028368157,
-          "input_value": 0.25808653522454383,
+          "contribution": 0.03890011249536939,
+          "input_value": 0.2593340833024626,
           "reason": "ok",
           "weight_or_exposure": 0.15
         },
         {
           "component_id": "growth_momentum",
           "component_type": "dimension_exposure",
-          "contribution": 0.12993742905616393,
-          "input_value": 0.3248435726404098,
+          "contribution": 0.1458133021760015,
+          "input_value": 0.3645332554400037,
           "reason": "ok",
           "weight_or_exposure": 0.4
         },
@@ -2432,8 +2432,8 @@
         {
           "component_id": "credit_liquidity",
           "component_type": "dimension_exposure",
-          "contribution": -0.17204070068086183,
-          "input_value": 0.5734690022695395,
+          "contribution": -0.17210473795975842,
+          "input_value": 0.5736824598658614,
           "reason": "ok",
           "weight_or_exposure": -0.3
         },
@@ -2446,24 +2446,24 @@
           "weight_or_exposure": 0.15
         }
       ],
-      "confidence_adjusted_score": 0.4500166019993267,
+      "confidence_adjusted_score": 0.46578593113944106,
       "exposure_source": "hand_set_v1",
       "label": "Oil & Gas E&P",
-      "macro_confidence": 0.030354411995248798,
+      "macro_confidence": 0.03308880081822607,
       "macro_raw_dominant_regime": "tightening",
       "macro_reported_regime": "goldilocks",
       "parent_sector_id": "energy",
       "proxy_ticker": "XOP",
       "rank": 3,
-      "raw_sector_score": 0.4500166019993267,
+      "raw_sector_score": 0.46578593113944106,
       "sector_id": "oil_gas_ep",
-      "tilt_score": 0.4500166019993267,
+      "tilt_score": 0.46578593113944106,
       "top_opposing_components": [
         {
           "component_id": "credit_liquidity",
           "component_type": "dimension_exposure",
-          "contribution": -0.17204070068086183,
-          "input_value": 0.5734690022695395,
+          "contribution": -0.17210473795975842,
+          "input_value": 0.5736824598658614,
           "reason": "ok",
           "weight_or_exposure": -0.3
         },
@@ -2478,16 +2478,16 @@
         {
           "component_id": "recession",
           "component_type": "regime_prior",
-          "contribution": -0.02474787905448308,
-          "input_value": 0.09899151621793233,
+          "contribution": -0.02400949548369036,
+          "input_value": 0.09603798193476144,
           "reason": "ok",
           "weight_or_exposure": -0.25
         },
         {
           "component_id": "goldilocks",
           "component_type": "regime_prior",
-          "contribution": -0.01225086146844923,
-          "input_value": 0.2450172293689846,
+          "contribution": -0.012409510007035905,
+          "input_value": 0.2481902001407181,
           "reason": "ok",
           "weight_or_exposure": -0.05
         }
@@ -2504,24 +2504,24 @@
         {
           "component_id": "growth_momentum",
           "component_type": "dimension_exposure",
-          "contribution": 0.12993742905616393,
-          "input_value": 0.3248435726404098,
+          "contribution": 0.1458133021760015,
+          "input_value": 0.3645332554400037,
           "reason": "ok",
           "weight_or_exposure": 0.4
         },
         {
           "component_id": "reflation",
           "component_type": "regime_prior",
-          "contribution": 0.09218903491143358,
-          "input_value": 0.23047258727858394,
+          "contribution": 0.09338288202986536,
+          "input_value": 0.2334572050746634,
           "reason": "ok",
           "weight_or_exposure": 0.4
         },
         {
           "component_id": "stagflation",
           "component_type": "regime_prior",
-          "contribution": 0.07534445935947989,
-          "input_value": 0.16743213190995532,
+          "contribution": 0.07334123829632756,
+          "input_value": 0.1629805295473946,
           "reason": "ok",
           "weight_or_exposure": 0.45
         },
@@ -2540,48 +2540,48 @@
         {
           "component_id": "goldilocks",
           "component_type": "regime_prior",
-          "contribution": 0.08575603027914461,
-          "input_value": 0.2450172293689846,
+          "contribution": 0.08686657004925133,
+          "input_value": 0.2481902001407181,
           "reason": "ok",
           "weight_or_exposure": 0.35
         },
         {
           "component_id": "reflation",
           "component_type": "regime_prior",
-          "contribution": 0.04609451745571679,
-          "input_value": 0.23047258727858394,
+          "contribution": 0.04669144101493268,
+          "input_value": 0.2334572050746634,
           "reason": "ok",
           "weight_or_exposure": 0.2
         },
         {
           "component_id": "stagflation",
           "component_type": "regime_prior",
-          "contribution": -0.058601246168484354,
-          "input_value": 0.16743213190995532,
+          "contribution": -0.0570431853415881,
+          "input_value": 0.1629805295473946,
           "reason": "ok",
           "weight_or_exposure": -0.35
         },
         {
           "component_id": "recession",
           "component_type": "regime_prior",
-          "contribution": -0.029697454865379697,
-          "input_value": 0.09899151621793233,
+          "contribution": -0.02881139458042843,
+          "input_value": 0.09603798193476144,
           "reason": "ok",
           "weight_or_exposure": -0.3
         },
         {
           "component_id": "tightening",
           "component_type": "regime_prior",
-          "contribution": -0.07742596056736314,
-          "input_value": 0.25808653522454383,
+          "contribution": -0.07780022499073878,
+          "input_value": 0.2593340833024626,
           "reason": "ok",
           "weight_or_exposure": -0.3
         },
         {
           "component_id": "growth_momentum",
           "component_type": "dimension_exposure",
-          "contribution": 0.24363267948030737,
-          "input_value": 0.3248435726404098,
+          "contribution": 0.2733999415800028,
+          "input_value": 0.3645332554400037,
           "reason": "ok",
           "weight_or_exposure": 0.75
         },
@@ -2604,8 +2604,8 @@
         {
           "component_id": "credit_liquidity",
           "component_type": "dimension_exposure",
-          "contribution": -0.2007141507943388,
-          "input_value": 0.5734690022695395,
+          "contribution": -0.20078886095305148,
+          "input_value": 0.5736824598658614,
           "reason": "ok",
           "weight_or_exposure": -0.35
         },
@@ -2626,24 +2626,24 @@
           "weight_or_exposure": 0.25
         }
       ],
-      "confidence_adjusted_score": 0.4267719425365676,
+      "confidence_adjusted_score": 0.4602418144953448,
       "exposure_source": "hand_set_v1",
       "label": "Semiconductors",
-      "macro_confidence": 0.030354411995248798,
+      "macro_confidence": 0.03308880081822607,
       "macro_raw_dominant_regime": "tightening",
       "macro_reported_regime": "goldilocks",
       "parent_sector_id": "information_technology",
       "proxy_ticker": "SMH",
       "rank": 4,
-      "raw_sector_score": 0.4267719425365676,
+      "raw_sector_score": 0.4602418144953448,
       "sector_id": "semiconductors",
-      "tilt_score": 0.4267719425365676,
+      "tilt_score": 0.4602418144953448,
       "top_opposing_components": [
         {
           "component_id": "credit_liquidity",
           "component_type": "dimension_exposure",
-          "contribution": -0.2007141507943388,
-          "input_value": 0.5734690022695395,
+          "contribution": -0.20078886095305148,
+          "input_value": 0.5736824598658614,
           "reason": "ok",
           "weight_or_exposure": -0.35
         },
@@ -2658,24 +2658,24 @@
         {
           "component_id": "tightening",
           "component_type": "regime_prior",
-          "contribution": -0.07742596056736314,
-          "input_value": 0.25808653522454383,
+          "contribution": -0.07780022499073878,
+          "input_value": 0.2593340833024626,
           "reason": "ok",
           "weight_or_exposure": -0.3
         },
         {
           "component_id": "stagflation",
           "component_type": "regime_prior",
-          "contribution": -0.058601246168484354,
-          "input_value": 0.16743213190995532,
+          "contribution": -0.0570431853415881,
+          "input_value": 0.1629805295473946,
           "reason": "ok",
           "weight_or_exposure": -0.35
         },
         {
           "component_id": "recession",
           "component_type": "regime_prior",
-          "contribution": -0.029697454865379697,
-          "input_value": 0.09899151621793233,
+          "contribution": -0.02881139458042843,
+          "input_value": 0.09603798193476144,
           "reason": "ok",
           "weight_or_exposure": -0.3
         }
@@ -2692,8 +2692,8 @@
         {
           "component_id": "growth_momentum",
           "component_type": "dimension_exposure",
-          "contribution": 0.24363267948030737,
-          "input_value": 0.3248435726404098,
+          "contribution": 0.2733999415800028,
+          "input_value": 0.3645332554400037,
           "reason": "ok",
           "weight_or_exposure": 0.75
         },
@@ -2708,16 +2708,16 @@
         {
           "component_id": "goldilocks",
           "component_type": "regime_prior",
-          "contribution": 0.08575603027914461,
-          "input_value": 0.2450172293689846,
+          "contribution": 0.08686657004925133,
+          "input_value": 0.2481902001407181,
           "reason": "ok",
           "weight_or_exposure": 0.35
         },
         {
           "component_id": "reflation",
           "component_type": "regime_prior",
-          "contribution": 0.04609451745571679,
-          "input_value": 0.23047258727858394,
+          "contribution": 0.04669144101493268,
+          "input_value": 0.2334572050746634,
           "reason": "ok",
           "weight_or_exposure": 0.2
         }
@@ -2728,48 +2728,48 @@
         {
           "component_id": "goldilocks",
           "component_type": "regime_prior",
-          "contribution": 0.07350516881069538,
-          "input_value": 0.2450172293689846,
+          "contribution": 0.07445706004221543,
+          "input_value": 0.2481902001407181,
           "reason": "ok",
           "weight_or_exposure": 0.3
         },
         {
           "component_id": "reflation",
           "component_type": "regime_prior",
-          "contribution": 0.011523629363929198,
-          "input_value": 0.23047258727858394,
+          "contribution": 0.01167286025373317,
+          "input_value": 0.2334572050746634,
           "reason": "ok",
           "weight_or_exposure": 0.05
         },
         {
           "component_id": "stagflation",
           "component_type": "regime_prior",
-          "contribution": -0.050229639572986595,
-          "input_value": 0.16743213190995532,
+          "contribution": -0.04889415886421838,
+          "input_value": 0.1629805295473946,
           "reason": "ok",
           "weight_or_exposure": -0.3
         },
         {
           "component_id": "recession",
           "component_type": "regime_prior",
-          "contribution": -0.019798303243586467,
-          "input_value": 0.09899151621793233,
+          "contribution": -0.01920759638695229,
+          "input_value": 0.09603798193476144,
           "reason": "ok",
           "weight_or_exposure": -0.2
         },
         {
           "component_id": "tightening",
           "component_type": "regime_prior",
-          "contribution": -0.09033028732859033,
-          "input_value": 0.25808653522454383,
+          "contribution": -0.0907669291558619,
+          "input_value": 0.2593340833024626,
           "reason": "ok",
           "weight_or_exposure": -0.35
         },
         {
           "component_id": "growth_momentum",
           "component_type": "dimension_exposure",
-          "contribution": 0.09745307179212294,
-          "input_value": 0.3248435726404098,
+          "contribution": 0.1093599766320011,
+          "input_value": 0.3645332554400037,
           "reason": "ok",
           "weight_or_exposure": 0.3
         },
@@ -2792,8 +2792,8 @@
         {
           "component_id": "credit_liquidity",
           "component_type": "dimension_exposure",
-          "contribution": -0.2293876009078158,
-          "input_value": 0.5734690022695395,
+          "contribution": -0.22947298394634458,
+          "input_value": 0.5736824598658614,
           "reason": "ok",
           "weight_or_exposure": -0.4
         },
@@ -2814,32 +2814,32 @@
           "weight_or_exposure": 0.4
         }
       ],
-      "confidence_adjusted_score": 0.38738238746869963,
+      "confidence_adjusted_score": 0.40179457712950384,
       "exposure_source": "hand_set_v1",
       "label": "Biotechnology",
-      "macro_confidence": 0.030354411995248798,
+      "macro_confidence": 0.03308880081822607,
       "macro_raw_dominant_regime": "tightening",
       "macro_reported_regime": "goldilocks",
       "parent_sector_id": "health_care",
       "proxy_ticker": "XBI",
       "rank": 5,
-      "raw_sector_score": 0.38738238746869963,
+      "raw_sector_score": 0.40179457712950384,
       "sector_id": "biotech",
-      "tilt_score": 0.38738238746869963,
+      "tilt_score": 0.40179457712950384,
       "top_opposing_components": [
         {
           "component_id": "credit_liquidity",
           "component_type": "dimension_exposure",
-          "contribution": -0.2293876009078158,
-          "input_value": 0.5734690022695395,
+          "contribution": -0.22947298394634458,
+          "input_value": 0.5736824598658614,
           "reason": "ok",
           "weight_or_exposure": -0.4
         },
         {
           "component_id": "tightening",
           "component_type": "regime_prior",
-          "contribution": -0.09033028732859033,
-          "input_value": 0.25808653522454383,
+          "contribution": -0.0907669291558619,
+          "input_value": 0.2593340833024626,
           "reason": "ok",
           "weight_or_exposure": -0.35
         },
@@ -2854,16 +2854,16 @@
         {
           "component_id": "stagflation",
           "component_type": "regime_prior",
-          "contribution": -0.050229639572986595,
-          "input_value": 0.16743213190995532,
+          "contribution": -0.04889415886421838,
+          "input_value": 0.1629805295473946,
           "reason": "ok",
           "weight_or_exposure": -0.3
         },
         {
           "component_id": "recession",
           "component_type": "regime_prior",
-          "contribution": -0.019798303243586467,
-          "input_value": 0.09899151621793233,
+          "contribution": -0.01920759638695229,
+          "input_value": 0.09603798193476144,
           "reason": "ok",
           "weight_or_exposure": -0.2
         }
@@ -2888,16 +2888,16 @@
         {
           "component_id": "growth_momentum",
           "component_type": "dimension_exposure",
-          "contribution": 0.09745307179212294,
-          "input_value": 0.3248435726404098,
+          "contribution": 0.1093599766320011,
+          "input_value": 0.3645332554400037,
           "reason": "ok",
           "weight_or_exposure": 0.3
         },
         {
           "component_id": "goldilocks",
           "component_type": "regime_prior",
-          "contribution": 0.07350516881069538,
-          "input_value": 0.2450172293689846,
+          "contribution": 0.07445706004221543,
+          "input_value": 0.2481902001407181,
           "reason": "ok",
           "weight_or_exposure": 0.3
         },
@@ -2916,48 +2916,48 @@
         {
           "component_id": "goldilocks",
           "component_type": "regime_prior",
-          "contribution": 0.03675258440534769,
-          "input_value": 0.2450172293689846,
+          "contribution": 0.037228530021107716,
+          "input_value": 0.2481902001407181,
           "reason": "ok",
           "weight_or_exposure": 0.15
         },
         {
           "component_id": "reflation",
           "component_type": "regime_prior",
-          "contribution": 0.06914177618357518,
-          "input_value": 0.23047258727858394,
+          "contribution": 0.07003716152239901,
+          "input_value": 0.2334572050746634,
           "reason": "ok",
           "weight_or_exposure": 0.3
         },
         {
           "component_id": "stagflation",
           "component_type": "regime_prior",
-          "contribution": -0.033486426381991063,
-          "input_value": 0.16743213190995532,
+          "contribution": -0.032596105909478916,
+          "input_value": 0.1629805295473946,
           "reason": "ok",
           "weight_or_exposure": -0.2
         },
         {
           "component_id": "recession",
           "component_type": "regime_prior",
-          "contribution": -0.034647030676276315,
-          "input_value": 0.09899151621793233,
+          "contribution": -0.033613293677166506,
+          "input_value": 0.09603798193476144,
           "reason": "ok",
           "weight_or_exposure": -0.35
         },
         {
           "component_id": "tightening",
           "component_type": "regime_prior",
-          "contribution": 0.05161730704490877,
-          "input_value": 0.25808653522454383,
+          "contribution": 0.051866816660492525,
+          "input_value": 0.2593340833024626,
           "reason": "ok",
           "weight_or_exposure": 0.2
         },
         {
           "component_id": "growth_momentum",
           "component_type": "dimension_exposure",
-          "contribution": 0.12993742905616393,
-          "input_value": 0.3248435726404098,
+          "contribution": 0.1458133021760015,
+          "input_value": 0.3645332554400037,
           "reason": "ok",
           "weight_or_exposure": 0.4
         },
@@ -2980,8 +2980,8 @@
         {
           "component_id": "credit_liquidity",
           "component_type": "dimension_exposure",
-          "contribution": -0.37275485147520065,
-          "input_value": 0.5734690022695395,
+          "contribution": -0.37289359891280993,
+          "input_value": 0.5736824598658614,
           "reason": "ok",
           "weight_or_exposure": -0.65
         },
@@ -2994,24 +2994,24 @@
           "weight_or_exposure": 0.7
         }
       ],
-      "confidence_adjusted_score": -0.40772385741159634,
+      "confidence_adjusted_score": -0.38844183368757845,
       "exposure_source": "hand_set_v1",
       "label": "Banks",
-      "macro_confidence": 0.030354411995248798,
+      "macro_confidence": 0.03308880081822607,
       "macro_raw_dominant_regime": "tightening",
       "macro_reported_regime": "goldilocks",
       "parent_sector_id": "financials",
       "proxy_ticker": "KBE",
       "rank": 6,
-      "raw_sector_score": -0.40772385741159634,
+      "raw_sector_score": -0.38844183368757845,
       "sector_id": "banks",
-      "tilt_score": -0.40772385741159634,
+      "tilt_score": -0.38844183368757845,
       "top_opposing_components": [
         {
           "component_id": "credit_liquidity",
           "component_type": "dimension_exposure",
-          "contribution": -0.37275485147520065,
-          "input_value": 0.5734690022695395,
+          "contribution": -0.37289359891280993,
+          "input_value": 0.5736824598658614,
           "reason": "ok",
           "weight_or_exposure": -0.65
         },
@@ -3034,16 +3034,16 @@
         {
           "component_id": "recession",
           "component_type": "regime_prior",
-          "contribution": -0.034647030676276315,
-          "input_value": 0.09899151621793233,
+          "contribution": -0.033613293677166506,
+          "input_value": 0.09603798193476144,
           "reason": "ok",
           "weight_or_exposure": -0.35
         },
         {
           "component_id": "stagflation",
           "component_type": "regime_prior",
-          "contribution": -0.033486426381991063,
-          "input_value": 0.16743213190995532,
+          "contribution": -0.032596105909478916,
+          "input_value": 0.1629805295473946,
           "reason": "ok",
           "weight_or_exposure": -0.2
         }
@@ -3052,24 +3052,24 @@
         {
           "component_id": "growth_momentum",
           "component_type": "dimension_exposure",
-          "contribution": 0.12993742905616393,
-          "input_value": 0.3248435726404098,
+          "contribution": 0.1458133021760015,
+          "input_value": 0.3645332554400037,
           "reason": "ok",
           "weight_or_exposure": 0.4
         },
         {
           "component_id": "reflation",
           "component_type": "regime_prior",
-          "contribution": 0.06914177618357518,
-          "input_value": 0.23047258727858394,
+          "contribution": 0.07003716152239901,
+          "input_value": 0.2334572050746634,
           "reason": "ok",
           "weight_or_exposure": 0.3
         },
         {
           "component_id": "tightening",
           "component_type": "regime_prior",
-          "contribution": 0.05161730704490877,
-          "input_value": 0.25808653522454383,
+          "contribution": 0.051866816660492525,
+          "input_value": 0.2593340833024626,
           "reason": "ok",
           "weight_or_exposure": 0.2
         },
@@ -3084,8 +3084,8 @@
         {
           "component_id": "goldilocks",
           "component_type": "regime_prior",
-          "contribution": 0.03675258440534769,
-          "input_value": 0.2450172293689846,
+          "contribution": 0.037228530021107716,
+          "input_value": 0.2481902001407181,
           "reason": "ok",
           "weight_or_exposure": 0.15
         }
@@ -3098,48 +3098,48 @@
         {
           "component_id": "goldilocks",
           "component_type": "regime_prior",
-          "contribution": 0.03675258440534769,
-          "input_value": 0.2450172293689846,
+          "contribution": 0.037228530021107716,
+          "input_value": 0.2481902001407181,
           "reason": "ok",
           "weight_or_exposure": 0.15
         },
         {
           "component_id": "reflation",
           "component_type": "regime_prior",
-          "contribution": 0.06914177618357518,
-          "input_value": 0.23047258727858394,
+          "contribution": 0.07003716152239901,
+          "input_value": 0.2334572050746634,
           "reason": "ok",
           "weight_or_exposure": 0.3
         },
         {
           "component_id": "stagflation",
           "component_type": "regime_prior",
-          "contribution": -0.033486426381991063,
-          "input_value": 0.16743213190995532,
+          "contribution": -0.032596105909478916,
+          "input_value": 0.1629805295473946,
           "reason": "ok",
           "weight_or_exposure": -0.2
         },
         {
           "component_id": "recession",
           "component_type": "regime_prior",
-          "contribution": -0.034647030676276315,
-          "input_value": 0.09899151621793233,
+          "contribution": -0.033613293677166506,
+          "input_value": 0.09603798193476144,
           "reason": "ok",
           "weight_or_exposure": -0.35
         },
         {
           "component_id": "tightening",
           "component_type": "regime_prior",
-          "contribution": 0.05161730704490877,
-          "input_value": 0.25808653522454383,
+          "contribution": 0.051866816660492525,
+          "input_value": 0.2593340833024626,
           "reason": "ok",
           "weight_or_exposure": 0.2
         },
         {
           "component_id": "growth_momentum",
           "component_type": "dimension_exposure",
-          "contribution": 0.12993742905616393,
-          "input_value": 0.3248435726404098,
+          "contribution": 0.1458133021760015,
+          "input_value": 0.3645332554400037,
           "reason": "ok",
           "weight_or_exposure": 0.4
         },
@@ -3162,8 +3162,8 @@
         {
           "component_id": "credit_liquidity",
           "component_type": "dimension_exposure",
-          "contribution": -0.37275485147520065,
-          "input_value": 0.5734690022695395,
+          "contribution": -0.37289359891280993,
+          "input_value": 0.5736824598658614,
           "reason": "ok",
           "weight_or_exposure": -0.65
         },
@@ -3176,24 +3176,24 @@
           "weight_or_exposure": 0.7
         }
       ],
-      "confidence_adjusted_score": -0.40772385741159634,
+      "confidence_adjusted_score": -0.38844183368757845,
       "exposure_source": "hand_set_v1",
       "label": "Banks",
-      "macro_confidence": 0.030354411995248798,
+      "macro_confidence": 0.03308880081822607,
       "macro_raw_dominant_regime": "tightening",
       "macro_reported_regime": "goldilocks",
       "parent_sector_id": "financials",
       "proxy_ticker": "KBE",
       "rank": 6,
-      "raw_sector_score": -0.40772385741159634,
+      "raw_sector_score": -0.38844183368757845,
       "sector_id": "banks",
-      "tilt_score": -0.40772385741159634,
+      "tilt_score": -0.38844183368757845,
       "top_opposing_components": [
         {
           "component_id": "credit_liquidity",
           "component_type": "dimension_exposure",
-          "contribution": -0.37275485147520065,
-          "input_value": 0.5734690022695395,
+          "contribution": -0.37289359891280993,
+          "input_value": 0.5736824598658614,
           "reason": "ok",
           "weight_or_exposure": -0.65
         },
@@ -3216,16 +3216,16 @@
         {
           "component_id": "recession",
           "component_type": "regime_prior",
-          "contribution": -0.034647030676276315,
-          "input_value": 0.09899151621793233,
+          "contribution": -0.033613293677166506,
+          "input_value": 0.09603798193476144,
           "reason": "ok",
           "weight_or_exposure": -0.35
         },
         {
           "component_id": "stagflation",
           "component_type": "regime_prior",
-          "contribution": -0.033486426381991063,
-          "input_value": 0.16743213190995532,
+          "contribution": -0.032596105909478916,
+          "input_value": 0.1629805295473946,
           "reason": "ok",
           "weight_or_exposure": -0.2
         }
@@ -3234,24 +3234,24 @@
         {
           "component_id": "growth_momentum",
           "component_type": "dimension_exposure",
-          "contribution": 0.12993742905616393,
-          "input_value": 0.3248435726404098,
+          "contribution": 0.1458133021760015,
+          "input_value": 0.3645332554400037,
           "reason": "ok",
           "weight_or_exposure": 0.4
         },
         {
           "component_id": "reflation",
           "component_type": "regime_prior",
-          "contribution": 0.06914177618357518,
-          "input_value": 0.23047258727858394,
+          "contribution": 0.07003716152239901,
+          "input_value": 0.2334572050746634,
           "reason": "ok",
           "weight_or_exposure": 0.3
         },
         {
           "component_id": "tightening",
           "component_type": "regime_prior",
-          "contribution": 0.05161730704490877,
-          "input_value": 0.25808653522454383,
+          "contribution": 0.051866816660492525,
+          "input_value": 0.2593340833024626,
           "reason": "ok",
           "weight_or_exposure": 0.2
         },
@@ -3266,8 +3266,8 @@
         {
           "component_id": "goldilocks",
           "component_type": "regime_prior",
-          "contribution": 0.03675258440534769,
-          "input_value": 0.2450172293689846,
+          "contribution": 0.037228530021107716,
+          "input_value": 0.2481902001407181,
           "reason": "ok",
           "weight_or_exposure": 0.15
         }
@@ -3278,48 +3278,48 @@
         {
           "component_id": "goldilocks",
           "component_type": "regime_prior",
-          "contribution": 0.02450172293689846,
-          "input_value": 0.2450172293689846,
+          "contribution": 0.02481902001407181,
+          "input_value": 0.2481902001407181,
           "reason": "ok",
           "weight_or_exposure": 0.1
         },
         {
           "component_id": "reflation",
           "component_type": "regime_prior",
-          "contribution": 0.04609451745571679,
-          "input_value": 0.23047258727858394,
+          "contribution": 0.04669144101493268,
+          "input_value": 0.2334572050746634,
           "reason": "ok",
           "weight_or_exposure": 0.2
         },
         {
           "component_id": "stagflation",
           "component_type": "regime_prior",
-          "contribution": -0.025114819786493298,
-          "input_value": 0.16743213190995532,
+          "contribution": -0.02444707943210919,
+          "input_value": 0.1629805295473946,
           "reason": "ok",
           "weight_or_exposure": -0.15
         },
         {
           "component_id": "recession",
           "component_type": "regime_prior",
-          "contribution": -0.02474787905448308,
-          "input_value": 0.09899151621793233,
+          "contribution": -0.02400949548369036,
+          "input_value": 0.09603798193476144,
           "reason": "ok",
           "weight_or_exposure": -0.25
         },
         {
           "component_id": "tightening",
           "component_type": "regime_prior",
-          "contribution": 0.03871298028368157,
-          "input_value": 0.25808653522454383,
+          "contribution": 0.03890011249536939,
+          "input_value": 0.2593340833024626,
           "reason": "ok",
           "weight_or_exposure": 0.15
         },
         {
           "component_id": "growth_momentum",
           "component_type": "dimension_exposure",
-          "contribution": 0.11369525042414343,
-          "input_value": 0.3248435726404098,
+          "contribution": 0.12758663940400128,
+          "input_value": 0.3645332554400037,
           "reason": "ok",
           "weight_or_exposure": 0.35
         },
@@ -3342,8 +3342,8 @@
         {
           "component_id": "credit_liquidity",
           "component_type": "dimension_exposure",
-          "contribution": -0.3154079512482467,
-          "input_value": 0.5734690022695395,
+          "contribution": -0.3155253529262238,
+          "input_value": 0.5736824598658614,
           "reason": "ok",
           "weight_or_exposure": -0.55
         },
@@ -3356,24 +3356,24 @@
           "weight_or_exposure": 0.6
         }
       ],
-      "confidence_adjusted_score": -0.327796811514112,
+      "confidence_adjusted_score": -0.3115153474389774,
       "exposure_source": "hand_set_v1",
       "label": "Financials",
-      "macro_confidence": 0.030354411995248798,
+      "macro_confidence": 0.03308880081822607,
       "macro_raw_dominant_regime": "tightening",
       "macro_reported_regime": "goldilocks",
       "parent_sector_id": null,
       "proxy_ticker": "XLF",
       "rank": 11,
-      "raw_sector_score": -0.327796811514112,
+      "raw_sector_score": -0.3115153474389774,
       "sector_id": "financials",
-      "tilt_score": -0.327796811514112,
+      "tilt_score": -0.3115153474389774,
       "top_opposing_components": [
         {
           "component_id": "credit_liquidity",
           "component_type": "dimension_exposure",
-          "contribution": -0.3154079512482467,
-          "input_value": 0.5734690022695395,
+          "contribution": -0.3155253529262238,
+          "input_value": 0.5736824598658614,
           "reason": "ok",
           "weight_or_exposure": -0.55
         },
@@ -3396,16 +3396,16 @@
         {
           "component_id": "stagflation",
           "component_type": "regime_prior",
-          "contribution": -0.025114819786493298,
-          "input_value": 0.16743213190995532,
+          "contribution": -0.02444707943210919,
+          "input_value": 0.1629805295473946,
           "reason": "ok",
           "weight_or_exposure": -0.15
         },
         {
           "component_id": "recession",
           "component_type": "regime_prior",
-          "contribution": -0.02474787905448308,
-          "input_value": 0.09899151621793233,
+          "contribution": -0.02400949548369036,
+          "input_value": 0.09603798193476144,
           "reason": "ok",
           "weight_or_exposure": -0.25
         }
@@ -3414,24 +3414,24 @@
         {
           "component_id": "growth_momentum",
           "component_type": "dimension_exposure",
-          "contribution": 0.11369525042414343,
-          "input_value": 0.3248435726404098,
+          "contribution": 0.12758663940400128,
+          "input_value": 0.3645332554400037,
           "reason": "ok",
           "weight_or_exposure": 0.35
         },
         {
           "component_id": "reflation",
           "component_type": "regime_prior",
-          "contribution": 0.04609451745571679,
-          "input_value": 0.23047258727858394,
+          "contribution": 0.04669144101493268,
+          "input_value": 0.2334572050746634,
           "reason": "ok",
           "weight_or_exposure": 0.2
         },
         {
           "component_id": "tightening",
           "component_type": "regime_prior",
-          "contribution": 0.03871298028368157,
-          "input_value": 0.25808653522454383,
+          "contribution": 0.03890011249536939,
+          "input_value": 0.2593340833024626,
           "reason": "ok",
           "weight_or_exposure": 0.15
         },
@@ -3446,8 +3446,8 @@
         {
           "component_id": "goldilocks",
           "component_type": "regime_prior",
-          "contribution": 0.02450172293689846,
-          "input_value": 0.2450172293689846,
+          "contribution": 0.02481902001407181,
+          "input_value": 0.2481902001407181,
           "reason": "ok",
           "weight_or_exposure": 0.1
         }
@@ -3458,48 +3458,48 @@
         {
           "component_id": "goldilocks",
           "component_type": "regime_prior",
-          "contribution": -0.04900344587379692,
-          "input_value": 0.2450172293689846,
+          "contribution": -0.04963804002814362,
+          "input_value": 0.2481902001407181,
           "reason": "ok",
           "weight_or_exposure": -0.2
         },
         {
           "component_id": "reflation",
           "component_type": "regime_prior",
-          "contribution": -0.057618146819645985,
-          "input_value": 0.23047258727858394,
+          "contribution": -0.05836430126866585,
+          "input_value": 0.2334572050746634,
           "reason": "ok",
           "weight_or_exposure": -0.25
         },
         {
           "component_id": "stagflation",
           "component_type": "regime_prior",
-          "contribution": 0.016743213190995532,
-          "input_value": 0.16743213190995532,
+          "contribution": 0.016298052954739458,
+          "input_value": 0.1629805295473946,
           "reason": "ok",
           "weight_or_exposure": 0.1
         },
         {
           "component_id": "recession",
           "component_type": "regime_prior",
-          "contribution": 0.02474787905448308,
-          "input_value": 0.09899151621793233,
+          "contribution": 0.02400949548369036,
+          "input_value": 0.09603798193476144,
           "reason": "ok",
           "weight_or_exposure": 0.25
         },
         {
           "component_id": "tightening",
           "component_type": "regime_prior",
-          "contribution": -0.07742596056736314,
-          "input_value": 0.25808653522454383,
+          "contribution": -0.07780022499073878,
+          "input_value": 0.2593340833024626,
           "reason": "ok",
           "weight_or_exposure": -0.3
         },
         {
           "component_id": "growth_momentum",
           "component_type": "dimension_exposure",
-          "contribution": -0.09745307179212294,
-          "input_value": 0.3248435726404098,
+          "contribution": -0.1093599766320011,
+          "input_value": 0.3645332554400037,
           "reason": "ok",
           "weight_or_exposure": -0.3
         },
@@ -3522,8 +3522,8 @@
         {
           "component_id": "credit_liquidity",
           "component_type": "dimension_exposure",
-          "contribution": -0.1146938004539079,
-          "input_value": 0.5734690022695395,
+          "contribution": -0.11473649197317229,
+          "input_value": 0.5736824598658614,
           "reason": "ok",
           "weight_or_exposure": -0.2
         },
@@ -3536,40 +3536,40 @@
           "weight_or_exposure": -0.4
         }
       ],
-      "confidence_adjusted_score": -0.01538981751425919,
+      "confidence_adjusted_score": -0.030277970707192764,
       "exposure_source": "hand_set_v1",
       "label": "Utilities",
-      "macro_confidence": 0.030354411995248798,
+      "macro_confidence": 0.03308880081822607,
       "macro_raw_dominant_regime": "tightening",
       "macro_reported_regime": "goldilocks",
       "parent_sector_id": null,
       "proxy_ticker": "XLU",
       "rank": 10,
-      "raw_sector_score": -0.01538981751425919,
+      "raw_sector_score": -0.030277970707192764,
       "sector_id": "utilities",
-      "tilt_score": -0.01538981751425919,
+      "tilt_score": -0.030277970707192764,
       "top_opposing_components": [
         {
           "component_id": "credit_liquidity",
           "component_type": "dimension_exposure",
-          "contribution": -0.1146938004539079,
-          "input_value": 0.5734690022695395,
+          "contribution": -0.11473649197317229,
+          "input_value": 0.5736824598658614,
           "reason": "ok",
           "weight_or_exposure": -0.2
         },
         {
           "component_id": "growth_momentum",
           "component_type": "dimension_exposure",
-          "contribution": -0.09745307179212294,
-          "input_value": 0.3248435726404098,
+          "contribution": -0.1093599766320011,
+          "input_value": 0.3645332554400037,
           "reason": "ok",
           "weight_or_exposure": -0.3
         },
         {
           "component_id": "tightening",
           "component_type": "regime_prior",
-          "contribution": -0.07742596056736314,
-          "input_value": 0.25808653522454383,
+          "contribution": -0.07780022499073878,
+          "input_value": 0.2593340833024626,
           "reason": "ok",
           "weight_or_exposure": -0.3
         },
@@ -3584,8 +3584,8 @@
         {
           "component_id": "reflation",
           "component_type": "regime_prior",
-          "contribution": -0.057618146819645985,
-          "input_value": 0.23047258727858394,
+          "contribution": -0.05836430126866585,
+          "input_value": 0.2334572050746634,
           "reason": "ok",
           "weight_or_exposure": -0.25
         }
@@ -3610,18 +3610,190 @@
         {
           "component_id": "recession",
           "component_type": "regime_prior",
-          "contribution": 0.02474787905448308,
-          "input_value": 0.09899151621793233,
+          "contribution": 0.02400949548369036,
+          "input_value": 0.09603798193476144,
           "reason": "ok",
           "weight_or_exposure": 0.25
         },
         {
           "component_id": "stagflation",
           "component_type": "regime_prior",
-          "contribution": 0.016743213190995532,
-          "input_value": 0.16743213190995532,
+          "contribution": 0.016298052954739458,
+          "input_value": 0.1629805295473946,
           "reason": "ok",
           "weight_or_exposure": 0.1
+        }
+      ]
+    },
+    {
+      "components": [
+        {
+          "component_id": "goldilocks",
+          "component_type": "regime_prior",
+          "contribution": -0.02481902001407181,
+          "input_value": 0.2481902001407181,
+          "reason": "ok",
+          "weight_or_exposure": -0.1
+        },
+        {
+          "component_id": "reflation",
+          "component_type": "regime_prior",
+          "contribution": -0.02334572050746634,
+          "input_value": 0.2334572050746634,
+          "reason": "ok",
+          "weight_or_exposure": -0.1
+        },
+        {
+          "component_id": "stagflation",
+          "component_type": "regime_prior",
+          "contribution": 0.04074513238684865,
+          "input_value": 0.1629805295473946,
+          "reason": "ok",
+          "weight_or_exposure": 0.25
+        },
+        {
+          "component_id": "recession",
+          "component_type": "regime_prior",
+          "contribution": 0.033613293677166506,
+          "input_value": 0.09603798193476144,
+          "reason": "ok",
+          "weight_or_exposure": 0.35
+        },
+        {
+          "component_id": "tightening",
+          "component_type": "regime_prior",
+          "contribution": 0.012966704165123131,
+          "input_value": 0.2593340833024626,
+          "reason": "ok",
+          "weight_or_exposure": 0.05
+        },
+        {
+          "component_id": "growth_momentum",
+          "component_type": "dimension_exposure",
+          "contribution": -0.09113331386000093,
+          "input_value": 0.3645332554400037,
+          "reason": "ok",
+          "weight_or_exposure": -0.25
+        },
+        {
+          "component_id": "inflation_pressure",
+          "component_type": "dimension_exposure",
+          "contribution": 0.038526407535512466,
+          "input_value": 0.38526407535512464,
+          "reason": "ok",
+          "weight_or_exposure": 0.1
+        },
+        {
+          "component_id": "policy_stance",
+          "component_type": "dimension_exposure",
+          "contribution": 0.0471167595489817,
+          "input_value": -0.47116759548981696,
+          "reason": "ok",
+          "weight_or_exposure": -0.1
+        },
+        {
+          "component_id": "credit_liquidity",
+          "component_type": "dimension_exposure",
+          "contribution": -0.057368245986586144,
+          "input_value": 0.5736824598658614,
+          "reason": "ok",
+          "weight_or_exposure": -0.1
+        },
+        {
+          "component_id": "yield_curve",
+          "component_type": "dimension_exposure",
+          "contribution": 0.02163725349381304,
+          "input_value": -0.2163725349381304,
+          "reason": "ok",
+          "weight_or_exposure": -0.1
+        }
+      ],
+      "confidence_adjusted_score": -0.0020607495606797255,
+      "exposure_source": "hand_set_v1",
+      "label": "Consumer Staples",
+      "macro_confidence": 0.03308880081822607,
+      "macro_raw_dominant_regime": "tightening",
+      "macro_reported_regime": "goldilocks",
+      "parent_sector_id": null,
+      "proxy_ticker": "XLP",
+      "rank": 9,
+      "raw_sector_score": -0.0020607495606797255,
+      "sector_id": "consumer_staples",
+      "tilt_score": -0.0020607495606797255,
+      "top_opposing_components": [
+        {
+          "component_id": "growth_momentum",
+          "component_type": "dimension_exposure",
+          "contribution": -0.09113331386000093,
+          "input_value": 0.3645332554400037,
+          "reason": "ok",
+          "weight_or_exposure": -0.25
+        },
+        {
+          "component_id": "credit_liquidity",
+          "component_type": "dimension_exposure",
+          "contribution": -0.057368245986586144,
+          "input_value": 0.5736824598658614,
+          "reason": "ok",
+          "weight_or_exposure": -0.1
+        },
+        {
+          "component_id": "goldilocks",
+          "component_type": "regime_prior",
+          "contribution": -0.02481902001407181,
+          "input_value": 0.2481902001407181,
+          "reason": "ok",
+          "weight_or_exposure": -0.1
+        },
+        {
+          "component_id": "reflation",
+          "component_type": "regime_prior",
+          "contribution": -0.02334572050746634,
+          "input_value": 0.2334572050746634,
+          "reason": "ok",
+          "weight_or_exposure": -0.1
+        }
+      ],
+      "top_supporting_components": [
+        {
+          "component_id": "policy_stance",
+          "component_type": "dimension_exposure",
+          "contribution": 0.0471167595489817,
+          "input_value": -0.47116759548981696,
+          "reason": "ok",
+          "weight_or_exposure": -0.1
+        },
+        {
+          "component_id": "stagflation",
+          "component_type": "regime_prior",
+          "contribution": 0.04074513238684865,
+          "input_value": 0.1629805295473946,
+          "reason": "ok",
+          "weight_or_exposure": 0.25
+        },
+        {
+          "component_id": "inflation_pressure",
+          "component_type": "dimension_exposure",
+          "contribution": 0.038526407535512466,
+          "input_value": 0.38526407535512464,
+          "reason": "ok",
+          "weight_or_exposure": 0.1
+        },
+        {
+          "component_id": "recession",
+          "component_type": "regime_prior",
+          "contribution": 0.033613293677166506,
+          "input_value": 0.09603798193476144,
+          "reason": "ok",
+          "weight_or_exposure": 0.35
+        },
+        {
+          "component_id": "yield_curve",
+          "component_type": "dimension_exposure",
+          "contribution": 0.02163725349381304,
+          "input_value": -0.2163725349381304,
+          "reason": "ok",
+          "weight_or_exposure": -0.1
         }
       ]
     }
@@ -3632,48 +3804,48 @@
         {
           "component_id": "goldilocks",
           "component_type": "regime_prior",
-          "contribution": 0.07350516881069538,
-          "input_value": 0.2450172293689846,
+          "contribution": 0.07445706004221543,
+          "input_value": 0.2481902001407181,
           "reason": "ok",
           "weight_or_exposure": 0.3
         },
         {
           "component_id": "reflation",
           "component_type": "regime_prior",
-          "contribution": 0.023047258727858396,
-          "input_value": 0.23047258727858394,
+          "contribution": 0.02334572050746634,
+          "input_value": 0.2334572050746634,
           "reason": "ok",
           "weight_or_exposure": 0.1
         },
         {
           "component_id": "stagflation",
           "component_type": "regime_prior",
-          "contribution": -0.058601246168484354,
-          "input_value": 0.16743213190995532,
+          "contribution": -0.0570431853415881,
+          "input_value": 0.1629805295473946,
           "reason": "ok",
           "weight_or_exposure": -0.35
         },
         {
           "component_id": "recession",
           "component_type": "regime_prior",
-          "contribution": -0.029697454865379697,
-          "input_value": 0.09899151621793233,
+          "contribution": -0.02881139458042843,
+          "input_value": 0.09603798193476144,
           "reason": "ok",
           "weight_or_exposure": -0.3
         },
         {
           "component_id": "tightening",
           "component_type": "regime_prior",
-          "contribution": -0.11613894085104473,
-          "input_value": 0.25808653522454383,
+          "contribution": -0.11670033748610817,
+          "input_value": 0.2593340833024626,
           "reason": "ok",
           "weight_or_exposure": -0.45
         },
         {
           "component_id": "growth_momentum",
           "component_type": "dimension_exposure",
-          "contribution": 0.17866396495222542,
-          "input_value": 0.3248435726404098,
+          "contribution": 0.20049329049200204,
+          "input_value": 0.3645332554400037,
           "reason": "ok",
           "weight_or_exposure": 0.55
         },
@@ -3696,8 +3868,8 @@
         {
           "component_id": "credit_liquidity",
           "component_type": "dimension_exposure",
-          "contribution": -0.2580610510212928,
-          "input_value": 0.5734690022695395,
+          "contribution": -0.25815710693963767,
+          "input_value": 0.5736824598658614,
           "reason": "ok",
           "weight_or_exposure": -0.45
         },
@@ -3726,32 +3898,32 @@
           "weight_or_exposure": 0.25
         }
       ],
-      "confidence_adjusted_score": 0.7739287479551445,
+      "confidence_adjusted_score": 0.7987950950644884,
       "exposure_source": "hand_set_v1",
       "label": "Homebuilders",
-      "macro_confidence": 0.030354411995248798,
+      "macro_confidence": 0.03308880081822607,
       "macro_raw_dominant_regime": "tightening",
       "macro_reported_regime": "goldilocks",
       "parent_sector_id": "consumer_discretionary",
       "proxy_ticker": "XHB",
       "rank": 1,
-      "raw_sector_score": 0.7739287479551445,
+      "raw_sector_score": 0.7987950950644884,
       "sector_id": "homebuilders",
-      "tilt_score": 0.7739287479551445,
+      "tilt_score": 0.7987950950644884,
       "top_opposing_components": [
         {
           "component_id": "credit_liquidity",
           "component_type": "dimension_exposure",
-          "contribution": -0.2580610510212928,
-          "input_value": 0.5734690022695395,
+          "contribution": -0.25815710693963767,
+          "input_value": 0.5736824598658614,
           "reason": "ok",
           "weight_or_exposure": -0.45
         },
         {
           "component_id": "tightening",
           "component_type": "regime_prior",
-          "contribution": -0.11613894085104473,
-          "input_value": 0.25808653522454383,
+          "contribution": -0.11670033748610817,
+          "input_value": 0.2593340833024626,
           "reason": "ok",
           "weight_or_exposure": -0.45
         },
@@ -3766,16 +3938,16 @@
         {
           "component_id": "stagflation",
           "component_type": "regime_prior",
-          "contribution": -0.058601246168484354,
-          "input_value": 0.16743213190995532,
+          "contribution": -0.0570431853415881,
+          "input_value": 0.1629805295473946,
           "reason": "ok",
           "weight_or_exposure": -0.35
         },
         {
           "component_id": "recession",
           "component_type": "regime_prior",
-          "contribution": -0.029697454865379697,
-          "input_value": 0.09899151621793233,
+          "contribution": -0.02881139458042843,
+          "input_value": 0.09603798193476144,
           "reason": "ok",
           "weight_or_exposure": -0.3
         }
@@ -3798,20 +3970,20 @@
           "weight_or_exposure": -0.8
         },
         {
+          "component_id": "growth_momentum",
+          "component_type": "dimension_exposure",
+          "contribution": 0.20049329049200204,
+          "input_value": 0.3645332554400037,
+          "reason": "ok",
+          "weight_or_exposure": 0.55
+        },
+        {
           "component_id": "monetary_liquidity",
           "component_type": "dimension_exposure",
           "contribution": 0.19459193301440159,
           "input_value": 0.7783677320576063,
           "reason": "ok",
           "weight_or_exposure": 0.25
-        },
-        {
-          "component_id": "growth_momentum",
-          "component_type": "dimension_exposure",
-          "contribution": 0.17866396495222542,
-          "input_value": 0.3248435726404098,
-          "reason": "ok",
-          "weight_or_exposure": 0.55
         },
         {
           "component_id": "yield_curve",
@@ -3828,8 +4000,8 @@
         {
           "component_id": "goldilocks",
           "component_type": "regime_prior",
-          "contribution": 0.08575603027914461,
-          "input_value": 0.2450172293689846,
+          "contribution": 0.08686657004925133,
+          "input_value": 0.2481902001407181,
           "reason": "ok",
           "weight_or_exposure": 0.35
         },
@@ -3837,39 +4009,39 @@
           "component_id": "reflation",
           "component_type": "regime_prior",
           "contribution": 0.0,
-          "input_value": 0.23047258727858394,
+          "input_value": 0.2334572050746634,
           "reason": "ok",
           "weight_or_exposure": 0.0
         },
         {
           "component_id": "stagflation",
           "component_type": "regime_prior",
-          "contribution": -0.050229639572986595,
-          "input_value": 0.16743213190995532,
+          "contribution": -0.04889415886421838,
+          "input_value": 0.1629805295473946,
           "reason": "ok",
           "weight_or_exposure": -0.3
         },
         {
           "component_id": "recession",
           "component_type": "regime_prior",
-          "contribution": -0.014848727432689848,
-          "input_value": 0.09899151621793233,
+          "contribution": -0.014405697290214216,
+          "input_value": 0.09603798193476144,
           "reason": "ok",
           "weight_or_exposure": -0.15
         },
         {
           "component_id": "tightening",
           "component_type": "regime_prior",
-          "contribution": -0.09033028732859033,
-          "input_value": 0.25808653522454383,
+          "contribution": -0.0907669291558619,
+          "input_value": 0.2593340833024626,
           "reason": "ok",
           "weight_or_exposure": -0.35
         },
         {
           "component_id": "growth_momentum",
           "component_type": "dimension_exposure",
-          "contribution": 0.14617960768818442,
-          "input_value": 0.3248435726404098,
+          "contribution": 0.16403996494800166,
+          "input_value": 0.3645332554400037,
           "reason": "ok",
           "weight_or_exposure": 0.45
         },
@@ -3892,8 +4064,8 @@
         {
           "component_id": "credit_liquidity",
           "component_type": "dimension_exposure",
-          "contribution": -0.17204070068086183,
-          "input_value": 0.5734690022695395,
+          "contribution": -0.17210473795975842,
+          "input_value": 0.5736824598658614,
           "reason": "ok",
           "weight_or_exposure": -0.3
         },
@@ -3914,24 +4086,24 @@
           "weight_or_exposure": 0.35
         }
       ],
-      "confidence_adjusted_score": 0.522444807206874,
+      "confidence_adjusted_score": 0.5426935359818739,
       "exposure_source": "hand_set_v1",
       "label": "Software & SaaS",
-      "macro_confidence": 0.030354411995248798,
+      "macro_confidence": 0.03308880081822607,
       "macro_raw_dominant_regime": "tightening",
       "macro_reported_regime": "goldilocks",
       "parent_sector_id": "information_technology",
       "proxy_ticker": "IGV",
       "rank": 2,
-      "raw_sector_score": 0.522444807206874,
+      "raw_sector_score": 0.5426935359818739,
       "sector_id": "software",
-      "tilt_score": 0.522444807206874,
+      "tilt_score": 0.5426935359818739,
       "top_opposing_components": [
         {
           "component_id": "credit_liquidity",
           "component_type": "dimension_exposure",
-          "contribution": -0.17204070068086183,
-          "input_value": 0.5734690022695395,
+          "contribution": -0.17210473795975842,
+          "input_value": 0.5736824598658614,
           "reason": "ok",
           "weight_or_exposure": -0.3
         },
@@ -3946,24 +4118,24 @@
         {
           "component_id": "tightening",
           "component_type": "regime_prior",
-          "contribution": -0.09033028732859033,
-          "input_value": 0.25808653522454383,
+          "contribution": -0.0907669291558619,
+          "input_value": 0.2593340833024626,
           "reason": "ok",
           "weight_or_exposure": -0.35
         },
         {
           "component_id": "stagflation",
           "component_type": "regime_prior",
-          "contribution": -0.050229639572986595,
-          "input_value": 0.16743213190995532,
+          "contribution": -0.04889415886421838,
+          "input_value": 0.1629805295473946,
           "reason": "ok",
           "weight_or_exposure": -0.3
         },
         {
           "component_id": "recession",
           "component_type": "regime_prior",
-          "contribution": -0.014848727432689848,
-          "input_value": 0.09899151621793233,
+          "contribution": -0.014405697290214216,
+          "input_value": 0.09603798193476144,
           "reason": "ok",
           "weight_or_exposure": -0.15
         }
@@ -3988,16 +4160,16 @@
         {
           "component_id": "growth_momentum",
           "component_type": "dimension_exposure",
-          "contribution": 0.14617960768818442,
-          "input_value": 0.3248435726404098,
+          "contribution": 0.16403996494800166,
+          "input_value": 0.3645332554400037,
           "reason": "ok",
           "weight_or_exposure": 0.45
         },
         {
           "component_id": "goldilocks",
           "component_type": "regime_prior",
-          "contribution": 0.08575603027914461,
-          "input_value": 0.2450172293689846,
+          "contribution": 0.08686657004925133,
+          "input_value": 0.2481902001407181,
           "reason": "ok",
           "weight_or_exposure": 0.35
         },
@@ -4016,48 +4188,48 @@
         {
           "component_id": "goldilocks",
           "component_type": "regime_prior",
-          "contribution": 0.02450172293689846,
-          "input_value": 0.2450172293689846,
+          "contribution": 0.02481902001407181,
+          "input_value": 0.2481902001407181,
           "reason": "ok",
           "weight_or_exposure": 0.1
         },
         {
           "component_id": "reflation",
           "component_type": "regime_prior",
-          "contribution": 0.08066540554750437,
-          "input_value": 0.23047258727858394,
+          "contribution": 0.08171002177613218,
+          "input_value": 0.2334572050746634,
           "reason": "ok",
           "weight_or_exposure": 0.35
         },
         {
           "component_id": "stagflation",
           "component_type": "regime_prior",
-          "contribution": 0.008371606595497766,
-          "input_value": 0.16743213190995532,
+          "contribution": 0.008149026477369729,
+          "input_value": 0.1629805295473946,
           "reason": "ok",
           "weight_or_exposure": 0.05
         },
         {
           "component_id": "recession",
           "component_type": "regime_prior",
-          "contribution": -0.019798303243586467,
-          "input_value": 0.09899151621793233,
+          "contribution": -0.01920759638695229,
+          "input_value": 0.09603798193476144,
           "reason": "ok",
           "weight_or_exposure": -0.2
         },
         {
           "component_id": "tightening",
           "component_type": "regime_prior",
-          "contribution": -0.012904326761227193,
-          "input_value": 0.25808653522454383,
+          "contribution": -0.012966704165123131,
+          "input_value": 0.2593340833024626,
           "reason": "ok",
           "weight_or_exposure": -0.05
         },
         {
           "component_id": "growth_momentum",
           "component_type": "dimension_exposure",
-          "contribution": 0.17866396495222542,
-          "input_value": 0.3248435726404098,
+          "contribution": 0.20049329049200204,
+          "input_value": 0.3645332554400037,
           "reason": "ok",
           "weight_or_exposure": 0.55
         },
@@ -4080,8 +4252,8 @@
         {
           "component_id": "credit_liquidity",
           "component_type": "dimension_exposure",
-          "contribution": -0.14336725056738486,
-          "input_value": 0.5734690022695395,
+          "contribution": -0.14342061496646535,
+          "input_value": 0.5736824598658614,
           "reason": "ok",
           "weight_or_exposure": -0.25
         },
@@ -4102,24 +4274,24 @@
           "weight_or_exposure": 0.3
         }
       ],
-      "confidence_adjusted_score": 0.48656784059748803,
+      "confidence_adjusted_score": 0.5100114643785956,
       "exposure_source": "hand_set_v1",
       "label": "Materials",
-      "macro_confidence": 0.030354411995248798,
+      "macro_confidence": 0.03308880081822607,
       "macro_raw_dominant_regime": "tightening",
       "macro_reported_regime": "goldilocks",
       "parent_sector_id": null,
       "proxy_ticker": "XLB",
       "rank": 1,
-      "raw_sector_score": 0.48656784059748803,
+      "raw_sector_score": 0.5100114643785956,
       "sector_id": "materials",
-      "tilt_score": 0.48656784059748803,
+      "tilt_score": 0.5100114643785956,
       "top_opposing_components": [
         {
           "component_id": "credit_liquidity",
           "component_type": "dimension_exposure",
-          "contribution": -0.14336725056738486,
-          "input_value": 0.5734690022695395,
+          "contribution": -0.14342061496646535,
+          "input_value": 0.5736824598658614,
           "reason": "ok",
           "weight_or_exposure": -0.25
         },
@@ -4134,16 +4306,16 @@
         {
           "component_id": "recession",
           "component_type": "regime_prior",
-          "contribution": -0.019798303243586467,
-          "input_value": 0.09899151621793233,
+          "contribution": -0.01920759638695229,
+          "input_value": 0.09603798193476144,
           "reason": "ok",
           "weight_or_exposure": -0.2
         },
         {
           "component_id": "tightening",
           "component_type": "regime_prior",
-          "contribution": -0.012904326761227193,
-          "input_value": 0.25808653522454383,
+          "contribution": -0.012966704165123131,
+          "input_value": 0.2593340833024626,
           "reason": "ok",
           "weight_or_exposure": -0.05
         }
@@ -4152,8 +4324,8 @@
         {
           "component_id": "growth_momentum",
           "component_type": "dimension_exposure",
-          "contribution": 0.17866396495222542,
-          "input_value": 0.3248435726404098,
+          "contribution": 0.20049329049200204,
+          "input_value": 0.3645332554400037,
           "reason": "ok",
           "weight_or_exposure": 0.55
         },
@@ -4184,8 +4356,8 @@
         {
           "component_id": "reflation",
           "component_type": "regime_prior",
-          "contribution": 0.08066540554750437,
-          "input_value": 0.23047258727858394,
+          "contribution": 0.08171002177613218,
+          "input_value": 0.2334572050746634,
           "reason": "ok",
           "weight_or_exposure": 0.35
         }
@@ -4196,48 +4368,48 @@
         {
           "component_id": "goldilocks",
           "component_type": "regime_prior",
-          "contribution": -0.01225086146844923,
-          "input_value": 0.2450172293689846,
+          "contribution": -0.012409510007035905,
+          "input_value": 0.2481902001407181,
           "reason": "ok",
           "weight_or_exposure": -0.05
         },
         {
           "component_id": "reflation",
           "component_type": "regime_prior",
-          "contribution": 0.09218903491143358,
-          "input_value": 0.23047258727858394,
+          "contribution": 0.09338288202986536,
+          "input_value": 0.2334572050746634,
           "reason": "ok",
           "weight_or_exposure": 0.4
         },
         {
           "component_id": "stagflation",
           "component_type": "regime_prior",
-          "contribution": 0.07534445935947989,
-          "input_value": 0.16743213190995532,
+          "contribution": 0.07334123829632756,
+          "input_value": 0.1629805295473946,
           "reason": "ok",
           "weight_or_exposure": 0.45
         },
         {
           "component_id": "recession",
           "component_type": "regime_prior",
-          "contribution": -0.02474787905448308,
-          "input_value": 0.09899151621793233,
+          "contribution": -0.02400949548369036,
+          "input_value": 0.09603798193476144,
           "reason": "ok",
           "weight_or_exposure": -0.25
         },
         {
           "component_id": "tightening",
           "component_type": "regime_prior",
-          "contribution": 0.03871298028368157,
-          "input_value": 0.25808653522454383,
+          "contribution": 0.03890011249536939,
+          "input_value": 0.2593340833024626,
           "reason": "ok",
           "weight_or_exposure": 0.15
         },
         {
           "component_id": "growth_momentum",
           "component_type": "dimension_exposure",
-          "contribution": 0.12993742905616393,
-          "input_value": 0.3248435726404098,
+          "contribution": 0.1458133021760015,
+          "input_value": 0.3645332554400037,
           "reason": "ok",
           "weight_or_exposure": 0.4
         },
@@ -4260,8 +4432,8 @@
         {
           "component_id": "credit_liquidity",
           "component_type": "dimension_exposure",
-          "contribution": -0.17204070068086183,
-          "input_value": 0.5734690022695395,
+          "contribution": -0.17210473795975842,
+          "input_value": 0.5736824598658614,
           "reason": "ok",
           "weight_or_exposure": -0.3
         },
@@ -4274,24 +4446,24 @@
           "weight_or_exposure": 0.15
         }
       ],
-      "confidence_adjusted_score": 0.4500166019993267,
+      "confidence_adjusted_score": 0.46578593113944106,
       "exposure_source": "hand_set_v1",
       "label": "Oil & Gas E&P",
-      "macro_confidence": 0.030354411995248798,
+      "macro_confidence": 0.03308880081822607,
       "macro_raw_dominant_regime": "tightening",
       "macro_reported_regime": "goldilocks",
       "parent_sector_id": "energy",
       "proxy_ticker": "XOP",
       "rank": 3,
-      "raw_sector_score": 0.4500166019993267,
+      "raw_sector_score": 0.46578593113944106,
       "sector_id": "oil_gas_ep",
-      "tilt_score": 0.4500166019993267,
+      "tilt_score": 0.46578593113944106,
       "top_opposing_components": [
         {
           "component_id": "credit_liquidity",
           "component_type": "dimension_exposure",
-          "contribution": -0.17204070068086183,
-          "input_value": 0.5734690022695395,
+          "contribution": -0.17210473795975842,
+          "input_value": 0.5736824598658614,
           "reason": "ok",
           "weight_or_exposure": -0.3
         },
@@ -4306,16 +4478,16 @@
         {
           "component_id": "recession",
           "component_type": "regime_prior",
-          "contribution": -0.02474787905448308,
-          "input_value": 0.09899151621793233,
+          "contribution": -0.02400949548369036,
+          "input_value": 0.09603798193476144,
           "reason": "ok",
           "weight_or_exposure": -0.25
         },
         {
           "component_id": "goldilocks",
           "component_type": "regime_prior",
-          "contribution": -0.01225086146844923,
-          "input_value": 0.2450172293689846,
+          "contribution": -0.012409510007035905,
+          "input_value": 0.2481902001407181,
           "reason": "ok",
           "weight_or_exposure": -0.05
         }
@@ -4332,24 +4504,24 @@
         {
           "component_id": "growth_momentum",
           "component_type": "dimension_exposure",
-          "contribution": 0.12993742905616393,
-          "input_value": 0.3248435726404098,
+          "contribution": 0.1458133021760015,
+          "input_value": 0.3645332554400037,
           "reason": "ok",
           "weight_or_exposure": 0.4
         },
         {
           "component_id": "reflation",
           "component_type": "regime_prior",
-          "contribution": 0.09218903491143358,
-          "input_value": 0.23047258727858394,
+          "contribution": 0.09338288202986536,
+          "input_value": 0.2334572050746634,
           "reason": "ok",
           "weight_or_exposure": 0.4
         },
         {
           "component_id": "stagflation",
           "component_type": "regime_prior",
-          "contribution": 0.07534445935947989,
-          "input_value": 0.16743213190995532,
+          "contribution": 0.07334123829632756,
+          "input_value": 0.1629805295473946,
           "reason": "ok",
           "weight_or_exposure": 0.45
         },
@@ -4368,48 +4540,48 @@
         {
           "component_id": "goldilocks",
           "component_type": "regime_prior",
-          "contribution": 0.08575603027914461,
-          "input_value": 0.2450172293689846,
+          "contribution": 0.08686657004925133,
+          "input_value": 0.2481902001407181,
           "reason": "ok",
           "weight_or_exposure": 0.35
         },
         {
           "component_id": "reflation",
           "component_type": "regime_prior",
-          "contribution": 0.04609451745571679,
-          "input_value": 0.23047258727858394,
+          "contribution": 0.04669144101493268,
+          "input_value": 0.2334572050746634,
           "reason": "ok",
           "weight_or_exposure": 0.2
         },
         {
           "component_id": "stagflation",
           "component_type": "regime_prior",
-          "contribution": -0.058601246168484354,
-          "input_value": 0.16743213190995532,
+          "contribution": -0.0570431853415881,
+          "input_value": 0.1629805295473946,
           "reason": "ok",
           "weight_or_exposure": -0.35
         },
         {
           "component_id": "recession",
           "component_type": "regime_prior",
-          "contribution": -0.029697454865379697,
-          "input_value": 0.09899151621793233,
+          "contribution": -0.02881139458042843,
+          "input_value": 0.09603798193476144,
           "reason": "ok",
           "weight_or_exposure": -0.3
         },
         {
           "component_id": "tightening",
           "component_type": "regime_prior",
-          "contribution": -0.07742596056736314,
-          "input_value": 0.25808653522454383,
+          "contribution": -0.07780022499073878,
+          "input_value": 0.2593340833024626,
           "reason": "ok",
           "weight_or_exposure": -0.3
         },
         {
           "component_id": "growth_momentum",
           "component_type": "dimension_exposure",
-          "contribution": 0.24363267948030737,
-          "input_value": 0.3248435726404098,
+          "contribution": 0.2733999415800028,
+          "input_value": 0.3645332554400037,
           "reason": "ok",
           "weight_or_exposure": 0.75
         },
@@ -4432,8 +4604,8 @@
         {
           "component_id": "credit_liquidity",
           "component_type": "dimension_exposure",
-          "contribution": -0.2007141507943388,
-          "input_value": 0.5734690022695395,
+          "contribution": -0.20078886095305148,
+          "input_value": 0.5736824598658614,
           "reason": "ok",
           "weight_or_exposure": -0.35
         },
@@ -4454,24 +4626,24 @@
           "weight_or_exposure": 0.25
         }
       ],
-      "confidence_adjusted_score": 0.4267719425365676,
+      "confidence_adjusted_score": 0.4602418144953448,
       "exposure_source": "hand_set_v1",
       "label": "Semiconductors",
-      "macro_confidence": 0.030354411995248798,
+      "macro_confidence": 0.03308880081822607,
       "macro_raw_dominant_regime": "tightening",
       "macro_reported_regime": "goldilocks",
       "parent_sector_id": "information_technology",
       "proxy_ticker": "SMH",
       "rank": 4,
-      "raw_sector_score": 0.4267719425365676,
+      "raw_sector_score": 0.4602418144953448,
       "sector_id": "semiconductors",
-      "tilt_score": 0.4267719425365676,
+      "tilt_score": 0.4602418144953448,
       "top_opposing_components": [
         {
           "component_id": "credit_liquidity",
           "component_type": "dimension_exposure",
-          "contribution": -0.2007141507943388,
-          "input_value": 0.5734690022695395,
+          "contribution": -0.20078886095305148,
+          "input_value": 0.5736824598658614,
           "reason": "ok",
           "weight_or_exposure": -0.35
         },
@@ -4486,24 +4658,24 @@
         {
           "component_id": "tightening",
           "component_type": "regime_prior",
-          "contribution": -0.07742596056736314,
-          "input_value": 0.25808653522454383,
+          "contribution": -0.07780022499073878,
+          "input_value": 0.2593340833024626,
           "reason": "ok",
           "weight_or_exposure": -0.3
         },
         {
           "component_id": "stagflation",
           "component_type": "regime_prior",
-          "contribution": -0.058601246168484354,
-          "input_value": 0.16743213190995532,
+          "contribution": -0.0570431853415881,
+          "input_value": 0.1629805295473946,
           "reason": "ok",
           "weight_or_exposure": -0.35
         },
         {
           "component_id": "recession",
           "component_type": "regime_prior",
-          "contribution": -0.029697454865379697,
-          "input_value": 0.09899151621793233,
+          "contribution": -0.02881139458042843,
+          "input_value": 0.09603798193476144,
           "reason": "ok",
           "weight_or_exposure": -0.3
         }
@@ -4520,8 +4692,8 @@
         {
           "component_id": "growth_momentum",
           "component_type": "dimension_exposure",
-          "contribution": 0.24363267948030737,
-          "input_value": 0.3248435726404098,
+          "contribution": 0.2733999415800028,
+          "input_value": 0.3645332554400037,
           "reason": "ok",
           "weight_or_exposure": 0.75
         },
@@ -4536,16 +4708,16 @@
         {
           "component_id": "goldilocks",
           "component_type": "regime_prior",
-          "contribution": 0.08575603027914461,
-          "input_value": 0.2450172293689846,
+          "contribution": 0.08686657004925133,
+          "input_value": 0.2481902001407181,
           "reason": "ok",
           "weight_or_exposure": 0.35
         },
         {
           "component_id": "reflation",
           "component_type": "regime_prior",
-          "contribution": 0.04609451745571679,
-          "input_value": 0.23047258727858394,
+          "contribution": 0.04669144101493268,
+          "input_value": 0.2334572050746634,
           "reason": "ok",
           "weight_or_exposure": 0.2
         }
@@ -4558,11 +4730,11 @@
     "horizon_1m": {
       "n_dates": 327,
       "n_obs": 3165,
-      "positive_share": 0.5015290519877675,
-      "rank_ic": -0.0010749698823093272,
-      "sd_per_date_ic": 0.43303499267009693,
-      "t_naive": -0.04488974938655733,
-      "t_overlap_corrected": -0.04495854597770711
+      "positive_share": 0.5045871559633027,
+      "rank_ic": -0.0008525623204522247,
+      "sd_per_date_ic": 0.4324396989788106,
+      "t_naive": -0.03565122480954634,
+      "t_overlap_corrected": -0.035705862734033075
     },
     "horizon_3m": {
       "n_dates": 325,
@@ -4584,23 +4756,23 @@
         "n_dates": 296,
         "n_obs": 1570,
         "positive_share": 0.48986486486486486,
-        "rank_ic": -0.009025096525096527,
+        "rank_ic": -0.009025096525096523,
         "sd_per_date_ic": 0.609102441707701,
-        "t_naive": -0.2549220313669115,
-        "t_overlap_corrected": -0.2553537370637508
+        "t_naive": -0.2549220313669114,
+        "t_overlap_corrected": -0.2553537370637507
       },
       "horizon_3m": {
         "n_dates": 294,
         "n_obs": 1558,
         "positive_share": 0.48299319727891155,
-        "rank_ic": 0.008503401360544215,
+        "rank_ic": 0.008503401360544218,
         "sd_per_date_ic": 0.5911226165978969,
-        "t_naive": 0.2466543434238645,
-        "t_overlap_corrected": 0.19197227317413573
+        "t_naive": 0.2466543434238646,
+        "t_overlap_corrected": 0.1919722731741358
       }
     },
     "t_method": "newey_west_bartlett_lag_h_minus_1",
-    "validated_run_id": "2026-12-16T10:13:26.697975+00:00"
+    "validated_run_id": "2026-12-17T02:56:51.793543+00:00"
   },
   "warnings": [
     "Macro confidence is low; sector ranking should be treated as a weak diagnostic signal."

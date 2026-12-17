@@ -1,12 +1,6 @@
 {
-  "classification_success_rate": 0.9936401673640167,
+  "classification_success_rate": 0.9938792390405293,
   "combined_rank_change_history": [
-    {
-      "diagnostic_date": "2026-12-07",
-      "max_rank_change": 0,
-      "news_item_count": 1709,
-      "thin_news_warning": true
-    },
     {
       "diagnostic_date": "2026-12-08",
       "max_rank_change": 0,
@@ -46,19 +40,25 @@
     {
       "diagnostic_date": "2026-12-14",
       "max_rank_change": 0,
-      "news_item_count": 1625,
+      "news_item_count": 1626,
       "thin_news_warning": true
     },
     {
       "diagnostic_date": "2026-12-15",
       "max_rank_change": 0,
-      "news_item_count": 1689,
+      "news_item_count": 1690,
       "thin_news_warning": true
     },
     {
       "diagnostic_date": "2026-12-16",
       "max_rank_change": 0,
-      "news_item_count": 1634,
+      "news_item_count": 1718,
+      "thin_news_warning": true
+    },
+    {
+      "diagnostic_date": "2026-12-17",
+      "max_rank_change": 0,
+      "news_item_count": 1647,
       "thin_news_warning": true
     }
   ],
@@ -251,14 +251,15 @@
     "2026-12-08": 97,
     "2026-12-09": 107,
     "2026-12-10": 108,
-    "2026-12-11": 139,
+    "2026-12-11": 140,
     "2026-12-12": 66,
     "2026-12-13": 36,
-    "2026-12-14": 90,
-    "2026-12-15": 147,
-    "2026-12-16": 38
+    "2026-12-14": 91,
+    "2026-12-15": 149,
+    "2026-12-16": 124,
+    "2026-12-17": 26
   },
-  "date_end": "2026-12-16T10:11:00",
+  "date_end": "2026-12-17T02:52:35",
   "date_start": "2026-05-01T09:00:00",
   "disclaimer": "This is a diagnostic history report for news classification coverage and combined overlay behavior. It is not investment advice, market action guidance, execution guidance, or instructions for changing holdings.",
   "history_thresholds": {
@@ -268,20 +269,20 @@
     "validation_candidate": "60+ run dates with stable source coverage"
   },
   "latest_run": {
-    "classified_items": 5937,
-    "created_at": "2026-12-16T10:24:13.355785",
-    "date_max": "2026-12-16T10:11:00",
+    "classified_items": 6008,
+    "created_at": "2026-12-17T03:09:37.127170",
+    "date_max": "2026-12-17T02:52:35",
     "date_min": "2026-05-01T09:00:00",
     "duplicate_items": 0,
-    "failed_items": 38,
-    "new_unique_items": 15620,
+    "failed_items": 37,
+    "new_unique_items": 15736,
     "quality_status": "ok",
-    "raw_item_count": 15620,
-    "run_date": "2026-12-16T00:00:00",
-    "run_id": "20261216T102413Z-363b5f22",
+    "raw_item_count": 15736,
+    "run_date": "2026-12-17T00:00:00",
+    "run_id": "20261217T030937Z-19d40812",
     "source_count": 479,
     "source_group_count": 13,
-    "success_rate": 0.9936401673640167,
+    "success_rate": 0.9938792390405293,
     "warning_json": "[]"
   },
   "readiness_label": "validation_candidate",
@@ -289,15 +290,15 @@
   "source_group_count": 13,
   "top_recurring_macro_themes": [
     {
-      "count": 172,
+      "count": 173,
       "id": "monetary_tightening"
     },
     {
-      "count": 145,
+      "count": 146,
       "id": "geopolitical_risk"
     },
     {
-      "count": 145,
+      "count": 146,
       "id": "inflation_pressure"
     },
     {
@@ -305,21 +306,21 @@
       "id": "commodity_pressure"
     },
     {
-      "count": 105,
+      "count": 107,
       "id": "growth_slowdown"
     }
   ],
   "top_recurring_sector_headwinds": [
     {
-      "count": 226,
+      "count": 227,
       "id": "real_estate"
     },
     {
-      "count": 143,
+      "count": 144,
       "id": "consumer_discretionary"
     },
     {
-      "count": 109,
+      "count": 110,
       "id": "consumer_staples"
     },
     {
@@ -333,11 +334,11 @@
   ],
   "top_recurring_sector_tailwinds": [
     {
-      "count": 218,
+      "count": 219,
       "id": "energy"
     },
     {
-      "count": 110,
+      "count": 111,
       "id": "health_care"
     },
     {
@@ -345,16 +346,16 @@
       "id": "information_technology"
     },
     {
-      "count": 86,
-      "id": "materials"
+      "count": 87,
+      "id": "utilities"
     },
     {
-      "count": 86,
-      "id": "utilities"
+      "count": 85,
+      "id": "materials"
     }
   ],
-  "total_accumulated_news_items": 15620,
-  "total_classified_items": 5937,
+  "total_accumulated_news_items": 15736,
+  "total_classified_items": 6008,
   "valid": true,
   "validation_note": "Do not treat the news overlay as empirically validated until enough balanced real-news history exists."
 }
