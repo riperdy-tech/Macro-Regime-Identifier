@@ -1,5 +1,5 @@
 {
-  "built_at": "2026-12-17T02:56:59.955177+00:00",
+  "built_at": "2026-12-18T01:51:41.033128+00:00",
   "composition_id": "9891321cdb5d8eaf",
   "coverage": 1.0,
   "date": "2026-12-01",
@@ -103,13 +103,13 @@
         {
           "component_id": "housing_activity",
           "component_type": "dimension_exposure",
-          "contribution": 0.1610752028784388,
-          "input_value": 0.5369173429281293,
+          "contribution": 0.10003070532636843,
+          "input_value": 0.3334356844212281,
           "reason": "ok",
           "weight_or_exposure": 0.3
         }
       ],
-      "confidence_adjusted_score": 0.5100114643785956,
+      "confidence_adjusted_score": 0.44896696682652515,
       "exposure_source": "hand_set_v1",
       "label": "Materials",
       "macro_confidence": 0.03308880081822607,
@@ -118,9 +118,9 @@
       "parent_sector_id": null,
       "proxy_ticker": "XLB",
       "rank": 1,
-      "raw_sector_score": 0.5100114643785956,
+      "raw_sector_score": 0.44896696682652515,
       "sector_id": "materials",
-      "tilt_score": 0.5100114643785956,
+      "tilt_score": 0.44896696682652515,
       "top_opposing_components": [
         {
           "component_id": "credit_liquidity",
@@ -165,14 +165,6 @@
           "weight_or_exposure": 0.55
         },
         {
-          "component_id": "housing_activity",
-          "component_type": "dimension_exposure",
-          "contribution": 0.1610752028784388,
-          "input_value": 0.5369173429281293,
-          "reason": "ok",
-          "weight_or_exposure": 0.3
-        },
-        {
           "component_id": "inflation_pressure",
           "component_type": "dimension_exposure",
           "contribution": 0.1348424263742936,
@@ -187,6 +179,14 @@
           "input_value": -0.47116759548981696,
           "reason": "ok",
           "weight_or_exposure": -0.25
+        },
+        {
+          "component_id": "housing_activity",
+          "component_type": "dimension_exposure",
+          "contribution": 0.10003070532636843,
+          "input_value": 0.3334356844212281,
+          "reason": "ok",
+          "weight_or_exposure": 0.3
         },
         {
           "component_id": "reflation",
@@ -375,202 +375,6 @@
         {
           "component_id": "goldilocks",
           "component_type": "regime_prior",
-          "contribution": 0.012409510007035905,
-          "input_value": 0.2481902001407181,
-          "reason": "ok",
-          "weight_or_exposure": 0.05
-        },
-        {
-          "component_id": "reflation",
-          "component_type": "regime_prior",
-          "contribution": -0.01167286025373317,
-          "input_value": 0.2334572050746634,
-          "reason": "ok",
-          "weight_or_exposure": -0.05
-        },
-        {
-          "component_id": "stagflation",
-          "component_type": "regime_prior",
-          "contribution": -0.04074513238684865,
-          "input_value": 0.1629805295473946,
-          "reason": "ok",
-          "weight_or_exposure": -0.25
-        },
-        {
-          "component_id": "recession",
-          "component_type": "regime_prior",
-          "contribution": -0.02400949548369036,
-          "input_value": 0.09603798193476144,
-          "reason": "ok",
-          "weight_or_exposure": -0.25
-        },
-        {
-          "component_id": "tightening",
-          "component_type": "regime_prior",
-          "contribution": -0.10373363332098505,
-          "input_value": 0.2593340833024626,
-          "reason": "ok",
-          "weight_or_exposure": -0.4
-        },
-        {
-          "component_id": "growth_momentum",
-          "component_type": "dimension_exposure",
-          "contribution": 0.036453325544000374,
-          "input_value": 0.3645332554400037,
-          "reason": "ok",
-          "weight_or_exposure": 0.1
-        },
-        {
-          "component_id": "inflation_pressure",
-          "component_type": "dimension_exposure",
-          "contribution": -0.09631601883878116,
-          "input_value": 0.38526407535512464,
-          "reason": "ok",
-          "weight_or_exposure": -0.25
-        },
-        {
-          "component_id": "policy_stance",
-          "component_type": "dimension_exposure",
-          "contribution": 0.3769340763918536,
-          "input_value": -0.47116759548981696,
-          "reason": "ok",
-          "weight_or_exposure": -0.8
-        },
-        {
-          "component_id": "credit_liquidity",
-          "component_type": "dimension_exposure",
-          "contribution": -0.3155253529262238,
-          "input_value": 0.5736824598658614,
-          "reason": "ok",
-          "weight_or_exposure": -0.55
-        },
-        {
-          "component_id": "yield_curve",
-          "component_type": "dimension_exposure",
-          "contribution": 0.06491176048143912,
-          "input_value": -0.2163725349381304,
-          "reason": "ok",
-          "weight_or_exposure": -0.3
-        },
-        {
-          "component_id": "housing_activity",
-          "component_type": "dimension_exposure",
-          "contribution": 0.2416128043176582,
-          "input_value": 0.5369173429281293,
-          "reason": "ok",
-          "weight_or_exposure": 0.45
-        },
-        {
-          "component_id": "monetary_liquidity",
-          "component_type": "dimension_exposure",
-          "contribution": 0.15567354641152129,
-          "input_value": 0.7783677320576063,
-          "reason": "ok",
-          "weight_or_exposure": 0.2
-        }
-      ],
-      "confidence_adjusted_score": 0.2959925299432464,
-      "exposure_source": "hand_set_v1",
-      "label": "Real Estate",
-      "macro_confidence": 0.03308880081822607,
-      "macro_raw_dominant_regime": "tightening",
-      "macro_reported_regime": "goldilocks",
-      "parent_sector_id": null,
-      "proxy_ticker": "XLRE",
-      "rank": 3,
-      "raw_sector_score": 0.2959925299432464,
-      "sector_id": "real_estate",
-      "tilt_score": 0.2959925299432464,
-      "top_opposing_components": [
-        {
-          "component_id": "credit_liquidity",
-          "component_type": "dimension_exposure",
-          "contribution": -0.3155253529262238,
-          "input_value": 0.5736824598658614,
-          "reason": "ok",
-          "weight_or_exposure": -0.55
-        },
-        {
-          "component_id": "tightening",
-          "component_type": "regime_prior",
-          "contribution": -0.10373363332098505,
-          "input_value": 0.2593340833024626,
-          "reason": "ok",
-          "weight_or_exposure": -0.4
-        },
-        {
-          "component_id": "inflation_pressure",
-          "component_type": "dimension_exposure",
-          "contribution": -0.09631601883878116,
-          "input_value": 0.38526407535512464,
-          "reason": "ok",
-          "weight_or_exposure": -0.25
-        },
-        {
-          "component_id": "stagflation",
-          "component_type": "regime_prior",
-          "contribution": -0.04074513238684865,
-          "input_value": 0.1629805295473946,
-          "reason": "ok",
-          "weight_or_exposure": -0.25
-        },
-        {
-          "component_id": "recession",
-          "component_type": "regime_prior",
-          "contribution": -0.02400949548369036,
-          "input_value": 0.09603798193476144,
-          "reason": "ok",
-          "weight_or_exposure": -0.25
-        }
-      ],
-      "top_supporting_components": [
-        {
-          "component_id": "policy_stance",
-          "component_type": "dimension_exposure",
-          "contribution": 0.3769340763918536,
-          "input_value": -0.47116759548981696,
-          "reason": "ok",
-          "weight_or_exposure": -0.8
-        },
-        {
-          "component_id": "housing_activity",
-          "component_type": "dimension_exposure",
-          "contribution": 0.2416128043176582,
-          "input_value": 0.5369173429281293,
-          "reason": "ok",
-          "weight_or_exposure": 0.45
-        },
-        {
-          "component_id": "monetary_liquidity",
-          "component_type": "dimension_exposure",
-          "contribution": 0.15567354641152129,
-          "input_value": 0.7783677320576063,
-          "reason": "ok",
-          "weight_or_exposure": 0.2
-        },
-        {
-          "component_id": "yield_curve",
-          "component_type": "dimension_exposure",
-          "contribution": 0.06491176048143912,
-          "input_value": -0.2163725349381304,
-          "reason": "ok",
-          "weight_or_exposure": -0.3
-        },
-        {
-          "component_id": "growth_momentum",
-          "component_type": "dimension_exposure",
-          "contribution": 0.036453325544000374,
-          "input_value": 0.3645332554400037,
-          "reason": "ok",
-          "weight_or_exposure": 0.1
-        }
-      ]
-    },
-    {
-      "components": [
-        {
-          "component_id": "goldilocks",
-          "component_type": "regime_prior",
           "contribution": 0.07445706004221543,
           "input_value": 0.2481902001407181,
           "reason": "ok",
@@ -657,7 +461,7 @@
       "macro_reported_regime": "goldilocks",
       "parent_sector_id": null,
       "proxy_ticker": "XLK",
-      "rank": 4,
+      "rank": 3,
       "raw_sector_score": 0.25732246074736664,
       "sector_id": "information_technology",
       "tilt_score": 0.25732246074736664,
@@ -837,7 +641,7 @@
       "macro_reported_regime": "goldilocks",
       "parent_sector_id": null,
       "proxy_ticker": "XLI",
-      "rank": 5,
+      "rank": 4,
       "raw_sector_score": 0.22402512930790808,
       "sector_id": "industrials",
       "tilt_score": 0.22402512930790808,
@@ -921,6 +725,202 @@
           "component_type": "dimension_exposure",
           "contribution": 0.038526407535512466,
           "input_value": 0.38526407535512464,
+          "reason": "ok",
+          "weight_or_exposure": 0.1
+        }
+      ]
+    },
+    {
+      "components": [
+        {
+          "component_id": "goldilocks",
+          "component_type": "regime_prior",
+          "contribution": 0.012409510007035905,
+          "input_value": 0.2481902001407181,
+          "reason": "ok",
+          "weight_or_exposure": 0.05
+        },
+        {
+          "component_id": "reflation",
+          "component_type": "regime_prior",
+          "contribution": -0.01167286025373317,
+          "input_value": 0.2334572050746634,
+          "reason": "ok",
+          "weight_or_exposure": -0.05
+        },
+        {
+          "component_id": "stagflation",
+          "component_type": "regime_prior",
+          "contribution": -0.04074513238684865,
+          "input_value": 0.1629805295473946,
+          "reason": "ok",
+          "weight_or_exposure": -0.25
+        },
+        {
+          "component_id": "recession",
+          "component_type": "regime_prior",
+          "contribution": -0.02400949548369036,
+          "input_value": 0.09603798193476144,
+          "reason": "ok",
+          "weight_or_exposure": -0.25
+        },
+        {
+          "component_id": "tightening",
+          "component_type": "regime_prior",
+          "contribution": -0.10373363332098505,
+          "input_value": 0.2593340833024626,
+          "reason": "ok",
+          "weight_or_exposure": -0.4
+        },
+        {
+          "component_id": "growth_momentum",
+          "component_type": "dimension_exposure",
+          "contribution": 0.036453325544000374,
+          "input_value": 0.3645332554400037,
+          "reason": "ok",
+          "weight_or_exposure": 0.1
+        },
+        {
+          "component_id": "inflation_pressure",
+          "component_type": "dimension_exposure",
+          "contribution": -0.09631601883878116,
+          "input_value": 0.38526407535512464,
+          "reason": "ok",
+          "weight_or_exposure": -0.25
+        },
+        {
+          "component_id": "policy_stance",
+          "component_type": "dimension_exposure",
+          "contribution": 0.3769340763918536,
+          "input_value": -0.47116759548981696,
+          "reason": "ok",
+          "weight_or_exposure": -0.8
+        },
+        {
+          "component_id": "credit_liquidity",
+          "component_type": "dimension_exposure",
+          "contribution": -0.3155253529262238,
+          "input_value": 0.5736824598658614,
+          "reason": "ok",
+          "weight_or_exposure": -0.55
+        },
+        {
+          "component_id": "yield_curve",
+          "component_type": "dimension_exposure",
+          "contribution": 0.06491176048143912,
+          "input_value": -0.2163725349381304,
+          "reason": "ok",
+          "weight_or_exposure": -0.3
+        },
+        {
+          "component_id": "housing_activity",
+          "component_type": "dimension_exposure",
+          "contribution": 0.15004605798955264,
+          "input_value": 0.3334356844212281,
+          "reason": "ok",
+          "weight_or_exposure": 0.45
+        },
+        {
+          "component_id": "monetary_liquidity",
+          "component_type": "dimension_exposure",
+          "contribution": 0.15567354641152129,
+          "input_value": 0.7783677320576063,
+          "reason": "ok",
+          "weight_or_exposure": 0.2
+        }
+      ],
+      "confidence_adjusted_score": 0.2044257836151408,
+      "exposure_source": "hand_set_v1",
+      "label": "Real Estate",
+      "macro_confidence": 0.03308880081822607,
+      "macro_raw_dominant_regime": "tightening",
+      "macro_reported_regime": "goldilocks",
+      "parent_sector_id": null,
+      "proxy_ticker": "XLRE",
+      "rank": 5,
+      "raw_sector_score": 0.2044257836151408,
+      "sector_id": "real_estate",
+      "tilt_score": 0.2044257836151408,
+      "top_opposing_components": [
+        {
+          "component_id": "credit_liquidity",
+          "component_type": "dimension_exposure",
+          "contribution": -0.3155253529262238,
+          "input_value": 0.5736824598658614,
+          "reason": "ok",
+          "weight_or_exposure": -0.55
+        },
+        {
+          "component_id": "tightening",
+          "component_type": "regime_prior",
+          "contribution": -0.10373363332098505,
+          "input_value": 0.2593340833024626,
+          "reason": "ok",
+          "weight_or_exposure": -0.4
+        },
+        {
+          "component_id": "inflation_pressure",
+          "component_type": "dimension_exposure",
+          "contribution": -0.09631601883878116,
+          "input_value": 0.38526407535512464,
+          "reason": "ok",
+          "weight_or_exposure": -0.25
+        },
+        {
+          "component_id": "stagflation",
+          "component_type": "regime_prior",
+          "contribution": -0.04074513238684865,
+          "input_value": 0.1629805295473946,
+          "reason": "ok",
+          "weight_or_exposure": -0.25
+        },
+        {
+          "component_id": "recession",
+          "component_type": "regime_prior",
+          "contribution": -0.02400949548369036,
+          "input_value": 0.09603798193476144,
+          "reason": "ok",
+          "weight_or_exposure": -0.25
+        }
+      ],
+      "top_supporting_components": [
+        {
+          "component_id": "policy_stance",
+          "component_type": "dimension_exposure",
+          "contribution": 0.3769340763918536,
+          "input_value": -0.47116759548981696,
+          "reason": "ok",
+          "weight_or_exposure": -0.8
+        },
+        {
+          "component_id": "monetary_liquidity",
+          "component_type": "dimension_exposure",
+          "contribution": 0.15567354641152129,
+          "input_value": 0.7783677320576063,
+          "reason": "ok",
+          "weight_or_exposure": 0.2
+        },
+        {
+          "component_id": "housing_activity",
+          "component_type": "dimension_exposure",
+          "contribution": 0.15004605798955264,
+          "input_value": 0.3334356844212281,
+          "reason": "ok",
+          "weight_or_exposure": 0.45
+        },
+        {
+          "component_id": "yield_curve",
+          "component_type": "dimension_exposure",
+          "contribution": 0.06491176048143912,
+          "input_value": -0.2163725349381304,
+          "reason": "ok",
+          "weight_or_exposure": -0.3
+        },
+        {
+          "component_id": "growth_momentum",
+          "component_type": "dimension_exposure",
+          "contribution": 0.036453325544000374,
+          "input_value": 0.3645332554400037,
           "reason": "ok",
           "weight_or_exposure": 0.1
         }
@@ -1975,7 +1975,7 @@
       ]
     }
   ],
-  "source_run_id": "2026-12-17T02:56:51.793543+00:00",
+  "source_run_id": "2026-12-18T01:51:33.947737+00:00",
   "status": "retired_no_skill",
   "status_note": "Hand-set exposures; tested 2026-11-20: no skill at 1 or 3 months under any sign (MRI_REVIEW_2026-11-20 section 7). Superseded by driver_exposures.json.",
   "subindustry_ranking": [
@@ -2064,8 +2064,8 @@
         {
           "component_id": "housing_activity",
           "component_type": "dimension_exposure",
-          "contribution": 0.42953387434250345,
-          "input_value": 0.5369173429281293,
+          "contribution": 0.2667485475369825,
+          "input_value": 0.3334356844212281,
           "reason": "ok",
           "weight_or_exposure": 0.8
         },
@@ -2078,7 +2078,7 @@
           "weight_or_exposure": 0.25
         }
       ],
-      "confidence_adjusted_score": 0.7987950950644884,
+      "confidence_adjusted_score": 0.6360097682589674,
       "exposure_source": "hand_set_v1",
       "label": "Homebuilders",
       "macro_confidence": 0.03308880081822607,
@@ -2087,9 +2087,9 @@
       "parent_sector_id": "consumer_discretionary",
       "proxy_ticker": "XHB",
       "rank": 1,
-      "raw_sector_score": 0.7987950950644884,
+      "raw_sector_score": 0.6360097682589674,
       "sector_id": "homebuilders",
-      "tilt_score": 0.7987950950644884,
+      "tilt_score": 0.6360097682589674,
       "top_opposing_components": [
         {
           "component_id": "credit_liquidity",
@@ -2134,20 +2134,20 @@
       ],
       "top_supporting_components": [
         {
-          "component_id": "housing_activity",
-          "component_type": "dimension_exposure",
-          "contribution": 0.42953387434250345,
-          "input_value": 0.5369173429281293,
-          "reason": "ok",
-          "weight_or_exposure": 0.8
-        },
-        {
           "component_id": "policy_stance",
           "component_type": "dimension_exposure",
           "contribution": 0.3769340763918536,
           "input_value": -0.47116759548981696,
           "reason": "ok",
           "weight_or_exposure": -0.8
+        },
+        {
+          "component_id": "housing_activity",
+          "component_type": "dimension_exposure",
+          "contribution": 0.2667485475369825,
+          "input_value": 0.3334356844212281,
+          "reason": "ok",
+          "weight_or_exposure": 0.8
         },
         {
           "component_id": "growth_momentum",
@@ -3884,8 +3884,8 @@
         {
           "component_id": "housing_activity",
           "component_type": "dimension_exposure",
-          "contribution": 0.42953387434250345,
-          "input_value": 0.5369173429281293,
+          "contribution": 0.2667485475369825,
+          "input_value": 0.3334356844212281,
           "reason": "ok",
           "weight_or_exposure": 0.8
         },
@@ -3898,7 +3898,7 @@
           "weight_or_exposure": 0.25
         }
       ],
-      "confidence_adjusted_score": 0.7987950950644884,
+      "confidence_adjusted_score": 0.6360097682589674,
       "exposure_source": "hand_set_v1",
       "label": "Homebuilders",
       "macro_confidence": 0.03308880081822607,
@@ -3907,9 +3907,9 @@
       "parent_sector_id": "consumer_discretionary",
       "proxy_ticker": "XHB",
       "rank": 1,
-      "raw_sector_score": 0.7987950950644884,
+      "raw_sector_score": 0.6360097682589674,
       "sector_id": "homebuilders",
-      "tilt_score": 0.7987950950644884,
+      "tilt_score": 0.6360097682589674,
       "top_opposing_components": [
         {
           "component_id": "credit_liquidity",
@@ -3954,20 +3954,20 @@
       ],
       "top_supporting_components": [
         {
-          "component_id": "housing_activity",
-          "component_type": "dimension_exposure",
-          "contribution": 0.42953387434250345,
-          "input_value": 0.5369173429281293,
-          "reason": "ok",
-          "weight_or_exposure": 0.8
-        },
-        {
           "component_id": "policy_stance",
           "component_type": "dimension_exposure",
           "contribution": 0.3769340763918536,
           "input_value": -0.47116759548981696,
           "reason": "ok",
           "weight_or_exposure": -0.8
+        },
+        {
+          "component_id": "housing_activity",
+          "component_type": "dimension_exposure",
+          "contribution": 0.2667485475369825,
+          "input_value": 0.3334356844212281,
+          "reason": "ok",
+          "weight_or_exposure": 0.8
         },
         {
           "component_id": "growth_momentum",
@@ -4180,186 +4180,6 @@
           "input_value": -0.2163725349381304,
           "reason": "ok",
           "weight_or_exposure": -0.3
-        }
-      ]
-    },
-    {
-      "components": [
-        {
-          "component_id": "goldilocks",
-          "component_type": "regime_prior",
-          "contribution": 0.02481902001407181,
-          "input_value": 0.2481902001407181,
-          "reason": "ok",
-          "weight_or_exposure": 0.1
-        },
-        {
-          "component_id": "reflation",
-          "component_type": "regime_prior",
-          "contribution": 0.08171002177613218,
-          "input_value": 0.2334572050746634,
-          "reason": "ok",
-          "weight_or_exposure": 0.35
-        },
-        {
-          "component_id": "stagflation",
-          "component_type": "regime_prior",
-          "contribution": 0.008149026477369729,
-          "input_value": 0.1629805295473946,
-          "reason": "ok",
-          "weight_or_exposure": 0.05
-        },
-        {
-          "component_id": "recession",
-          "component_type": "regime_prior",
-          "contribution": -0.01920759638695229,
-          "input_value": 0.09603798193476144,
-          "reason": "ok",
-          "weight_or_exposure": -0.2
-        },
-        {
-          "component_id": "tightening",
-          "component_type": "regime_prior",
-          "contribution": -0.012966704165123131,
-          "input_value": 0.2593340833024626,
-          "reason": "ok",
-          "weight_or_exposure": -0.05
-        },
-        {
-          "component_id": "growth_momentum",
-          "component_type": "dimension_exposure",
-          "contribution": 0.20049329049200204,
-          "input_value": 0.3645332554400037,
-          "reason": "ok",
-          "weight_or_exposure": 0.55
-        },
-        {
-          "component_id": "inflation_pressure",
-          "component_type": "dimension_exposure",
-          "contribution": 0.1348424263742936,
-          "input_value": 0.38526407535512464,
-          "reason": "ok",
-          "weight_or_exposure": 0.35
-        },
-        {
-          "component_id": "policy_stance",
-          "component_type": "dimension_exposure",
-          "contribution": 0.11779189887245424,
-          "input_value": -0.47116759548981696,
-          "reason": "ok",
-          "weight_or_exposure": -0.25
-        },
-        {
-          "component_id": "credit_liquidity",
-          "component_type": "dimension_exposure",
-          "contribution": -0.14342061496646535,
-          "input_value": 0.5736824598658614,
-          "reason": "ok",
-          "weight_or_exposure": -0.25
-        },
-        {
-          "component_id": "yield_curve",
-          "component_type": "dimension_exposure",
-          "contribution": -0.04327450698762608,
-          "input_value": -0.2163725349381304,
-          "reason": "ok",
-          "weight_or_exposure": 0.2
-        },
-        {
-          "component_id": "housing_activity",
-          "component_type": "dimension_exposure",
-          "contribution": 0.1610752028784388,
-          "input_value": 0.5369173429281293,
-          "reason": "ok",
-          "weight_or_exposure": 0.3
-        }
-      ],
-      "confidence_adjusted_score": 0.5100114643785956,
-      "exposure_source": "hand_set_v1",
-      "label": "Materials",
-      "macro_confidence": 0.03308880081822607,
-      "macro_raw_dominant_regime": "tightening",
-      "macro_reported_regime": "goldilocks",
-      "parent_sector_id": null,
-      "proxy_ticker": "XLB",
-      "rank": 1,
-      "raw_sector_score": 0.5100114643785956,
-      "sector_id": "materials",
-      "tilt_score": 0.5100114643785956,
-      "top_opposing_components": [
-        {
-          "component_id": "credit_liquidity",
-          "component_type": "dimension_exposure",
-          "contribution": -0.14342061496646535,
-          "input_value": 0.5736824598658614,
-          "reason": "ok",
-          "weight_or_exposure": -0.25
-        },
-        {
-          "component_id": "yield_curve",
-          "component_type": "dimension_exposure",
-          "contribution": -0.04327450698762608,
-          "input_value": -0.2163725349381304,
-          "reason": "ok",
-          "weight_or_exposure": 0.2
-        },
-        {
-          "component_id": "recession",
-          "component_type": "regime_prior",
-          "contribution": -0.01920759638695229,
-          "input_value": 0.09603798193476144,
-          "reason": "ok",
-          "weight_or_exposure": -0.2
-        },
-        {
-          "component_id": "tightening",
-          "component_type": "regime_prior",
-          "contribution": -0.012966704165123131,
-          "input_value": 0.2593340833024626,
-          "reason": "ok",
-          "weight_or_exposure": -0.05
-        }
-      ],
-      "top_supporting_components": [
-        {
-          "component_id": "growth_momentum",
-          "component_type": "dimension_exposure",
-          "contribution": 0.20049329049200204,
-          "input_value": 0.3645332554400037,
-          "reason": "ok",
-          "weight_or_exposure": 0.55
-        },
-        {
-          "component_id": "housing_activity",
-          "component_type": "dimension_exposure",
-          "contribution": 0.1610752028784388,
-          "input_value": 0.5369173429281293,
-          "reason": "ok",
-          "weight_or_exposure": 0.3
-        },
-        {
-          "component_id": "inflation_pressure",
-          "component_type": "dimension_exposure",
-          "contribution": 0.1348424263742936,
-          "input_value": 0.38526407535512464,
-          "reason": "ok",
-          "weight_or_exposure": 0.35
-        },
-        {
-          "component_id": "policy_stance",
-          "component_type": "dimension_exposure",
-          "contribution": 0.11779189887245424,
-          "input_value": -0.47116759548981696,
-          "reason": "ok",
-          "weight_or_exposure": -0.25
-        },
-        {
-          "component_id": "reflation",
-          "component_type": "regime_prior",
-          "contribution": 0.08171002177613218,
-          "input_value": 0.2334572050746634,
-          "reason": "ok",
-          "weight_or_exposure": 0.35
         }
       ]
     },
@@ -4722,6 +4542,186 @@
           "weight_or_exposure": 0.2
         }
       ]
+    },
+    {
+      "components": [
+        {
+          "component_id": "goldilocks",
+          "component_type": "regime_prior",
+          "contribution": 0.02481902001407181,
+          "input_value": 0.2481902001407181,
+          "reason": "ok",
+          "weight_or_exposure": 0.1
+        },
+        {
+          "component_id": "reflation",
+          "component_type": "regime_prior",
+          "contribution": 0.08171002177613218,
+          "input_value": 0.2334572050746634,
+          "reason": "ok",
+          "weight_or_exposure": 0.35
+        },
+        {
+          "component_id": "stagflation",
+          "component_type": "regime_prior",
+          "contribution": 0.008149026477369729,
+          "input_value": 0.1629805295473946,
+          "reason": "ok",
+          "weight_or_exposure": 0.05
+        },
+        {
+          "component_id": "recession",
+          "component_type": "regime_prior",
+          "contribution": -0.01920759638695229,
+          "input_value": 0.09603798193476144,
+          "reason": "ok",
+          "weight_or_exposure": -0.2
+        },
+        {
+          "component_id": "tightening",
+          "component_type": "regime_prior",
+          "contribution": -0.012966704165123131,
+          "input_value": 0.2593340833024626,
+          "reason": "ok",
+          "weight_or_exposure": -0.05
+        },
+        {
+          "component_id": "growth_momentum",
+          "component_type": "dimension_exposure",
+          "contribution": 0.20049329049200204,
+          "input_value": 0.3645332554400037,
+          "reason": "ok",
+          "weight_or_exposure": 0.55
+        },
+        {
+          "component_id": "inflation_pressure",
+          "component_type": "dimension_exposure",
+          "contribution": 0.1348424263742936,
+          "input_value": 0.38526407535512464,
+          "reason": "ok",
+          "weight_or_exposure": 0.35
+        },
+        {
+          "component_id": "policy_stance",
+          "component_type": "dimension_exposure",
+          "contribution": 0.11779189887245424,
+          "input_value": -0.47116759548981696,
+          "reason": "ok",
+          "weight_or_exposure": -0.25
+        },
+        {
+          "component_id": "credit_liquidity",
+          "component_type": "dimension_exposure",
+          "contribution": -0.14342061496646535,
+          "input_value": 0.5736824598658614,
+          "reason": "ok",
+          "weight_or_exposure": -0.25
+        },
+        {
+          "component_id": "yield_curve",
+          "component_type": "dimension_exposure",
+          "contribution": -0.04327450698762608,
+          "input_value": -0.2163725349381304,
+          "reason": "ok",
+          "weight_or_exposure": 0.2
+        },
+        {
+          "component_id": "housing_activity",
+          "component_type": "dimension_exposure",
+          "contribution": 0.10003070532636843,
+          "input_value": 0.3334356844212281,
+          "reason": "ok",
+          "weight_or_exposure": 0.3
+        }
+      ],
+      "confidence_adjusted_score": 0.44896696682652515,
+      "exposure_source": "hand_set_v1",
+      "label": "Materials",
+      "macro_confidence": 0.03308880081822607,
+      "macro_raw_dominant_regime": "tightening",
+      "macro_reported_regime": "goldilocks",
+      "parent_sector_id": null,
+      "proxy_ticker": "XLB",
+      "rank": 1,
+      "raw_sector_score": 0.44896696682652515,
+      "sector_id": "materials",
+      "tilt_score": 0.44896696682652515,
+      "top_opposing_components": [
+        {
+          "component_id": "credit_liquidity",
+          "component_type": "dimension_exposure",
+          "contribution": -0.14342061496646535,
+          "input_value": 0.5736824598658614,
+          "reason": "ok",
+          "weight_or_exposure": -0.25
+        },
+        {
+          "component_id": "yield_curve",
+          "component_type": "dimension_exposure",
+          "contribution": -0.04327450698762608,
+          "input_value": -0.2163725349381304,
+          "reason": "ok",
+          "weight_or_exposure": 0.2
+        },
+        {
+          "component_id": "recession",
+          "component_type": "regime_prior",
+          "contribution": -0.01920759638695229,
+          "input_value": 0.09603798193476144,
+          "reason": "ok",
+          "weight_or_exposure": -0.2
+        },
+        {
+          "component_id": "tightening",
+          "component_type": "regime_prior",
+          "contribution": -0.012966704165123131,
+          "input_value": 0.2593340833024626,
+          "reason": "ok",
+          "weight_or_exposure": -0.05
+        }
+      ],
+      "top_supporting_components": [
+        {
+          "component_id": "growth_momentum",
+          "component_type": "dimension_exposure",
+          "contribution": 0.20049329049200204,
+          "input_value": 0.3645332554400037,
+          "reason": "ok",
+          "weight_or_exposure": 0.55
+        },
+        {
+          "component_id": "inflation_pressure",
+          "component_type": "dimension_exposure",
+          "contribution": 0.1348424263742936,
+          "input_value": 0.38526407535512464,
+          "reason": "ok",
+          "weight_or_exposure": 0.35
+        },
+        {
+          "component_id": "policy_stance",
+          "component_type": "dimension_exposure",
+          "contribution": 0.11779189887245424,
+          "input_value": -0.47116759548981696,
+          "reason": "ok",
+          "weight_or_exposure": -0.25
+        },
+        {
+          "component_id": "housing_activity",
+          "component_type": "dimension_exposure",
+          "contribution": 0.10003070532636843,
+          "input_value": 0.3334356844212281,
+          "reason": "ok",
+          "weight_or_exposure": 0.3
+        },
+        {
+          "component_id": "reflation",
+          "component_type": "regime_prior",
+          "contribution": 0.08171002177613218,
+          "input_value": 0.2334572050746634,
+          "reason": "ok",
+          "weight_or_exposure": 0.35
+        }
+      ]
     }
   ],
   "valid": true,
@@ -4772,7 +4772,7 @@
       }
     },
     "t_method": "newey_west_bartlett_lag_h_minus_1",
-    "validated_run_id": "2026-12-17T02:56:51.793543+00:00"
+    "validated_run_id": "2026-12-18T01:51:33.947737+00:00"
   },
   "warnings": [
     "Macro confidence is low; sector ranking should be treated as a weak diagnostic signal."
