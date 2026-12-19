@@ -138,9 +138,12 @@ Step "driver exposures (write-driver-exposures)" {
 } -NonFatal
 
 # The daily read (WO_MN1): one cloud-model call that says why, from the news; quotes checked by code. Additive; exported below as an optional file.
-Step "daily read (write-daily-read)" {
-    & $Py -m macro_engine.cli write-daily-read
-} -NonFatal
+# MRI_DAILY_READ=off skips it (operator 2026-12-19: cloud reads paused); the last daily_read.json stays as it is.
+if ($env:MRI_DAILY_READ -ne "off") {
+    Step "daily read (write-daily-read)" {
+        & $Py -m macro_engine.cli write-daily-read
+    } -NonFatal
+} else { Write-Host "daily read skipped: MRI_DAILY_READ=off" }
 
 Step "anchor check" {
     & $Py -c @"
