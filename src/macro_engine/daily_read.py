@@ -445,7 +445,11 @@ def build_daily_read(db_path: str | Path, outputs_dir: str | Path = "outputs", n
     prompt = build_prompt(market, economy, exposures, previous, items)
     if ask is None:
         cwd = Path(tempfile.gettempdir()) / "mri_daily_read_agy"
-        ask = with_fallback(make_agy_ask(cwd), make_claude_ask(cwd))
+        if os.environ.get("MRI_DAILY_READ", "").strip().lower() == "sonnet":  # operator 2026-12-19: Sonnet is the main reader, Gemini reserved
+            ask = make_claude_ask(cwd)
+            ask.model = FALLBACK_MODEL
+        else:
+            ask = with_fallback(make_agy_ask(cwd), make_claude_ask(cwd))
     reply_text, detail = ask(prompt)
     read, good, rejected, why_not = None, [], 0, ""
     if reply_text is None:
