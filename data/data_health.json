@@ -1,6 +1,6 @@
 {
   "schema": "mri.dashboard_data_health.v1",
-  "generated_at": "2026-12-20T01:40:28.253993+00:00",
+  "generated_at": "2026-12-21T01:48:54.942207+00:00",
   "reading_date": "2026-12-01",
   "input_groups": [
     {
@@ -285,9 +285,9 @@
     }
   ],
   "daily": {
-    "run_date": "2026-12-20",
+    "run_date": "2026-12-21",
     "status": "success_with_warnings",
-    "warning_count": 11,
+    "warning_count": 12,
     "warnings": [
       {
         "warning": "stale_source:PAYEMS",
@@ -318,6 +318,10 @@
         "count": 1
       },
       {
+        "warning": "stale_source:DCOILWTICO",
+        "count": 1
+      },
+      {
         "warning": "invalid_dimension:housing_activity:2026-02:below_min_valid_features",
         "count": 1
       },
@@ -345,7 +349,7 @@
   },
   "sector_prices": {
     "last_price_date": "2026-12-18",
-    "age_days": 2,
+    "age_days": 3,
     "fresh": true,
     "fresh_within_days": 5,
     "market_observed": true,
