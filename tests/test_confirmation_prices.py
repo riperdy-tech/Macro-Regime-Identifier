@@ -104,7 +104,7 @@ def test_refresh_stores_closes_flags_stale_and_missing_and_continues_after_error
             "XLE": _payload("XLE", ["2026-10-13", "2026-10-14"], [90.0, 91.0]),           # lag 2, limit 2 -> fresh
             "KBE": _payload("KBE", ["2026-10-08"], [55.0]),                              # lag 6 > 2 -> stale
             "XLK": RuntimeError("yahoo down"),                                           # fetch error
-            "CRWV": _payload("CRWV", [], []),                                            # empty -> missing
+            "CRWV": _payload("CRWV", [], []),                                            # a named one the source has nothing for
         },
         calls,
     )
@@ -117,7 +117,7 @@ def test_refresh_stores_closes_flags_stale_and_missing_and_continues_after_error
     assert inst["XLE"]["status"] == "fresh" and inst["XLE"]["lag"] == 2
     assert inst["KBE"]["status"] == "stale" and inst["KBE"]["lag"] == 6
     assert inst["XLK"]["status"] == "missing" and "yahoo down" in inst["XLK"]["fetch"]["error"]
-    assert inst["CRWV"]["status"] == "missing"
+    assert inst["CRWV"]["status"] == "not_found_at_source"
     assert rep["ok"] is False and rep["fetch_errors"] == ["XLK"]
     assert rep["expected_session"] == "2026-10-16"
     # the error did not stop the rest (empty stores with no listing date also trigger a backfill call: 2 per name)
@@ -375,6 +375,16 @@ def test_named_ticker_the_source_does_not_know_is_marked_and_does_not_fail_the_r
     assert "404" in inst["fetch"]["error"]
     assert rep["not_found_at_source"] == ["GONE"] and rep["fetch_errors"] == [] and rep["not_fresh"] == []
     assert rep["ok"] is True
+
+
+def test_named_ticker_the_source_answers_for_with_nothing_is_marked_and_a_base_one_stays_a_failure(tmp_path):
+    empty = lambda sym: _payload(sym, [], [], last_trade=None)  # noqa: E731
+    rep = _ended_run(tmp_path, {"GONE": empty("GONE")})
+    assert rep["instruments"]["GONE"]["status"] == "not_found_at_source" and rep["not_found_at_source"] == ["GONE"]
+    assert rep["not_fresh"] == [] and rep["ok"] is True
+    (tmp_path / "b").mkdir()
+    rep = _ended_run(tmp_path / "b", {"KBE": empty("KBE")}, named=())
+    assert rep["instruments"]["KBE"]["status"] == "missing" and rep["ok"] is False
 
 
 def test_named_ticker_with_another_http_error_stays_a_failure(tmp_path):

@@ -349,8 +349,12 @@ def refresh_confirmation_prices(
     # removed, or the entity resolver named a symbol Yahoo never had). Retrying tomorrow gives the same answer, so
     # it is recorded on the instrument and listed, and it is not a failed refresh. Any other fetch error (a timeout,
     # a 429, a 5xx) stays a failure, and so does a 404 on a base instrument or sector ETF.
-    unknown = [sym for sym, out in outcomes.items()
-               if sym not in core and out.get("error") and out.get("http_status") == 404]
+    # So is a named ticker the source answers for with no bar and no last trade, and of which the store holds nothing
+    # (a symbol the company has given up: BK from 2026-12-18): the source has nothing to give.
+    unknown = [sym for sym, out in outcomes.items() if sym not in core and (
+        (out.get("error") and out.get("http_status") == 404)
+        or (not out.get("error") and out.get("rows_fetched") == 0 and not out.get("source_last_trade")
+            and report["instruments"][sym]["status"] == "missing"))]
     for sym in unknown:
         report["instruments"][sym]["status"] = "not_found_at_source"
     report["ended_at_source"] = ended
