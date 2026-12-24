@@ -1,6 +1,6 @@
 # LLM Confidence Calibration
 
-Ledger rows: 11434  |  Directional calls: 7902
+Ledger rows: 11549  |  Directional calls: 7989
 
 Diagnostic instrumentation only. No recalibration applied. Buckets are unreliable until directional calls are plentiful (target >= 200).
 
@@ -8,16 +8,16 @@ Diagnostic instrumentation only. No recalibration applied. Buckets are unreliabl
 
 | Confidence Bucket | N | Hit Rate | Avg Signed Rel Return | Avg Raw Rel Return |
 | --- | --- | --- | --- | --- |
-| 0.0-0.3 | 326 | 0.5767 | 0.0100 | 0.0214 |
-| 0.3-0.6 | 2601 | 0.4233 | -0.0106 | 0.0219 |
-| 0.6-0.8 | 1196 | 0.4548 | -0.0055 | 0.0110 |
-| 0.8-1.0 | 175 | 0.4686 | -0.0054 | -0.0047 |
+| 0.0-0.3 | 328 | 0.5732 | 0.0098 | 0.0212 |
+| 0.3-0.6 | 2633 | 0.4231 | -0.0106 | 0.0217 |
+| 0.6-0.8 | 1218 | 0.4573 | -0.0054 | 0.0108 |
+| 0.8-1.0 | 179 | 0.4693 | -0.0052 | -0.0044 |
 
 ## Horizon 3m
 
 | Confidence Bucket | N | Hit Rate | Avg Signed Rel Return | Avg Raw Rel Return |
 | --- | --- | --- | --- | --- |
-| 0.0-0.3 | 69 | 0.4638 | 0.0001 | 0.0055 |
-| 0.3-0.6 | 468 | 0.4808 | -0.0042 | 0.0136 |
-| 0.6-0.8 | 250 | 0.4680 | -0.0094 | 0.0140 |
-| 0.8-1.0 | 39 | 0.6667 | 0.0097 | 0.0130 |
+| 0.0-0.3 | 70 | 0.4714 | 0.0017 | 0.0070 |
+| 0.3-0.6 | 501 | 0.4731 | -0.0066 | 0.0163 |
+| 0.6-0.8 | 255 | 0.4784 | -0.0079 | 0.0143 |
+| 0.8-1.0 | 41 | 0.6585 | 0.0075 | 0.0106 |
