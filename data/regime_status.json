@@ -3,8 +3,8 @@
     "available": true,
     "cost_of_capital": {
       "anchor_id": "cost_of_capital",
-      "asof": "2026-12-23",
-      "built_at": "2026-12-23T03:17:48.642747+00:00",
+      "asof": "2026-12-24",
+      "built_at": "2026-12-24T03:23:36.476333+00:00",
       "degraded": true,
       "equity_aggregate": null,
       "erp_basis": "unavailable",
@@ -16,7 +16,7 @@
       "implied_erp": null,
       "inflation": {
         "cpi_yoy": 0.0373,
-        "pce_yoy": 0.0384
+        "pce_yoy": 0.0375
       },
       "loading_adjustment": {
         "method": "blume",
@@ -26,7 +26,7 @@
       "loading_source": "beta_vs_SPY_5y",
       "market_implied_coe": null,
       "market_implied_erp": null,
-      "oldest_leg_age_days": 83,
+      "oldest_leg_age_days": 53,
       "provenance": {
         "degradation_reasons": [
           "erp: implied method configured but no equity aggregate is available at 'data/anchors/equity_aggregate.json'; MRI holds no equity data by design",
@@ -34,10 +34,10 @@
         ],
         "input_dates": {
           "CPIAUCSL": "2026-11-01",
-          "DFII10": "2026-12-21",
-          "DGS10": "2026-12-21",
-          "PCEPI": "2026-10-01",
-          "T10YIE": "2026-12-22",
+          "DFII10": "2026-12-22",
+          "DGS10": "2026-12-22",
+          "PCEPI": "2026-11-01",
+          "T10YIE": "2026-12-23",
           "THREEFYTP10": "2026-12-18",
           "sector_proxy_prices": "2026-12-21"
         },
@@ -48,47 +48,47 @@
         "scoring_mode": "point_in_time"
       },
       "risk_free": {
-        "breakeven_10y": 0.0216,
+        "breakeven_10y": 0.0217,
         "nominal_10y": 0.0502,
-        "real_10y": 0.0287,
+        "real_10y": 0.0286,
         "term_premium": 0.008779
       },
       "sector_loadings": {
-        "banks": 0.969,
-        "biotech": 1.127,
+        "banks": 0.97,
+        "biotech": 1.131,
         "communication_services": 0.979,
         "consumer_discretionary": 1.195,
-        "consumer_staples": 0.334,
-        "energy": 0.527,
+        "consumer_staples": 0.333,
+        "energy": 0.526,
         "financials": 0.818,
         "health_care": 0.516,
         "homebuilders": 1.088,
         "industrials": 0.866,
         "information_technology": 1.41,
-        "materials": 0.835,
-        "oil_gas_ep": 0.752,
-        "real_estate": 0.666,
+        "materials": 0.834,
+        "oil_gas_ep": 0.749,
+        "real_estate": 0.665,
         "semiconductors": 1.811,
-        "software": 1.297,
+        "software": 1.298,
         "utilities": 0.423
       },
       "sector_loadings_adjusted": {
-        "banks": 0.979,
-        "biotech": 1.085,
+        "banks": 0.98,
+        "biotech": 1.088,
         "communication_services": 0.986,
         "consumer_discretionary": 1.131,
-        "consumer_staples": 0.554,
-        "energy": 0.683,
+        "consumer_staples": 0.553,
+        "energy": 0.682,
         "financials": 0.878,
         "health_care": 0.676,
         "homebuilders": 1.059,
         "industrials": 0.91,
         "information_technology": 1.275,
         "materials": 0.889,
-        "oil_gas_ep": 0.834,
+        "oil_gas_ep": 0.832,
         "real_estate": 0.776,
         "semiconductors": 1.543,
-        "software": 1.199,
+        "software": 1.2,
         "utilities": 0.613
       },
       "source_files": [
@@ -104,8 +104,8 @@
     "level_cost_of_equity_source": "risk_free_10y_only_not_a_cost_of_equity",
     "long_run_growth": {
       "anchor_id": "long_run_growth",
-      "asof": "2026-12-23",
-      "built_at": "2026-12-23T03:17:48.642747+00:00",
+      "asof": "2026-12-24",
+      "built_at": "2026-12-24T03:23:36.476333+00:00",
       "clamp": {
         "ceiling": 0.05,
         "floor": 0.0,
@@ -139,18 +139,18 @@
       "inflation_expectation_spot": 0.0216,
       "leg_ages": {
         "inflation_expectation": {
-          "age_days": 23,
+          "age_days": 24,
           "observed": "2026-11-30",
           "series": "T5YIFR"
         },
         "real_potential": {
-          "age_days": 83,
+          "age_days": 84,
           "observed": "2026-10-01",
           "series": "GDPPOT"
         }
       },
       "nominal_gdp_trend": 0.0448,
-      "oldest_leg_age_days": 83,
+      "oldest_leg_age_days": 84,
       "provenance": {
         "degradation_reasons": [],
         "input_dates": {
@@ -198,7 +198,7 @@
     },
     "sector_multiple_bands": {
       "anchor_id": "sector_multiple_bands",
-      "asof": "2026-12-23",
+      "asof": "2026-12-24",
       "bands": [
         {
           "arithmetic_check": {
@@ -575,7 +575,7 @@
           "sector_id": "utilities"
         }
       ],
-      "built_at": "2026-12-23T03:17:48.642747+00:00",
+      "built_at": "2026-12-24T03:23:36.476333+00:00",
       "degraded": true,
       "panel_measure": "pe_ttm",
       "panel_measure_definition": "price divided by net income per diluted share of the most recently PUBLISHED fiscal year. Trailing, not forward. Fiscal years are treated as first usable 15 months after the year label (March of N+1 for FY(N)), which can only make the figure staler, never earlier.",
@@ -595,7 +595,7 @@
           "The market-observed band requires a valuation panel (date, sector, forward multiple). MRI's local sector ETF file is price-only by construction, so no multiple can be derived from it; see docs/ANCHOR_METHODOLOGY.md \u00a75."
         ],
         "regime_leg": {
-          "age_days": 22,
+          "age_days": 23,
           "date": "2026-12-01",
           "regime_or_state": {
             "credit": "loose",
@@ -614,9 +614,9 @@
     },
     "terminal_g_suggestion": 0.0375
   },
-  "computed_at": "2026-12-23T03:18:07.905215+00:00",
-  "confidence": 0.03308880081822607,
-  "current_regime_age_days": 22,
+  "computed_at": "2026-12-24T03:23:56.738230+00:00",
+  "confidence": 0.03319670063051727,
+  "current_regime_age_days": 23,
   "current_regime_date": "2026-12-01",
   "current_regime_future_dated": false,
   "current_regime_stale": false,
@@ -624,59 +624,59 @@
   "dominant_regime": "goldilocks",
   "feature_freshness": {
     "gap_days": 0,
-    "max_feature_date": "2026-12-22",
-    "max_raw_observation_date": "2026-12-22",
+    "max_feature_date": "2026-12-23",
+    "max_raw_observation_date": "2026-12-23",
     "stale": false
   },
   "monitor_ready": true,
   "raw_dominant_regime": "tightening",
-  "raw_regime_probability": 0.2593340833024626,
+  "raw_regime_probability": 0.2604819093009286,
   "readiness_label": "validation_candidate",
-  "regime_probability": 0.2481902001407181,
-  "secular_theme_computed_at": "2026-12-23T03:18:01.980380+00:00",
+  "regime_probability": 0.24580790481546536,
+  "secular_theme_computed_at": "2026-12-24T03:23:50.547340+00:00",
   "secular_theme_scores": {
     "ai_compute": {
-      "avg_confidence": 0.6632065217391304,
-      "avg_severity": 0.4423097826086957,
-      "item_count": 736,
+      "avg_confidence": 0.6628205128205128,
+      "avg_severity": 0.4422672064777328,
+      "item_count": 741,
       "label": "AI Compute Infrastructure",
       "mock_contribution_ratio": 0.0,
       "monthly_scores": [
         {
-          "avg_confidence": 0.646078431372549,
+          "avg_confidence": 0.6460784313725491,
           "item_count": 51,
           "period_start": "2026-07-01",
-          "score": 0.5262536827461586
+          "score": 0.514234032020642
         },
         {
-          "avg_confidence": 0.5835820895522387,
+          "avg_confidence": 0.5835820895522388,
           "item_count": 67,
           "period_start": "2026-08-01",
-          "score": 0.9539012451227283
+          "score": 0.9321141105735132
         },
         {
-          "avg_confidence": 0.6097478991596639,
+          "avg_confidence": 0.6097478991596637,
           "item_count": 119,
           "period_start": "2026-09-01",
-          "score": 3.5099751977725804
+          "score": 3.464067300809072
         },
         {
-          "avg_confidence": 0.6709411764705883,
+          "avg_confidence": 0.6709411764705882,
           "item_count": 170,
           "period_start": "2026-10-01",
-          "score": 5.79667739287202
+          "score": 5.732801192939592
         },
         {
           "avg_confidence": 0.7007456140350876,
           "item_count": 228,
           "period_start": "2026-11-01",
-          "score": 13.059957207632218
+          "score": 12.967227656854288
         },
         {
-          "avg_confidence": 0.6899009900990098,
-          "item_count": 101,
+          "avg_confidence": 0.6859433962264152,
+          "item_count": 106,
           "period_start": "2026-12-01",
-          "score": 9.818366941283614
+          "score": 10.054088854846553
         }
       ],
       "quarterly_scores": [
@@ -684,17 +684,17 @@
           "avg_confidence": 0.610168776371308,
           "item_count": 237,
           "period_start": "2026-07-01",
-          "score": 4.990130125641467
+          "score": 4.9104154434032266
         },
         {
-          "avg_confidence": 0.6883967935871743,
-          "item_count": 499,
+          "avg_confidence": 0.687579365079365,
+          "item_count": 504,
           "period_start": "2026-10-01",
-          "score": 28.675001541787854
+          "score": 28.754117704640436
         }
       ],
-      "raw_score": 325.54,
-      "score": 33.66513166742932,
+      "raw_score": 327.72,
+      "score": 33.66453314804366,
       "source_mix": {
         "CNBC": 16,
         "bbc_world": 33,
@@ -704,13 +704,13 @@
         "cnbc_health": 9,
         "cnbc_markets": 85,
         "cnbc_retail": 3,
-        "cnbc_tech": 373,
+        "cnbc_tech": 377,
         "eia_energy": 1,
         "federal_reserve_speeches": 6,
         "housingwire": 8,
         "marketwatch": 24,
         "nasdaq_markets": 24,
-        "oilprice": 41,
+        "oilprice": 42,
         "scmp": 35,
         "stlouis_fed_blog": 1,
         "utility_dive": 17,
@@ -718,13 +718,21 @@
       },
       "theme_id": "ai_compute",
       "top_news_ids": [
+        "news_03a8fde1e4c05674",
         "news_0b32ce05e0709563",
-        "news_18138fb389dc79c3",
         "news_22d575847f5feaff",
         "news_37fadc18463496df",
         "news_3b57be10e85f85eb"
       ],
       "top_news_items": [
+        {
+          "confidence": 0.78,
+          "news_id": "news_03a8fde1e4c05674",
+          "score_component": 0.35,
+          "source": "cnbc_tech",
+          "source_url": "https://www.cnbc.com/2026/12/23/trump-ai-chip-exports-china-trade-war.html",
+          "title": "Trump reportedly warns AI chip export curbs risk \u2018large-scale market-action term war\u2019"
+        },
         {
           "confidence": 0.86,
           "news_id": "news_0b32ce05e0709563",
@@ -732,14 +740,6 @@
           "source": "bbc_world",
           "source_url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
           "title": "China and EU criticise US move to restrict AI chip exports"
-        },
-        {
-          "confidence": 0.75,
-          "news_id": "news_18138fb389dc79c3",
-          "score_component": 0.35,
-          "source": "cnbc_tech",
-          "source_url": "https://www.cnbc.com/2026/12/09/us-china-tech-industrial-policy.html",
-          "title": "Jensen Huang spotlight hides bigger shift in U.S.-China tech race"
         },
         {
           "confidence": 0.8,
@@ -766,7 +766,7 @@
           "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns"
         }
       ],
-      "trend_30d": 4.53597646593969
+      "trend_30d": 2.9600342324754223
     },
     "cloud_software": {
       "avg_confidence": 0.6748571428571428,
@@ -779,31 +779,31 @@
           "avg_confidence": 0.4,
           "item_count": 1,
           "period_start": "2026-07-01",
-          "score": 0.002679433656340733
+          "score": 0.002618235307051567
         },
         {
           "avg_confidence": 0.6599999999999999,
           "item_count": 5,
           "period_start": "2026-08-01",
-          "score": 0.07667178675760544
+          "score": 0.07492060072785894
         },
         {
           "avg_confidence": 0.7355555555555555,
           "item_count": 9,
           "period_start": "2026-10-01",
-          "score": 0.5015848763527044
+          "score": 0.49012866194390386
         },
         {
           "avg_confidence": 0.6583333333333333,
           "item_count": 12,
           "period_start": "2026-11-01",
-          "score": 0.8346074738865639
+          "score": 0.8155450128379805
         },
         {
           "avg_confidence": 0.6749999999999999,
           "item_count": 8,
           "period_start": "2026-12-01",
-          "score": 1.131308642927912
+          "score": 1.105469517812828
         }
       ],
       "quarterly_scores": [
@@ -811,17 +811,17 @@
           "avg_confidence": 0.6166666666666666,
           "item_count": 6,
           "period_start": "2026-07-01",
-          "score": 0.07935122041394617
+          "score": 0.0775388360349105
         },
         {
-          "avg_confidence": 0.686896551724138,
+          "avg_confidence": 0.6868965517241379,
           "item_count": 29,
           "period_start": "2026-10-01",
-          "score": 2.4675009931671803
+          "score": 2.411143192594712
         }
       ],
       "raw_score": 9.9,
-      "score": 2.5468522135811265,
+      "score": 2.488682028629623,
       "source_mix": {
         "bbc_world": 3,
         "cnbc_finance": 1,
@@ -842,7 +842,7 @@
         {
           "confidence": 0.8,
           "news_id": "news_bf66284bc2fcdffa",
-          "score_component": 0.2267857889810772,
+          "score_component": 0.22160599440208495,
           "source": "cnbc_markets",
           "source_url": "https://www.cnbc.com/2026/12/02/salesforce-crm-q3-earnings-report-2027.html",
           "title": "Salesforce stock sinks 10% on weak earnings and revenue forecast"
@@ -850,7 +850,7 @@
         {
           "confidence": 0.65,
           "news_id": "news_570b5d895a062de1",
-          "score_component": 0.15838921728946595,
+          "score_component": 0.15477160256689945,
           "source": "bbc_world",
           "source_url": "https://www.bbc.co.uk/news/articles/cmlyd4k9gk25o?at_medium=RSS&at_campaign=rss",
           "title": "India's biggest airline cancels more than 200 flights after Microsoft outage"
@@ -858,7 +858,7 @@
         {
           "confidence": 0.85,
           "news_id": "news_b2849c3ce9819cf7",
-          "score_component": 0.1517952255944591,
+          "score_component": 0.14832821785035089,
           "source": "cnbc_tech",
           "source_url": "https://www.cnbc.com/2026/11/12/microsoft-outage-outlook-aws-google.html",
           "title": "Widespread Microsoft outage takes down Outlook and other 365 services"
@@ -866,7 +866,7 @@
         {
           "confidence": 0.7,
           "news_id": "news_bbc68e9d9533ab9b",
-          "score_component": 0.14886675316639975,
+          "score_component": 0.14546663182498784,
           "source": "marketwatch",
           "source_url": "https://www.marketwatch.com/story/salesforces-stock-could-trail-its-rivals-as-ai-worries-turn-into-financial-reality-analyst-warns-f7a1cb55?mod=mw_rss_topstories",
           "title": "Salesforce\u2019s stock could trail its rivals as AI worries turn into financial reality, analyst warns"
@@ -874,18 +874,18 @@
         {
           "confidence": 0.6,
           "news_id": "news_e9f2f5a801916f4a",
-          "score_component": 0.14657399526513687,
+          "score_component": 0.14322624058656247,
           "source": "cnbc_tech",
           "source_url": "https://www.cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html",
           "title": "SAP looks to catch up in AI with Pigment deal. Source puts price at $3 billion"
         }
       ],
-      "trend_30d": 0.41371991505355754
+      "trend_30d": 0.4042705391343534
     },
     "cybersecurity": {
-      "avg_confidence": 0.6696999999999999,
-      "avg_severity": 0.37220000000000014,
-      "item_count": 100,
+      "avg_confidence": 0.6695049504950494,
+      "avg_severity": 0.3734653465346534,
+      "item_count": 101,
       "label": "Cybersecurity",
       "mock_contribution_ratio": 0.0,
       "monthly_scores": [
@@ -893,55 +893,55 @@
           "avg_confidence": 0.8,
           "item_count": 1,
           "period_start": "2026-07-01",
-          "score": 0.016452374695419394
+          "score": 0.01607660193804439
         },
         {
           "avg_confidence": 0.6625,
           "item_count": 8,
           "period_start": "2026-08-01",
-          "score": 0.12638524937758777
+          "score": 0.12349860629235795
         },
         {
           "avg_confidence": 0.628125,
           "item_count": 16,
           "period_start": "2026-09-01",
-          "score": 0.4495243952706961
+          "score": 0.4392572438931369
         },
         {
           "avg_confidence": 0.6535714285714286,
           "item_count": 14,
           "period_start": "2026-10-01",
-          "score": 0.6450772907286749
+          "score": 0.630343705046081
         },
         {
           "avg_confidence": 0.6935714285714285,
           "item_count": 28,
           "period_start": "2026-11-01",
-          "score": 3.0085105666235057
+          "score": 2.9397960903159204
         },
         {
-          "avg_confidence": 0.6742424242424242,
-          "item_count": 33,
+          "avg_confidence": 0.6735294117647058,
+          "item_count": 34,
           "period_start": "2026-12-01",
-          "score": 4.4949326980516675
+          "score": 4.78578838803949
         }
       ],
       "quarterly_scores": [
         {
-          "avg_confidence": 0.6460000000000001,
+          "avg_confidence": 0.6459999999999999,
           "item_count": 25,
           "period_start": "2026-07-01",
-          "score": 0.5923620193437032
+          "score": 0.5788324521235393
         },
         {
-          "avg_confidence": 0.6775999999999999,
-          "item_count": 75,
+          "avg_confidence": 0.6772368421052632,
+          "item_count": 76,
           "period_start": "2026-10-01",
-          "score": 8.148520555403849
+          "score": 8.355928183401492
         }
       ],
-      "raw_score": 37.22000000000001,
-      "score": 8.740882574747552,
+      "raw_score": 37.71999999999999,
+      "score": 8.93476063552503,
       "source_mix": {
         "CNBC": 1,
         "banking_dive": 3,
@@ -956,7 +956,7 @@
         "housingwire": 2,
         "marketwatch": 2,
         "oilprice": 1,
-        "scmp": 15,
+        "scmp": 16,
         "utility_dive": 1
       },
       "theme_id": "cybersecurity",
@@ -965,7 +965,7 @@
         "news_2db7ad9589badd14",
         "news_41cbedef6e4ef086",
         "news_5685dc6d4f0657aa",
-        "news_96a6228ef9af8ed6"
+        "news_31cb5d960a6dea25"
       ],
       "top_news_items": [
         {
@@ -995,26 +995,26 @@
         {
           "confidence": 0.75,
           "news_id": "news_5685dc6d4f0657aa",
-          "score_component": 0.3498873718263028,
+          "score_component": 0.3418959332093313,
           "source": "scmp",
           "source_url": "https://www.scmp.com/business/banking-finance/article/3378713/financial-sector-maps-out-2027-risks-ai-hacking-dominates-concerns",
           "title": "As financial sector maps out 2027 risks, AI hacking dominates concerns"
         },
         {
-          "confidence": 0.8,
-          "news_id": "news_96a6228ef9af8ed6",
-          "score_component": 0.32490095854249423,
-          "source": "cnbc_tech",
-          "source_url": "https://www.cnbc.com/2026/12/14/microsoft-ai-safety-public-trust.html",
-          "title": "Microsoft president warns lack of public trust could hold back AI innovation"
+          "confidence": 0.65,
+          "news_id": "news_31cb5d960a6dea25",
+          "score_component": 0.325,
+          "source": "scmp",
+          "source_url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3379168/savings-are-safe-ai-now-hong-kong-banks-race-stay-ahead",
+          "title": "Are your savings safe and can Hong Kong banks stay ahead of AI cyberattacks?"
         }
       ],
-      "trend_30d": 4.3737228625013405
+      "trend_30d": 4.082928044846071
     },
     "energy_transition": {
-      "avg_confidence": 0.6015537848605578,
-      "avg_severity": 0.35685258964143424,
-      "item_count": 251,
+      "avg_confidence": 0.6013492063492064,
+      "avg_severity": 0.356547619047619,
+      "item_count": 252,
       "label": "Energy Transition & Clean Tech",
       "mock_contribution_ratio": 0.0,
       "monthly_scores": [
@@ -1022,55 +1022,55 @@
           "avg_confidence": 0.6071428571428571,
           "item_count": 14,
           "period_start": "2026-07-01",
-          "score": 0.12666202730008402
+          "score": 0.12376906259836769
         },
         {
           "avg_confidence": 0.5476190476190476,
           "item_count": 21,
           "period_start": "2026-08-01",
-          "score": 0.2729109875158953
+          "score": 0.2666776919463911
         },
         {
-          "avg_confidence": 0.5562068965517241,
+          "avg_confidence": 0.5562068965517242,
           "item_count": 29,
           "period_start": "2026-09-01",
-          "score": 0.7469276710499492
+          "score": 0.7298678194658329
         },
         {
-          "avg_confidence": 0.5941176470588236,
+          "avg_confidence": 0.5941176470588235,
           "item_count": 51,
           "period_start": "2026-10-01",
-          "score": 2.1342781861606905
+          "score": 2.1197912523673113
         },
         {
           "avg_confidence": 0.6353658536585366,
           "item_count": 82,
           "period_start": "2026-11-01",
-          "score": 3.7770098134175947
+          "score": 3.7592628847522356
         },
         {
-          "avg_confidence": 0.6011111111111112,
-          "item_count": 54,
+          "avg_confidence": 0.6001818181818183,
+          "item_count": 55,
           "period_start": "2026-12-01",
-          "score": 3.847159525352254
+          "score": 3.9782930101908534
         }
       ],
       "quarterly_scores": [
         {
-          "avg_confidence": 0.5645312499999999,
+          "avg_confidence": 0.56453125,
           "item_count": 64,
           "period_start": "2026-07-01",
-          "score": 1.1465006858659283
+          "score": 1.120314574010592
         },
         {
-          "avg_confidence": 0.6142245989304812,
-          "item_count": 187,
+          "avg_confidence": 0.6138829787234042,
+          "item_count": 188,
           "period_start": "2026-10-01",
-          "score": 9.758447524930538
+          "score": 9.8573471473104
         }
       ],
-      "raw_score": 89.57,
-      "score": 10.90494821079647,
+      "raw_score": 89.85,
+      "score": 10.977661721320992,
       "source_mix": {
         "CNBC": 1,
         "banking_dive": 1,
@@ -1078,6 +1078,7 @@
         "cnbc_business": 3,
         "cnbc_energy": 4,
         "cnbc_markets": 3,
+        "cnbc_retail": 1,
         "cnbc_tech": 4,
         "eia_energy": 8,
         "nasdaq_markets": 1,
@@ -1114,7 +1115,7 @@
         {
           "confidence": 0.65,
           "news_id": "news_bbe5156bc5302100",
-          "score_component": 0.3493346887152429,
+          "score_component": 0.34135587339797396,
           "source": "utility_dive",
           "source_url": "https://www.utilitydive.com/news/us-could-face-shortfall-of-critical-grid-equipment-by-2030-johns-hopkins-r/886594/",
           "title": "US could face shortfall of grid equipment by 2030: Johns Hopkins report"
@@ -1122,7 +1123,7 @@
         {
           "confidence": 0.8,
           "news_id": "news_8200d92c30f2a88e",
-          "score_component": 0.34822022531844965,
+          "score_component": 0.3402668643803423,
           "source": "oilprice",
           "source_url": "https://oilprice.com/Latest-Energy-News/World-News/Britain-Reverses-Course-on-Carbon-Capture-Redirects-26-Billion-to-Housing.html",
           "title": "Britain Reverses Course on Carbon Capture, Redirects $26 Billion to Housing"
@@ -1130,16 +1131,16 @@
         {
           "confidence": 0.7,
           "news_id": "news_5b15eaa096e9f124",
-          "score_component": 0.3200265900149733,
+          "score_component": 0.3127171725971507,
           "source": "oilprice",
           "source_url": "https://oilprice.com/Energy/Crude-Oil/Chinas-Oil-Demand-Has-Peaked-but-Its-Crude-Imports-Havent.html",
           "title": "China\u2019s Oil Demand Has Peaked, but Its Crude Imports Haven\u2019t"
         }
       ],
-      "trend_30d": 4.4579762445252165
+      "trend_30d": 3.801971106895526
     },
     "glp1_metabolic": {
-      "avg_confidence": 0.7435714285714287,
+      "avg_confidence": 0.7435714285714285,
       "avg_severity": 0.3261904761904762,
       "item_count": 42,
       "label": "GLP-1 / Metabolic Health",
@@ -1149,37 +1150,37 @@
           "avg_confidence": 0.55,
           "item_count": 2,
           "period_start": "2026-07-01",
-          "score": 0.008657142430120147
+          "score": 0.008459413023746976
         },
         {
           "avg_confidence": 0.6,
           "item_count": 1,
           "period_start": "2026-08-01",
-          "score": 0.012760007414262834
+          "score": 0.012468568442141816
         },
         {
-          "avg_confidence": 0.715,
+          "avg_confidence": 0.7150000000000001,
           "item_count": 10,
           "period_start": "2026-09-01",
-          "score": 0.3570814464230675
+          "score": 0.3489256949152195
         },
         {
-          "avg_confidence": 0.7144444444444444,
+          "avg_confidence": 0.7144444444444445,
           "item_count": 9,
           "period_start": "2026-10-01",
-          "score": 0.4989869541853658
+          "score": 0.48759007640087254
         },
         {
-          "avg_confidence": 0.809090909090909,
+          "avg_confidence": 0.8090909090909091,
           "item_count": 11,
           "period_start": "2026-11-01",
-          "score": 1.0073745361671869
+          "score": 0.9843660699625915
         },
         {
           "avg_confidence": 0.7833333333333334,
           "item_count": 9,
           "period_start": "2026-12-01",
-          "score": 1.8581499061196443
+          "score": 1.8157097036099685
         }
       ],
       "quarterly_scores": [
@@ -1187,17 +1188,17 @@
           "avg_confidence": 0.6807692307692308,
           "item_count": 13,
           "period_start": "2026-07-01",
-          "score": 0.3784985962674505
+          "score": 0.36985367638110833
         },
         {
-          "avg_confidence": 0.7717241379310343,
+          "avg_confidence": 0.7717241379310344,
           "item_count": 29,
           "period_start": "2026-10-01",
-          "score": 3.3645113964721967
+          "score": 3.2876658499734326
         }
       ],
-      "raw_score": 13.7,
-      "score": 3.7430099927396476,
+      "raw_score": 13.700000000000001,
+      "score": 3.657519526354541,
       "source_mix": {
         "CNBC": 1,
         "cnbc_business": 5,
@@ -1220,7 +1221,7 @@
         {
           "confidence": 0.9,
           "news_id": "news_04eb31cfbb743f50",
-          "score_component": 0.3420234377920246,
+          "score_component": 0.33421161167662705,
           "source": "cnbc_business",
           "source_url": "https://www.cnbc.com/2026/12/07/eli-lilly-retatrutide-zepbound-trial.html",
           "title": "Eli Lilly's next-generation obesity drug is first to beat Zepbound on weight loss in a direct late-stage trial"
@@ -1228,7 +1229,7 @@
         {
           "confidence": 0.85,
           "news_id": "news_91530d917bc3af83",
-          "score_component": 0.3329855904607675,
+          "score_component": 0.3253801890637023,
           "source": "cnbc_health",
           "source_url": "https://www.cnbc.com/2026/12/17/fda-approves-novos-next-generation-obesity-injection-glemway.html",
           "title": "FDA approves Novo's next-generation obesity injection, Glemway"
@@ -1236,7 +1237,7 @@
         {
           "confidence": 0.84,
           "news_id": "news_25b5533a3b618aab",
-          "score_component": 0.31830047896718355,
+          "score_component": 0.31103048598017846,
           "source": "cnbc_health",
           "source_url": "https://www.cnbc.com/2026/12/11/fda-approves-foundayo-for-type-2-diabetes.html",
           "title": "FDA approves Eli Lilly's Foundayo pill for Type 2 diabetes, expanding use beyond obesity"
@@ -1244,7 +1245,7 @@
         {
           "confidence": 0.9,
           "news_id": "news_a080b7e87fa0ed60",
-          "score_component": 0.27983735819347466,
+          "score_component": 0.2734458640990585,
           "source": "cnbc_health",
           "source_url": "https://www.cnbc.com/2026/12/07/eli-lilly-retatrutide-zepbound-trial.html",
           "title": "Eli Lilly's next-generation obesity drug is first to beat Zepbound on weight loss in a direct late-stage trial"
@@ -1252,18 +1253,18 @@
         {
           "confidence": 0.65,
           "news_id": "news_b35704e4d2b229c4",
-          "score_component": 0.16588009638541687,
+          "score_component": 0.16209138974784362,
           "source": "cnbc_health",
           "source_url": "https://www.cnbc.com/2026/12/16/astrazeneca-deal-obesity-rhythm-glp1.html",
           "title": "Why AstraZeneca just bet $11 billion on a tiny corner of the obesity market"
         }
       ],
-      "trend_30d": 0.4880798205924912
+      "trend_30d": 0.4769320620835513
     },
     "nuclear_renaissance": {
-      "avg_confidence": 0.6664615384615383,
-      "avg_severity": 0.3793846153846154,
-      "item_count": 65,
+      "avg_confidence": 0.6672727272727272,
+      "avg_severity": 0.3789393939393939,
+      "item_count": 66,
       "label": "Nuclear Renaissance",
       "mock_contribution_ratio": 0.0,
       "monthly_scores": [
@@ -1271,35 +1272,35 @@
           "avg_confidence": 0.7,
           "item_count": 1,
           "period_start": "2026-07-01",
-          "score": 0.009378017797192563
+          "score": 0.009163823574680482
         },
         {
           "avg_confidence": 0.525,
           "item_count": 4,
           "period_start": "2026-08-01",
-          "score": 0.03140702576123612
+          "score": 0.030689688301463038
         },
         {
-          "avg_confidence": 0.5875,
+          "avg_confidence": 0.5874999999999999,
           "item_count": 8,
           "period_start": "2026-09-01",
-          "score": 0.17027017951830506
+          "score": 0.16638120324340033
         },
         {
           "avg_confidence": 0.6633333333333333,
           "item_count": 15,
           "period_start": "2026-10-01",
-          "score": 0.8093135377440994
+          "score": 0.7908287909954319
         },
         {
-          "avg_confidence": 0.6694117647058823,
+          "avg_confidence": 0.6694117647058824,
           "item_count": 17,
           "period_start": "2026-11-01",
-          "score": 2.076168358154246
+          "score": 2.0287486073181835
         },
         {
-          "avg_confidence": 0.7245,
-          "item_count": 20,
+          "avg_confidence": 0.7242857142857143,
+          "item_count": 21,
           "period_start": "2026-12-01",
           "score": 3.7
         }
@@ -1309,17 +1310,17 @@
           "avg_confidence": 0.5769230769230769,
           "item_count": 13,
           "period_start": "2026-07-01",
-          "score": 0.21105522307673374
+          "score": 0.2062347151195439
         },
         {
-          "avg_confidence": 0.688846153846154,
-          "item_count": 52,
+          "avg_confidence": 0.6894339622641509,
+          "item_count": 53,
           "period_start": "2026-10-01",
-          "score": 6.585481895898345
+          "score": 6.519577398313615
         }
       ],
-      "raw_score": 24.66,
-      "score": 6.796537118975079,
+      "raw_score": 25.009999999999998,
+      "score": 6.725812113433159,
       "source_mix": {
         "cnbc_energy": 1,
         "cnbc_tech": 1,
@@ -1328,7 +1329,7 @@
         "nasdaq_markets": 2,
         "oilprice": 43,
         "scmp": 2,
-        "utility_dive": 14
+        "utility_dive": 15
       },
       "theme_id": "nuclear_renaissance",
       "top_news_ids": [
@@ -1358,7 +1359,7 @@
         {
           "confidence": 0.8,
           "news_id": "news_3aa6be9cb31b758a",
-          "score_component": 0.30402083359291077,
+          "score_component": 0.29707698815700184,
           "source": "oilprice",
           "source_url": "https://oilprice.com/Energy/Energy-General/Laser-Uranium-Enrichment-Gets-Its-First-Commercial-License.html",
           "title": "Laser Uranium Enrichment Gets Its First Commercial License"
@@ -1366,7 +1367,7 @@
         {
           "confidence": 0.72,
           "news_id": "news_8d0370dc454ff743",
-          "score_component": 0.29539808629286224,
+          "score_component": 0.2886511846774699,
           "source": "oilprice",
           "source_url": "https://oilprice.com/Alternative-Energy/Nuclear-Power/MIT-Is-Testing-Additives-That-Could-Stretch-US-Uranium-Fuel-Further.html",
           "title": "MIT Is Testing Additives That Could Stretch U.S. Uranium Fuel Further"
@@ -1374,18 +1375,18 @@
         {
           "confidence": 0.7,
           "news_id": "news_e8046102cfa0f39a",
-          "score_component": 0.2851112788151636,
+          "score_component": 0.2785993282072728,
           "source": "oilprice",
           "source_url": "https://oilprice.com/Alternative-Energy/Nuclear-Power/Can-Macrons-Nuclear-Push-Keep-France-Ahead-of-China.html",
           "title": "Can Macron's Nuclear Push Keep France Ahead of China?"
         }
       ],
-      "trend_30d": 4.410770175744691
+      "trend_30d": 4.572260379842853
     },
     "physical_ai": {
-      "avg_confidence": 0.6380821917808219,
-      "avg_severity": 0.31191780821917814,
-      "item_count": 73,
+      "avg_confidence": 0.6382432432432433,
+      "avg_severity": 0.31175675675675674,
+      "item_count": 74,
       "label": "Physical AI / Robotics",
       "mock_contribution_ratio": 0.0,
       "monthly_scores": [
@@ -1393,37 +1394,37 @@
           "avg_confidence": 0.6,
           "item_count": 3,
           "period_start": "2026-07-01",
-          "score": 0.029496579636005354
+          "score": 0.0288228768260372
         },
         {
-          "avg_confidence": 0.46666666666666673,
+          "avg_confidence": 0.4666666666666666,
           "item_count": 6,
           "period_start": "2026-08-01",
-          "score": 0.054866385647351364
+          "score": 0.05361323566726702
         },
         {
           "avg_confidence": 0.5863636363636364,
           "item_count": 11,
           "period_start": "2026-09-01",
-          "score": 0.30252430086301296
+          "score": 0.29561463628189394
         },
         {
           "avg_confidence": 0.6853846153846154,
           "item_count": 13,
           "period_start": "2026-10-01",
-          "score": 0.7845047420691924
+          "score": 0.7665866289968483
         },
         {
           "avg_confidence": 0.671875,
           "item_count": 16,
           "period_start": "2026-11-01",
-          "score": 1.1665035830674533
+          "score": 1.1398606044086277
         },
         {
-          "avg_confidence": 0.66125,
-          "item_count": 24,
+          "avg_confidence": 0.6607999999999999,
+          "item_count": 25,
           "period_start": "2026-12-01",
-          "score": 2.9422467445425737
+          "score": 3.1043057833716152
         }
       ],
       "quarterly_scores": [
@@ -1431,17 +1432,17 @@
           "avg_confidence": 0.5525,
           "item_count": 20,
           "period_start": "2026-07-01",
-          "score": 0.3868872661463696
+          "score": 0.37805074877519823
         },
         {
-          "avg_confidence": 0.670377358490566,
-          "item_count": 53,
+          "avg_confidence": 0.6700000000000002,
+          "item_count": 54,
           "period_start": "2026-10-01",
-          "score": 4.893255069679219
+          "score": 5.010753016777091
         }
       ],
-      "raw_score": 22.770000000000003,
-      "score": 5.280142335825589,
+      "raw_score": 23.07,
+      "score": 5.388803765552289,
       "source_mix": {
         "CNBC": 3,
         "bbc_world": 2,
@@ -1455,7 +1456,7 @@
         "housingwire": 2,
         "nasdaq_markets": 1,
         "oilprice": 4,
-        "scmp": 12
+        "scmp": 13
       },
       "theme_id": "physical_ai",
       "top_news_ids": [
@@ -1469,7 +1470,7 @@
         {
           "confidence": 0.8,
           "news_id": "news_2d71ee4fe40e482a",
-          "score_component": 0.34822022531844965,
+          "score_component": 0.3402668643803423,
           "source": "cnbc_tech",
           "source_url": "https://www.cnbc.com/2026/12/17/humanoid-robots-ai-china.html",
           "title": "Beyond the hype: The race to bring robots into everyday life in Asia"
@@ -1477,7 +1478,7 @@
         {
           "confidence": 0.82,
           "news_id": "news_cd88d2992140176f",
-          "score_component": 0.28607935358032727,
+          "score_component": 0.2795452921142421,
           "source": "cnbc_tech",
           "source_url": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html",
           "title": "China restricts exports of humanoid robots \u2014 and underlying tech"
@@ -1485,7 +1486,7 @@
         {
           "confidence": 0.7,
           "news_id": "news_745c7bd0ee321cb9",
-          "score_component": 0.24375415772291473,
+          "score_component": 0.23818680506623957,
           "source": "cnbc_tech",
           "source_url": "https://www.cnbc.com/2026/12/17/cramer-avoid-these-two-rideshare-stocks-amid-robotaxi-competition.html",
           "title": "Jim Cramer: Steer clear of these two rideshare stocks as robotaxi competition heats up"
@@ -1493,7 +1494,7 @@
         {
           "confidence": 0.7,
           "news_id": "news_7c325d779065a1f8",
-          "score_component": 0.23631124057943323,
+          "score_component": 0.23091388438525648,
           "source": "scmp",
           "source_url": "https://www.scmp.com/week-asia/politics/article/3376898/indias-drone-makers-race-build-home-grown-attack-fleet",
           "title": "India\u2019s drone makers race to build a home-grown attack fleet"
@@ -1501,13 +1502,13 @@
         {
           "confidence": 0.75,
           "news_id": "news_7350d30455706b51",
-          "score_component": 0.23564117763464099,
+          "score_component": 0.23025912569927434,
           "source": "oilprice",
           "source_url": "https://oilprice.com/Energy/Energy-General/The-Pentagon-Wants-Detroit-to-Build-Americas-Next-Drone-Army.html",
           "title": "The Pentagon Wants Detroit to Build America's Next Drone Army"
         }
       ],
-      "trend_30d": 3.04783797134753
+      "trend_30d": 3.06573765934688
     },
     "quantum_computing": {
       "avg_confidence": 0.690952380952381,
@@ -1520,25 +1521,25 @@
           "avg_confidence": 0.7,
           "item_count": 2,
           "period_start": "2026-09-01",
-          "score": 0.06619190357181386
+          "score": 0.06468007840483628
         },
         {
           "avg_confidence": 0.6,
           "item_count": 1,
           "period_start": "2026-10-01",
-          "score": 0.022735748497655972
+          "score": 0.022216463284298466
         },
         {
           "avg_confidence": 0.736,
           "item_count": 5,
           "period_start": "2026-11-01",
-          "score": 0.6226744283243626
+          "score": 0.6084525247262464
         },
         {
           "avg_confidence": 0.6792307692307692,
           "item_count": 13,
           "period_start": "2026-12-01",
-          "score": 1.9595063788536966
+          "score": 1.9490112386560128
         }
       ],
       "quarterly_scores": [
@@ -1546,17 +1547,17 @@
           "avg_confidence": 0.7,
           "item_count": 2,
           "period_start": "2026-07-01",
-          "score": 0.06619190357181386
+          "score": 0.06468007840483628
         },
         {
           "avg_confidence": 0.6900000000000001,
           "item_count": 19,
           "period_start": "2026-10-01",
-          "score": 2.6049165556757155
+          "score": 2.5796802266665577
         }
       ],
       "raw_score": 6.92,
-      "score": 2.671108459247529,
+      "score": 2.6443603050713937,
       "source_mix": {
         "banking_dive": 1,
         "cnbc_energy": 2,
@@ -1577,7 +1578,7 @@
         {
           "confidence": 0.7,
           "news_id": "news_ef3482b50519ab7b",
-          "score_component": 0.24820378437461899,
+          "score_component": 0.2425348021047631,
           "source": "cnbc_tech",
           "source_url": "https://www.cnbc.com/2026/12/04/bitcoin-faces-a-race-against-time-to-prepare-for-quantum-threat.html",
           "title": "Bitcoin faces a race against time to prepare for quantum threat"
@@ -1585,7 +1586,7 @@
         {
           "confidence": 0.75,
           "news_id": "news_cf971ce1821446f0",
-          "score_component": 0.24740773326991766,
+          "score_component": 0.24175693283242108,
           "source": "cnbc_tech",
           "source_url": "https://www.cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html",
           "title": "Bitcoin market-action terms below $41,000, cut in half in one month from AI encryption fears"
@@ -1593,7 +1594,7 @@
         {
           "confidence": 0.65,
           "news_id": "news_21df0a2ca846da03",
-          "score_component": 0.23163366671648822,
+          "score_component": 0.22634314645699227,
           "source": "cnbc_tech",
           "source_url": "https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html",
           "title": "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning"
@@ -1601,7 +1602,7 @@
         {
           "confidence": 0.68,
           "news_id": "news_de1bb1d098a0ac88",
-          "score_component": 0.21637467504308358,
+          "score_component": 0.21143267063506976,
           "source": "cnbc_tech",
           "source_url": "https://www.cnbc.com/2026/12/08/binance-bitcoin-quantum-fears.html",
           "title": "Binance moves $15 billion in bitcoin, early miner shifts $714 million as quantum fears grow"
@@ -1609,18 +1610,18 @@
         {
           "confidence": 0.75,
           "news_id": "news_c9928364bd5816fe",
-          "score_component": 0.17051811373241976,
+          "score_component": 0.16662347463223845,
           "source": "cnbc_tech",
           "source_url": "https://www.cnbc.com/2026/12/11/quantum-computing-digital-security-threat.html",
           "title": "Quantumania: How quantum computers work and why they could threaten digital security"
         }
       ],
-      "trend_30d": 2.015372645743809
+      "trend_30d": 1.7299372786318725
     },
     "space_economy": {
-      "avg_confidence": 0.6441176470588235,
-      "avg_severity": 0.33014705882352935,
-      "item_count": 68,
+      "avg_confidence": 0.6443661971830986,
+      "avg_severity": 0.3323943661971831,
+      "item_count": 71,
       "label": "Space Economy",
       "mock_contribution_ratio": 0.0,
       "monthly_scores": [
@@ -1628,37 +1629,37 @@
           "avg_confidence": 0.8,
           "item_count": 1,
           "period_start": "2026-07-01",
-          "score": 0.012792173649959685
+          "score": 0.0125
         },
         {
-          "avg_confidence": 0.44000000000000006,
+          "avg_confidence": 0.43999999999999995,
           "item_count": 5,
           "period_start": "2026-08-01",
-          "score": 0.022371959582669368
+          "score": 0.021860983319613427
         },
         {
           "avg_confidence": 0.51,
           "item_count": 8,
           "period_start": "2026-09-01",
-          "score": 0.10544616668269807
+          "score": 0.1030377729071775
         },
         {
           "avg_confidence": 0.7076470588235294,
           "item_count": 17,
           "period_start": "2026-10-01",
-          "score": 1.169930195014846
+          "score": 1.1432089524309783
         },
         {
-          "avg_confidence": 0.7142105263157895,
+          "avg_confidence": 0.7142105263157894,
           "item_count": 19,
           "period_start": "2026-11-01",
-          "score": 2.285826261954468
+          "score": 2.2336179179775986
         },
         {
-          "avg_confidence": 0.6177777777777779,
-          "item_count": 18,
+          "avg_confidence": 0.6223809523809525,
+          "item_count": 21,
           "period_start": "2026-12-01",
-          "score": 2.55215349111337
+          "score": 2.9201282611163086
         }
       ],
       "quarterly_scores": [
@@ -1666,40 +1667,56 @@
           "avg_confidence": 0.5057142857142857,
           "item_count": 14,
           "period_start": "2026-07-01",
-          "score": 0.14061029991532714
+          "score": 0.13739875622679093
         },
         {
-          "avg_confidence": 0.6799999999999997,
-          "item_count": 54,
+          "avg_confidence": 0.6784210526315789,
+          "item_count": 57,
           "period_start": "2026-10-01",
-          "score": 6.007909948082684
+          "score": 6.296955131524886
         }
       ],
-      "raw_score": 22.449999999999996,
-      "score": 6.148520247998012,
+      "raw_score": 23.6,
+      "score": 6.434353887751676,
       "source_mix": {
         "CNBC": 1,
-        "bbc_world": 8,
-        "cnbc_tech": 28,
+        "bbc_world": 9,
+        "cnbc_tech": 29,
         "housingwire": 1,
         "marketwatch": 5,
         "nasdaq_markets": 5,
         "oilprice": 9,
-        "scmp": 11
+        "scmp": 12
       },
       "theme_id": "space_economy",
       "top_news_ids": [
+        "news_ed6b2a0c0977c8b0",
+        "news_cc46322cb379cf9f",
         "news_0987e5c3821df493",
         "news_c6a4e5657d836db1",
-        "news_bb5c02063d9392f6",
-        "news_884ee86ea64e838f",
-        "news_0cdd0db071110c1d"
+        "news_bb5c02063d9392f6"
       ],
       "top_news_items": [
         {
           "confidence": 0.75,
+          "news_id": "news_ed6b2a0c0977c8b0",
+          "score_component": 0.35,
+          "source": "cnbc_tech",
+          "source_url": "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html",
+          "title": "SpaceX says it found \u2018extensive\u2019 unauthorized drone use by Ukraine after Starlink speed limits"
+        },
+        {
+          "confidence": 0.7,
+          "news_id": "news_cc46322cb379cf9f",
+          "score_component": 0.34200598895198603,
+          "source": "bbc_world",
+          "source_url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+          "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use"
+        },
+        {
+          "confidence": 0.75,
           "news_id": "news_0987e5c3821df493",
-          "score_component": 0.2931479905302738,
+          "score_component": 0.286452481173125,
           "source": "cnbc_tech",
           "source_url": "https://www.cnbc.com/2026/12/22/spacex-wraps-starship-test-flight-with-recovery-of-booster-and-rocket.html",
           "title": "SpaceX recovers Starship\u2019s booster and spacecraft for the first time in test flight"
@@ -1707,7 +1724,7 @@
         {
           "confidence": 0.8,
           "news_id": "news_c6a4e5657d836db1",
-          "score_component": 0.2673556490949166,
+          "score_component": 0.26124923763030605,
           "source": "marketwatch",
           "source_url": "https://www.marketwatch.com/story/ast-spacemobiles-stock-just-got-a-huge-boost-from-americas-biggest-wireless-carriers-84d64701?mod=mw_rss_topstories",
           "title": "AST SpaceMobile\u2019s stock just got a huge boost from America\u2019s biggest wireless carriers"
@@ -1715,29 +1732,13 @@
         {
           "confidence": 0.8,
           "news_id": "news_bb5c02063d9392f6",
-          "score_component": 0.2659961267656921,
+          "score_component": 0.2599207668339954,
           "source": "bbc_world",
           "source_url": "https://www.bbc.co.uk/news/articles/c6m25zg88k45o?at_medium=RSS&at_campaign=rss",
           "title": "Zelensky urges US and Musk to lift Starlink restrictions and be on 'right side of history'"
-        },
-        {
-          "confidence": 0.8,
-          "news_id": "news_884ee86ea64e838f",
-          "score_component": 0.25455844122715715,
-          "source": "cnbc_tech",
-          "source_url": "https://www.cnbc.com/2026/12/08/china-us-space-diplomacy-moon.html",
-          "title": "China expands space diplomacy with first foreign astronaut mission into orbit. The Moon could be next"
-        },
-        {
-          "confidence": 0.7,
-          "news_id": "news_0cdd0db071110c1d",
-          "score_component": 0.2394041922663902,
-          "source": "cnbc_tech",
-          "source_url": "https://www.cnbc.com/investingclub/2026/12/22/why-jim-cramer-is-warming-up-to-the-idea-of-owning-elon-musks-spacex-.html",
-          "title": "Why Jim Cramer is warming up to the idea of owning Elon Musk\u2019s SpaceX"
         }
       ],
-      "trend_30d": 2.077420642123105
+      "trend_30d": 2.4219782780336496
     }
   },
   "source_files": {
@@ -1759,211 +1760,211 @@
   "vintage_freshness": [
     {
       "age_days": 1,
-      "max_observation_date": "2026-12-21",
-      "max_realtime_start": "2026-12-22",
+      "max_observation_date": "2026-12-22",
+      "max_realtime_start": "2026-12-23",
       "series_id": "BAA10Y",
       "stale": false
     },
     {
       "age_days": 1,
-      "max_observation_date": "2026-12-21",
-      "max_realtime_start": "2026-12-22",
+      "max_observation_date": "2026-12-22",
+      "max_realtime_start": "2026-12-23",
       "series_id": "BAMLH0A0HYM2",
       "stale": false
     },
     {
       "age_days": 1,
       "max_observation_date": "2026-11-01",
-      "max_realtime_start": "2026-12-22",
+      "max_realtime_start": "2026-12-23",
       "series_id": "CPIAUCSL",
       "stale": false
     },
     {
       "age_days": 1,
       "max_observation_date": "2026-11-01",
-      "max_realtime_start": "2026-12-22",
+      "max_realtime_start": "2026-12-23",
       "series_id": "CPILFESL",
       "stale": false
     },
     {
       "age_days": 1,
-      "max_observation_date": "2026-12-15",
-      "max_realtime_start": "2026-12-22",
+      "max_observation_date": "2026-12-22",
+      "max_realtime_start": "2026-12-23",
       "series_id": "DCOILWTICO",
       "stale": false
     },
     {
       "age_days": 1,
-      "max_observation_date": "2026-12-21",
-      "max_realtime_start": "2026-12-22",
+      "max_observation_date": "2026-12-22",
+      "max_realtime_start": "2026-12-23",
       "series_id": "DFII10",
       "stale": false
     },
     {
       "age_days": 1,
-      "max_observation_date": "2026-12-21",
-      "max_realtime_start": "2026-12-22",
+      "max_observation_date": "2026-12-22",
+      "max_realtime_start": "2026-12-23",
       "series_id": "DGS10",
       "stale": false
     },
     {
       "age_days": 1,
-      "max_observation_date": "2026-12-21",
-      "max_realtime_start": "2026-12-22",
+      "max_observation_date": "2026-12-22",
+      "max_realtime_start": "2026-12-23",
       "series_id": "DGS2",
       "stale": false
     },
     {
       "age_days": 1,
-      "max_observation_date": "2026-12-21",
-      "max_realtime_start": "2026-12-22",
+      "max_observation_date": "2026-12-22",
+      "max_realtime_start": "2026-12-23",
       "series_id": "DTB3",
       "stale": false
     },
     {
       "age_days": 1,
       "max_observation_date": "2019-12-31",
-      "max_realtime_start": "2026-12-22",
+      "max_realtime_start": "2026-12-23",
       "series_id": "DTWEXB",
       "stale": false
     },
     {
       "age_days": 1,
       "max_observation_date": "2026-12-18",
-      "max_realtime_start": "2026-12-22",
+      "max_realtime_start": "2026-12-23",
       "series_id": "DTWEXBGS",
       "stale": false
     },
     {
       "age_days": 1,
       "max_observation_date": "2026-11-01",
-      "max_realtime_start": "2026-12-22",
+      "max_realtime_start": "2026-12-23",
       "series_id": "FEDFUNDS",
       "stale": false
     },
     {
       "age_days": 1,
       "max_observation_date": "2036-10-01",
-      "max_realtime_start": "2026-12-22",
+      "max_realtime_start": "2026-12-23",
       "series_id": "GDPPOT",
       "stale": false
     },
     {
       "age_days": 1,
       "max_observation_date": "2026-11-01",
-      "max_realtime_start": "2026-12-22",
+      "max_realtime_start": "2026-12-23",
       "series_id": "HOUST",
       "stale": false
     },
     {
       "age_days": 1,
       "max_observation_date": "2026-12-12",
-      "max_realtime_start": "2026-12-22",
+      "max_realtime_start": "2026-12-23",
       "series_id": "ICSA",
       "stale": false
     },
     {
       "age_days": 1,
       "max_observation_date": "2026-11-01",
-      "max_realtime_start": "2026-12-22",
+      "max_realtime_start": "2026-12-23",
       "series_id": "INDPRO",
       "stale": false
     },
     {
       "age_days": 1,
       "max_observation_date": "2026-11-01",
-      "max_realtime_start": "2026-12-22",
+      "max_realtime_start": "2026-12-23",
       "series_id": "M2SL",
       "stale": false
     },
     {
       "age_days": 1,
       "max_observation_date": "2026-11-01",
-      "max_realtime_start": "2026-12-22",
+      "max_realtime_start": "2026-12-23",
       "series_id": "MCOILWTICO",
       "stale": false
     },
     {
       "age_days": 1,
-      "max_observation_date": "2026-12-11",
-      "max_realtime_start": "2026-12-22",
+      "max_observation_date": "2026-12-18",
+      "max_realtime_start": "2026-12-23",
       "series_id": "NFCI",
       "stale": false
     },
     {
       "age_days": 1,
       "max_observation_date": "2026-11-01",
-      "max_realtime_start": "2026-12-22",
+      "max_realtime_start": "2026-12-23",
       "series_id": "NNUSBIS",
       "stale": false
     },
     {
       "age_days": 1,
       "max_observation_date": "2026-11-01",
-      "max_realtime_start": "2026-12-22",
+      "max_realtime_start": "2026-12-23",
       "series_id": "PAYEMS",
       "stale": false
     },
     {
       "age_days": 1,
-      "max_observation_date": "2026-10-01",
-      "max_realtime_start": "2026-12-22",
+      "max_observation_date": "2026-11-01",
+      "max_realtime_start": "2026-12-23",
       "series_id": "PCEPI",
       "stale": false
     },
     {
       "age_days": 1,
-      "max_observation_date": "2026-10-01",
-      "max_realtime_start": "2026-12-22",
+      "max_observation_date": "2026-11-01",
+      "max_realtime_start": "2026-12-23",
       "series_id": "PCEPILFE",
       "stale": false
     },
     {
       "age_days": 1,
-      "max_observation_date": "2026-12-22",
-      "max_realtime_start": "2026-12-22",
+      "max_observation_date": "2026-12-23",
+      "max_realtime_start": "2026-12-23",
       "series_id": "T10Y2Y",
       "stale": false
     },
     {
       "age_days": 1,
-      "max_observation_date": "2026-12-22",
-      "max_realtime_start": "2026-12-22",
+      "max_observation_date": "2026-12-23",
+      "max_realtime_start": "2026-12-23",
       "series_id": "T10YIE",
       "stale": false
     },
     {
       "age_days": 1,
-      "max_observation_date": "2026-12-22",
-      "max_realtime_start": "2026-12-22",
+      "max_observation_date": "2026-12-23",
+      "max_realtime_start": "2026-12-23",
       "series_id": "T5YIFR",
       "stale": false
     },
     {
       "age_days": 1,
       "max_observation_date": "2026-12-18",
-      "max_realtime_start": "2026-12-22",
+      "max_realtime_start": "2026-12-23",
       "series_id": "THREEFYTP10",
       "stale": false
     },
     {
       "age_days": 1,
       "max_observation_date": "2019-12-01",
-      "max_realtime_start": "2026-12-22",
+      "max_realtime_start": "2026-12-23",
       "series_id": "TWEXBMTH",
       "stale": false
     },
     {
       "age_days": 1,
       "max_observation_date": "2026-11-01",
-      "max_realtime_start": "2026-12-22",
+      "max_realtime_start": "2026-12-23",
       "series_id": "UNRATE",
       "stale": false
     },
     {
       "age_days": 1,
-      "max_observation_date": "2026-12-21",
-      "max_realtime_start": "2026-12-22",
+      "max_observation_date": "2026-12-22",
+      "max_realtime_start": "2026-12-23",
       "series_id": "VIXCLS",
       "stale": false
     }

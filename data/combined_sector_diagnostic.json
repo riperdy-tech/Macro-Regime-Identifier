@@ -1,11 +1,11 @@
 {
   "combined_experimental_ranking": [
     {
-      "combined_score": 1.514653981836679,
+      "combined_score": 1.4938922406035062,
       "components": [
         {
           "component_name": "normalized_sector_macro_score",
-          "component_value": 1.514653981836679,
+          "component_value": 1.4938922406035062,
           "component_weight": 1.0,
           "rationale": "Cross-sectional normalized sector macro score."
         },
@@ -22,22 +22,22 @@
           "rationale": "Penalty applied when news confidence is low and news contributes."
         }
       ],
-      "diagnostic_confidence": 0.03308880081822607,
+      "diagnostic_confidence": 0.03319670063051727,
       "macro_component_weight": 1.0,
       "news_component_weight": 0.0,
       "news_confidence": 0.0,
       "news_item_count": 0,
       "rank": 1,
       "sector_id": "homebuilders",
-      "sector_macro_score": 1.514653981836679,
+      "sector_macro_score": 1.4938922406035062,
       "sector_news_score": 0.0
     },
     {
-      "combined_score": 1.1839413474759324,
+      "combined_score": 1.1658427072385,
       "components": [
         {
           "component_name": "normalized_sector_macro_score",
-          "component_value": 1.1839413474759324,
+          "component_value": 1.1658427072385,
           "component_weight": 1.0,
           "rationale": "Cross-sectional normalized sector macro score."
         },
@@ -54,22 +54,22 @@
           "rationale": "Penalty applied when news confidence is low and news contributes."
         }
       ],
-      "diagnostic_confidence": 0.03308880081822607,
+      "diagnostic_confidence": 0.03319670063051727,
       "macro_component_weight": 1.0,
       "news_component_weight": 0.0,
       "news_confidence": 0.0,
       "news_item_count": 0,
       "rank": 2,
       "sector_id": "software",
-      "sector_macro_score": 1.1839413474759324,
+      "sector_macro_score": 1.1658427072385,
       "sector_news_score": 0.0
     },
     {
-      "combined_score": 0.9125025884081838,
+      "combined_score": 0.9644235920212395,
       "components": [
         {
           "component_name": "normalized_sector_macro_score",
-          "component_value": 0.9125025884081838,
+          "component_value": 0.9644235920212395,
           "component_weight": 1.0,
           "rationale": "Cross-sectional normalized sector macro score."
         },
@@ -86,22 +86,54 @@
           "rationale": "Penalty applied when news confidence is low and news contributes."
         }
       ],
-      "diagnostic_confidence": 0.03308880081822607,
+      "diagnostic_confidence": 0.03319670063051727,
       "macro_component_weight": 1.0,
       "news_component_weight": 0.0,
       "news_confidence": 0.0,
       "news_item_count": 0,
       "rank": 3,
       "sector_id": "oil_gas_ep",
-      "sector_macro_score": 0.9125025884081838,
+      "sector_macro_score": 0.9644235920212395,
       "sector_news_score": 0.0
     },
     {
-      "combined_score": 0.8922211398976583,
+      "combined_score": 0.8753574668770129,
       "components": [
         {
           "component_name": "normalized_sector_macro_score",
-          "component_value": 0.8922211398976583,
+          "component_value": 0.8753574668770129,
+          "component_weight": 1.0,
+          "rationale": "Cross-sectional normalized sector macro score."
+        },
+        {
+          "component_name": "bounded_sector_news_score",
+          "component_value": -0.3078623411964347,
+          "component_weight": 0.0,
+          "rationale": "advisory_mode: news is published in the advisory block and is NOT blended into the combined score."
+        },
+        {
+          "component_name": "news_uncertainty_penalty",
+          "component_value": 0.0,
+          "component_weight": 1.0,
+          "rationale": "Penalty applied when news confidence is low and news contributes."
+        }
+      ],
+      "diagnostic_confidence": 0.03319670063051727,
+      "macro_component_weight": 1.0,
+      "news_component_weight": 0.0,
+      "news_confidence": 0.4365853658536585,
+      "news_item_count": 82,
+      "rank": 4,
+      "sector_id": "materials",
+      "sector_macro_score": 0.8753574668770129,
+      "sector_news_score": -0.3078623411964347
+    },
+    {
+      "combined_score": 0.872329437271475,
+      "components": [
+        {
+          "component_name": "normalized_sector_macro_score",
+          "component_value": 0.872329437271475,
           "component_weight": 1.0,
           "rationale": "Cross-sectional normalized sector macro score."
         },
@@ -118,54 +150,22 @@
           "rationale": "Penalty applied when news confidence is low and news contributes."
         }
       ],
-      "diagnostic_confidence": 0.03308880081822607,
+      "diagnostic_confidence": 0.03319670063051727,
       "macro_component_weight": 1.0,
       "news_component_weight": 0.0,
       "news_confidence": 0.0,
       "news_item_count": 0,
-      "rank": 4,
+      "rank": 5,
       "sector_id": "semiconductors",
-      "sector_macro_score": 0.8922211398976583,
+      "sector_macro_score": 0.872329437271475,
       "sector_news_score": 0.0
     },
     {
-      "combined_score": 0.8529429500804955,
+      "combined_score": 0.7814124754770412,
       "components": [
         {
           "component_name": "normalized_sector_macro_score",
-          "component_value": 0.8529429500804955,
-          "component_weight": 1.0,
-          "rationale": "Cross-sectional normalized sector macro score."
-        },
-        {
-          "component_name": "bounded_sector_news_score",
-          "component_value": 0.1462399797531858,
-          "component_weight": 0.0,
-          "rationale": "advisory_mode: news is published in the advisory block and is NOT blended into the combined score."
-        },
-        {
-          "component_name": "news_uncertainty_penalty",
-          "component_value": 0.0,
-          "component_weight": 1.0,
-          "rationale": "Penalty applied when news confidence is low and news contributes."
-        }
-      ],
-      "diagnostic_confidence": 0.03308880081822607,
-      "macro_component_weight": 1.0,
-      "news_component_weight": 0.0,
-      "news_confidence": 0.4280821917808219,
-      "news_item_count": 73,
-      "rank": 5,
-      "sector_id": "materials",
-      "sector_macro_score": 0.8529429500804955,
-      "sector_news_score": 0.1462399797531858
-    },
-    {
-      "combined_score": 0.7361515050125886,
-      "components": [
-        {
-          "component_name": "normalized_sector_macro_score",
-          "component_value": 0.7361515050125886,
+          "component_value": 0.7814124754770412,
           "component_weight": 1.0,
           "rationale": "Cross-sectional normalized sector macro score."
         },
@@ -182,22 +182,22 @@
           "rationale": "Penalty applied when news confidence is low and news contributes."
         }
       ],
-      "diagnostic_confidence": 0.03308880081822607,
+      "diagnostic_confidence": 0.03319670063051727,
       "macro_component_weight": 1.0,
       "news_component_weight": 0.0,
-      "news_confidence": 0.5485915492957746,
-      "news_item_count": 284,
+      "news_confidence": 0.5453405017921146,
+      "news_item_count": 279,
       "rank": 6,
       "sector_id": "energy",
-      "sector_macro_score": 0.7361515050125886,
+      "sector_macro_score": 0.7814124754770412,
       "sector_news_score": 0.5
     },
     {
-      "combined_score": 0.6848575543759219,
+      "combined_score": 0.670491586685229,
       "components": [
         {
           "component_name": "normalized_sector_macro_score",
-          "component_value": 0.6848575543759219,
+          "component_value": 0.670491586685229,
           "component_weight": 1.0,
           "rationale": "Cross-sectional normalized sector macro score."
         },
@@ -214,28 +214,28 @@
           "rationale": "Penalty applied when news confidence is low and news contributes."
         }
       ],
-      "diagnostic_confidence": 0.03308880081822607,
+      "diagnostic_confidence": 0.03319670063051727,
       "macro_component_weight": 1.0,
       "news_component_weight": 0.0,
       "news_confidence": 0.0,
       "news_item_count": 0,
       "rank": 7,
       "sector_id": "biotech",
-      "sector_macro_score": 0.6848575543759219,
+      "sector_macro_score": 0.670491586685229,
       "sector_news_score": 0.0
     },
     {
-      "combined_score": 0.17428775721599127,
+      "combined_score": 0.1548476791738629,
       "components": [
         {
           "component_name": "normalized_sector_macro_score",
-          "component_value": 0.17428775721599127,
+          "component_value": 0.1548476791738629,
           "component_weight": 1.0,
           "rationale": "Cross-sectional normalized sector macro score."
         },
         {
           "component_name": "bounded_sector_news_score",
-          "component_value": 0.5,
+          "component_value": -0.19657813074877595,
           "component_weight": 0.0,
           "rationale": "advisory_mode: news is published in the advisory block and is NOT blended into the combined score."
         },
@@ -246,22 +246,22 @@
           "rationale": "Penalty applied when news confidence is low and news contributes."
         }
       ],
-      "diagnostic_confidence": 0.03308880081822607,
+      "diagnostic_confidence": 0.03319670063051727,
       "macro_component_weight": 1.0,
       "news_component_weight": 0.0,
-      "news_confidence": 0.5489547038327526,
-      "news_item_count": 287,
+      "news_confidence": 0.546949152542373,
+      "news_item_count": 295,
       "rank": 8,
       "sector_id": "information_technology",
-      "sector_macro_score": 0.17428775721599127,
-      "sector_news_score": 0.5
+      "sector_macro_score": 0.1548476791738629,
+      "sector_news_score": -0.19657813074877595
     },
     {
-      "combined_score": 0.05637460983578279,
+      "combined_score": 0.06310788821023122,
       "components": [
         {
           "component_name": "normalized_sector_macro_score",
-          "component_value": 0.05637460983578279,
+          "component_value": 0.06310788821023122,
           "component_weight": 1.0,
           "rationale": "Cross-sectional normalized sector macro score."
         },
@@ -278,22 +278,22 @@
           "rationale": "Penalty applied when news confidence is low and news contributes."
         }
       ],
-      "diagnostic_confidence": 0.03308880081822607,
+      "diagnostic_confidence": 0.03319670063051727,
       "macro_component_weight": 1.0,
       "news_component_weight": 0.0,
-      "news_confidence": 0.46971830985915497,
-      "news_item_count": 213,
+      "news_confidence": 0.46866666666666673,
+      "news_item_count": 225,
       "rank": 9,
       "sector_id": "industrials",
-      "sector_macro_score": 0.05637460983578279,
+      "sector_macro_score": 0.06310788821023122,
       "sector_news_score": 0.5
     },
     {
-      "combined_score": -0.013549781480781533,
+      "combined_score": -0.028768420102141055,
       "components": [
         {
           "component_name": "normalized_sector_macro_score",
-          "component_value": -0.013549781480781533,
+          "component_value": -0.028768420102141055,
           "component_weight": 1.0,
           "rationale": "Cross-sectional normalized sector macro score."
         },
@@ -310,22 +310,22 @@
           "rationale": "Penalty applied when news confidence is low and news contributes."
         }
       ],
-      "diagnostic_confidence": 0.03308880081822607,
+      "diagnostic_confidence": 0.03319670063051727,
       "macro_component_weight": 1.0,
       "news_component_weight": 0.0,
-      "news_confidence": 0.5206285714285716,
-      "news_item_count": 175,
+      "news_confidence": 0.5237777777777778,
+      "news_item_count": 180,
       "rank": 10,
       "sector_id": "real_estate",
-      "sector_macro_score": -0.013549781480781533,
+      "sector_macro_score": -0.028768420102141055,
       "sector_news_score": -0.5
     },
     {
-      "combined_score": -0.34483868245271493,
+      "combined_score": -0.3685462737409971,
       "components": [
         {
           "component_name": "normalized_sector_macro_score",
-          "component_value": -0.34483868245271493,
+          "component_value": -0.3685462737409971,
           "component_weight": 1.0,
           "rationale": "Cross-sectional normalized sector macro score."
         },
@@ -342,28 +342,28 @@
           "rationale": "Penalty applied when news confidence is low and news contributes."
         }
       ],
-      "diagnostic_confidence": 0.03308880081822607,
+      "diagnostic_confidence": 0.03319670063051727,
       "macro_component_weight": 1.0,
       "news_component_weight": 0.0,
-      "news_confidence": 0.48982352941176477,
-      "news_item_count": 170,
+      "news_confidence": 0.4904545454545454,
+      "news_item_count": 176,
       "rank": 11,
       "sector_id": "consumer_discretionary",
-      "sector_macro_score": -0.34483868245271493,
+      "sector_macro_score": -0.3685462737409971,
       "sector_news_score": -0.5
     },
     {
-      "combined_score": -0.3888681308271422,
+      "combined_score": -0.4002685792188102,
       "components": [
         {
           "component_name": "normalized_sector_macro_score",
-          "component_value": -0.3888681308271422,
+          "component_value": -0.4002685792188102,
           "component_weight": 1.0,
           "rationale": "Cross-sectional normalized sector macro score."
         },
         {
           "component_name": "bounded_sector_news_score",
-          "component_value": 0.5,
+          "component_value": 0.45579464671586084,
           "component_weight": 0.0,
           "rationale": "advisory_mode: news is published in the advisory block and is NOT blended into the combined score."
         },
@@ -374,22 +374,22 @@
           "rationale": "Penalty applied when news confidence is low and news contributes."
         }
       ],
-      "diagnostic_confidence": 0.03308880081822607,
+      "diagnostic_confidence": 0.03319670063051727,
       "macro_component_weight": 1.0,
       "news_component_weight": 0.0,
-      "news_confidence": 0.4145833333333333,
-      "news_item_count": 48,
+      "news_confidence": 0.418,
+      "news_item_count": 50,
       "rank": 12,
       "sector_id": "communication_services",
-      "sector_macro_score": -0.3888681308271422,
-      "sector_news_score": 0.5
+      "sector_macro_score": -0.4002685792188102,
+      "sector_news_score": 0.45579464671586084
     },
     {
-      "combined_score": -0.7196667147555406,
+      "combined_score": -0.7200873843811669,
       "components": [
         {
           "component_name": "normalized_sector_macro_score",
-          "component_value": -0.7196667147555406,
+          "component_value": -0.7200873843811669,
           "component_weight": 1.0,
           "rationale": "Cross-sectional normalized sector macro score."
         },
@@ -406,22 +406,22 @@
           "rationale": "Penalty applied when news confidence is low and news contributes."
         }
       ],
-      "diagnostic_confidence": 0.03308880081822607,
+      "diagnostic_confidence": 0.03319670063051727,
       "macro_component_weight": 1.0,
       "news_component_weight": 0.0,
-      "news_confidence": 0.5158333333333333,
-      "news_item_count": 48,
+      "news_confidence": 0.5151063829787234,
+      "news_item_count": 47,
       "rank": 13,
       "sector_id": "health_care",
-      "sector_macro_score": -0.7196667147555406,
+      "sector_macro_score": -0.7200873843811669,
       "sector_news_score": 0.5
     },
     {
-      "combined_score": -0.7442450315335688,
+      "combined_score": -0.7353012829677906,
       "components": [
         {
           "component_name": "normalized_sector_macro_score",
-          "component_value": -0.7442450315335688,
+          "component_value": -0.7353012829677906,
           "component_weight": 1.0,
           "rationale": "Cross-sectional normalized sector macro score."
         },
@@ -438,22 +438,22 @@
           "rationale": "Penalty applied when news confidence is low and news contributes."
         }
       ],
-      "diagnostic_confidence": 0.03308880081822607,
+      "diagnostic_confidence": 0.03319670063051727,
       "macro_component_weight": 1.0,
       "news_component_weight": 0.0,
-      "news_confidence": 0.4653846153846155,
-      "news_item_count": 52,
+      "news_confidence": 0.4632075471698114,
+      "news_item_count": 53,
       "rank": 14,
       "sector_id": "consumer_staples",
-      "sector_macro_score": -0.7442450315335688,
+      "sector_macro_score": -0.7353012829677906,
       "sector_news_score": -0.5
     },
     {
-      "combined_score": -0.8441683951147684,
+      "combined_score": -0.8539278805339148,
       "components": [
         {
           "component_name": "normalized_sector_macro_score",
-          "component_value": -0.8441683951147684,
+          "component_value": -0.8539278805339148,
           "component_weight": 1.0,
           "rationale": "Cross-sectional normalized sector macro score."
         },
@@ -470,28 +470,28 @@
           "rationale": "Penalty applied when news confidence is low and news contributes."
         }
       ],
-      "diagnostic_confidence": 0.03308880081822607,
+      "diagnostic_confidence": 0.03319670063051727,
       "macro_component_weight": 1.0,
       "news_component_weight": 0.0,
-      "news_confidence": 0.5301282051282051,
-      "news_item_count": 156,
+      "news_confidence": 0.527124183006536,
+      "news_item_count": 153,
       "rank": 15,
       "sector_id": "utilities",
-      "sector_macro_score": -0.8441683951147684,
+      "sector_macro_score": -0.8539278805339148,
       "sector_news_score": 0.5
     },
     {
-      "combined_score": -1.8400915762769812,
+      "combined_score": -1.831299778651245,
       "components": [
         {
           "component_name": "normalized_sector_macro_score",
-          "component_value": -1.8400915762769812,
+          "component_value": -1.831299778651245,
           "component_weight": 1.0,
           "rationale": "Cross-sectional normalized sector macro score."
         },
         {
           "component_name": "bounded_sector_news_score",
-          "component_value": -0.4143065146606057,
+          "component_value": -0.4231171667282203,
           "component_weight": 0.0,
           "rationale": "advisory_mode: news is published in the advisory block and is NOT blended into the combined score."
         },
@@ -502,22 +502,22 @@
           "rationale": "Penalty applied when news confidence is low and news contributes."
         }
       ],
-      "diagnostic_confidence": 0.03308880081822607,
+      "diagnostic_confidence": 0.03319670063051727,
       "macro_component_weight": 1.0,
       "news_component_weight": 0.0,
-      "news_confidence": 0.44182572614107885,
+      "news_confidence": 0.44348547717842324,
       "news_item_count": 241,
       "rank": 16,
       "sector_id": "financials",
-      "sector_macro_score": -1.8400915762769812,
-      "sector_news_score": -0.4143065146606057
+      "sector_macro_score": -1.831299778651245,
+      "sector_news_score": -0.4231171667282203
     },
     {
-      "combined_score": -2.112505121697736,
+      "combined_score": -2.1035054739620334,
       "components": [
         {
           "component_name": "normalized_sector_macro_score",
-          "component_value": -2.112505121697736,
+          "component_value": -2.1035054739620334,
           "component_weight": 1.0,
           "rationale": "Cross-sectional normalized sector macro score."
         },
@@ -534,165 +534,165 @@
           "rationale": "Penalty applied when news confidence is low and news contributes."
         }
       ],
-      "diagnostic_confidence": 0.03308880081822607,
+      "diagnostic_confidence": 0.03319670063051727,
       "macro_component_weight": 1.0,
       "news_component_weight": 0.0,
       "news_confidence": 0.0,
       "news_item_count": 0,
       "rank": 17,
       "sector_id": "banks",
-      "sector_macro_score": -2.112505121697736,
+      "sector_macro_score": -2.1035054739620334,
       "sector_news_score": 0.0
     }
   ],
-  "diagnostic_date": "2026-12-23",
+  "diagnostic_date": "2026-12-24",
   "disclaimer": "This is an experimental diagnostic overlay, not investment advice, market action guidance, execution guidance, or instructions for changing holdings.",
   "macro_context": {
-    "macro_confidence": 0.03308880081822607,
+    "macro_confidence": 0.03319670063051727,
     "raw_dominant_regime": "tightening",
     "reported_regime": "goldilocks"
   },
   "sector_macro_ranking": [
     {
-      "confidence_adjusted_score": 0.6358266345655781,
+      "confidence_adjusted_score": 0.6295644553662383,
       "rank": 1,
       "sector_id": "homebuilders"
     },
     {
-      "confidence_adjusted_score": 0.44896696682652515,
+      "confidence_adjusted_score": 0.4548174807331848,
       "rank": 1,
       "sector_id": "materials"
     },
     {
-      "confidence_adjusted_score": 0.41598639135956794,
+      "confidence_adjusted_score": 0.4282763649763972,
       "rank": 2,
       "sector_id": "energy"
     },
     {
-      "confidence_adjusted_score": 0.5424371488111288,
+      "confidence_adjusted_score": 0.5368846806464611,
       "rank": 2,
       "sector_id": "software"
     },
     {
-      "confidence_adjusted_score": 0.25732246074736664,
+      "confidence_adjusted_score": 0.25126076744433223,
       "rank": 3,
       "sector_id": "information_technology"
     },
     {
-      "confidence_adjusted_score": 0.46578593113944106,
+      "confidence_adjusted_score": 0.4799802307875976,
       "rank": 3,
       "sector_id": "oil_gas_ep"
     },
     {
-      "confidence_adjusted_score": 0.22402512930790808,
+      "confidence_adjusted_score": 0.2253426596752577,
       "rank": 4,
       "sector_id": "industrials"
     },
     {
-      "confidence_adjusted_score": 0.4600586808019555,
+      "confidence_adjusted_score": 0.4539620090036341,
       "rank": 4,
       "sector_id": "semiconductors"
     },
     {
-      "confidence_adjusted_score": 0.20427927666042933,
+      "confidence_adjusted_score": 0.19938598334918256,
       "rank": 5,
       "sector_id": "real_estate"
     },
     {
-      "confidence_adjusted_score": 0.40150156322008096,
+      "confidence_adjusted_score": 0.3969392590232411,
       "rank": 5,
       "sector_id": "biotech"
     },
     {
-      "confidence_adjusted_score": -0.38844183368757845,
+      "confidence_adjusted_score": -0.3867637995269319,
       "rank": 6,
       "sector_id": "banks"
     },
     {
-      "confidence_adjusted_score": 0.11072705977059355,
+      "confidence_adjusted_score": 0.10339275145215535,
       "rank": 6,
       "sector_id": "consumer_discretionary"
     },
     {
-      "confidence_adjusted_score": 0.09829364442893919,
+      "confidence_adjusted_score": 0.09443064108084001,
       "rank": 7,
       "sector_id": "communication_services"
     },
     {
-      "confidence_adjusted_score": 0.00487988749434793,
+      "confidence_adjusted_score": 0.004076192136644723,
       "rank": 8,
       "sector_id": "health_care"
     },
     {
-      "confidence_adjusted_score": -0.0020607495606797255,
+      "confidence_adjusted_score": -0.000222002343787428,
       "rank": 9,
       "sector_id": "consumer_staples"
     },
     {
-      "confidence_adjusted_score": -0.030277970707192764,
+      "confidence_adjusted_score": -0.033736106831079,
       "rank": 10,
       "sector_id": "utilities"
     },
     {
-      "confidence_adjusted_score": -0.3115153474389774,
+      "confidence_adjusted_score": -0.3098608932491348,
       "rank": 11,
       "sector_id": "financials"
     }
   ],
   "sector_news_ranking": [
     {
-      "adjusted_news_score": 6.849524522301102,
-      "item_count": 284,
+      "adjusted_news_score": 6.483192731885676,
+      "item_count": 279,
       "sector_id": "energy"
     },
     {
-      "adjusted_news_score": 2.2371371611103057,
-      "item_count": 213,
+      "adjusted_news_score": 1.9008249669658424,
+      "item_count": 225,
       "sector_id": "industrials"
     },
     {
-      "adjusted_news_score": 1.6136131528640323,
-      "item_count": 156,
+      "adjusted_news_score": 1.3067128913331834,
+      "item_count": 153,
       "sector_id": "utilities"
     },
     {
-      "adjusted_news_score": 1.1147410764211747,
-      "item_count": 287,
-      "sector_id": "information_technology"
-    },
-    {
-      "adjusted_news_score": 0.962310487383815,
-      "item_count": 48,
+      "adjusted_news_score": 0.9429131193536375,
+      "item_count": 47,
       "sector_id": "health_care"
     },
     {
-      "adjusted_news_score": 0.8115020783187803,
-      "item_count": 48,
+      "adjusted_news_score": 0.45579464671586084,
+      "item_count": 50,
       "sector_id": "communication_services"
     },
     {
-      "adjusted_news_score": 0.1462399797531858,
-      "item_count": 73,
+      "adjusted_news_score": -0.19657813074877595,
+      "item_count": 295,
+      "sector_id": "information_technology"
+    },
+    {
+      "adjusted_news_score": -0.3078623411964347,
+      "item_count": 82,
       "sector_id": "materials"
     },
     {
-      "adjusted_news_score": -0.4143065146606057,
+      "adjusted_news_score": -0.4231171667282203,
       "item_count": 241,
       "sector_id": "financials"
     },
     {
-      "adjusted_news_score": -1.2157322059020486,
-      "item_count": 52,
+      "adjusted_news_score": -0.9668098261600727,
+      "item_count": 53,
       "sector_id": "consumer_staples"
     },
     {
-      "adjusted_news_score": -6.297140405686385,
-      "item_count": 170,
+      "adjusted_news_score": -7.027016844201082,
+      "item_count": 176,
       "sector_id": "consumer_discretionary"
     },
     {
-      "adjusted_news_score": -9.03889779884578,
-      "item_count": 175,
+      "adjusted_news_score": -10.222943259704461,
+      "item_count": 180,
       "sector_id": "real_estate"
     }
   ],
