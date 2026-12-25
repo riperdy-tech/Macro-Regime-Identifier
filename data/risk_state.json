@@ -1,16 +1,16 @@
 {
   "schema": "mri.risk_state.v1",
-  "asof": "2026-12-23",
-  "built_at": "2026-12-24T03:24:04Z",
+  "asof": "2026-12-24",
+  "built_at": "2026-12-25T03:01:08Z",
   "status": "shadow",
   "changes": "one paper-only book of the screener follows the month decision (half its positions in cash when the dial says half); no real-money book, order or size reads it",
   "consumers": [
     "screener paper book equal_dial"
   ],
   "dial": {
-    "state": "half",
+    "state": "full",
     "rule": "price_200d",
-    "since": "2026-12-04"
+    "since": "2026-12-24"
   },
   "month_decision": {
     "month": "2026-12",
@@ -20,9 +20,9 @@
     "spy_mean_200": 733.600749206543
   },
   "price_rule": {
-    "spy_close": 734.4400024414062,
-    "mean_200": 736.7184994506836,
-    "below": true,
+    "spy_close": 740.22998046875,
+    "mean_200": 737.0379992675781,
+    "below": false,
     "closes_used": 200
   },
   "macro_reading": {
@@ -42,7 +42,7 @@
     "n_months": 320
   },
   "inputs": {
-    "spy_last_date": "2026-12-23",
+    "spy_last_date": "2026-12-24",
     "regime_month": "2026-12"
   },
   "degraded": false,
