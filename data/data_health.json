@@ -1,6 +1,6 @@
 {
   "schema": "mri.dashboard_data_health.v1",
-  "generated_at": "2026-12-27T02:07:20.237628+00:00",
+  "generated_at": "2026-12-28T02:34:50.970880+00:00",
   "reading_date": "2026-12-01",
   "input_groups": [
     {
@@ -285,9 +285,9 @@
     }
   ],
   "daily": {
-    "run_date": "2026-12-27",
+    "run_date": "2026-12-28",
     "status": "success_with_warnings",
-    "warning_count": 11,
+    "warning_count": 16,
     "warnings": [
       {
         "warning": "stale_source:PAYEMS",
@@ -306,6 +306,18 @@
         "count": 1
       },
       {
+        "warning": "stale_source:DGS10",
+        "count": 1
+      },
+      {
+        "warning": "stale_source:DFII10",
+        "count": 1
+      },
+      {
+        "warning": "stale_source:DTB3",
+        "count": 1
+      },
+      {
         "warning": "stale_source:CPILFESL",
         "count": 1
       },
@@ -315,6 +327,14 @@
       },
       {
         "warning": "stale_source:NNUSBIS",
+        "count": 1
+      },
+      {
+        "warning": "stale_source:DCOILWTICO",
+        "count": 1
+      },
+      {
+        "warning": "stale_source:DGS2",
         "count": 1
       },
       {
@@ -330,7 +350,7 @@
         "count": 1
       },
       {
-        "warning": "news_health_degraded:source_dead:nasdaq_markets_rss",
+        "warning": "news_health_degraded:source_dead:cnbc_business_rss,source_dead:cnbc_markets_rss,source_dead:nasdaq_markets_rss,group_uncovered:manufacturing_industrials",
         "count": 1
       }
     ],
@@ -345,7 +365,7 @@
   },
   "sector_prices": {
     "last_price_date": "2026-12-24",
-    "age_days": 3,
+    "age_days": 4,
     "fresh": true,
     "fresh_within_days": 5,
     "market_observed": true,
