@@ -1,7 +1,7 @@
 {
   "anchor_id": "cost_of_capital",
-  "asof": "2026-12-30",
-  "built_at": "2026-12-30T03:14:14.243971+00:00",
+  "asof": "2026-12-31",
+  "built_at": "2026-12-31T03:20:29.450998+00:00",
   "degraded": true,
   "equity_aggregate": null,
   "erp_basis": "unavailable",
@@ -23,7 +23,7 @@
   "loading_source": "beta_vs_SPY_5y",
   "market_implied_coe": null,
   "market_implied_erp": null,
-  "oldest_leg_age_days": 59,
+  "oldest_leg_age_days": 60,
   "provenance": {
     "degradation_reasons": [
       "erp: implied method configured but no equity aggregate is available at 'data/anchors/equity_aggregate.json'; MRI holds no equity data by design",
@@ -31,12 +31,12 @@
     ],
     "input_dates": {
       "CPIAUCSL": "2026-11-01",
-      "DFII10": "2026-12-28",
-      "DGS10": "2026-12-28",
+      "DFII10": "2026-12-29",
+      "DGS10": "2026-12-29",
       "PCEPI": "2026-11-01",
-      "T10YIE": "2026-12-29",
+      "T10YIE": "2026-12-30",
       "THREEFYTP10": "2026-12-24",
-      "sector_proxy_prices": "2026-12-28"
+      "sector_proxy_prices": "2026-12-29"
     },
     "notes": [
       "Cost of EQUITY, not WACC: the downstream cash flow (NI + D&A - capex) is levered and is compared against market cap, so a firm-level WACC would double-count the debt claim."
@@ -45,9 +45,9 @@
     "scoring_mode": "point_in_time"
   },
   "risk_free": {
-    "breakeven_10y": 0.0218,
-    "nominal_10y": 0.0504,
-    "real_10y": 0.0287,
+    "breakeven_10y": 0.0216,
+    "nominal_10y": 0.0507,
+    "real_10y": 0.0289,
     "term_premium": 0.008966
   },
   "sector_loadings": {
